@@ -1,7 +1,7 @@
 # Project Continuity System (PCS) Protocol
 
 **Version:** 1.0.0  
-**Status:** INITIAL BASELINE  
+**Status:** APPROVED — PCS 1.0.0  
 **Date:** 2026-12-17
 
 ## 1. Purpose and authority
