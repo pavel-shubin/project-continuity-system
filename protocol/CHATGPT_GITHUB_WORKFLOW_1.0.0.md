@@ -4,7 +4,7 @@
 **Version:** 1.0.0  
 **Date:** 2026-12-17  
 **Applies to:** Project Continuity System (PCS), AI Mastery System (AMS), and ECQS  
-**Canonical repository:** \`pavel-shubin/project-continuity-system\`
+**Canonical repository:** `pavel-shubin/project-continuity-system`
 
 > This is the final review candidate for Workflow 1.0.0. Operational tests provide evidence for the workflow but do not constitute user approval. The document remains unapproved until the user explicitly approves this exact revision.
 
@@ -32,11 +32,11 @@ A chat transcript is not automatically a canonical specification. When project-r
 
 ### 2.2 Repositories and project boundaries
 
-- \`pavel-shubin/project-continuity-system\`: PCS protocol, templates, and the eight continuity registers for AMS and ECQS.
-- \`pavel-shubin/ai-mastery-system\`: AMS source code and technical artifacts.
+- `pavel-shubin/project-continuity-system`: PCS protocol, templates, and the eight continuity registers for AMS and ECQS.
+- `pavel-shubin/ai-mastery-system`: AMS source code and technical artifacts.
 - ECQS source artifacts remain in their designated canonical locations until an explicit repository decision is made. PCS ECQS registers do not replace source specifications.
 
-The eight registers under \`/AMS\` belong to AMS; the eight registers under \`/ECQS\` belong to ECQS. They are not a global set of PCS registers.
+The eight registers under `/AMS` belong to AMS; the eight registers under `/ECQS` belong to ECQS. They are not a global set of PCS registers.
 
 Do not mix project records or use one project's documents as evidence for another. If the canonical location of an artifact is unknown, record the uncertainty and resolve it before writing.
 
@@ -64,27 +64,27 @@ Lifecycle status and confidence/provenance are separate dimensions. Do not use o
 
 ### 4.1 Lifecycle status
 
-- \`PROPOSED\` — suggested, not accepted.
-- \`CONFIRMED\` — fact or information confirmed.
-- \`APPROVED\` — explicitly approved by the user or authorized governance process.
-- \`IMPLEMENTED\` — implemented in an artifact or system.
-- \`VERIFIED\` — checked against stated criteria with recorded evidence.
-- \`REJECTED\` — explicitly rejected.
-- \`SUPERSEDED\` — replaced by a later approved item.
-- \`OPEN\` — unresolved item requiring work.
+- `PROPOSED` — suggested, not accepted.
+- `CONFIRMED` — fact or information confirmed.
+- `APPROVED` — explicitly approved by the user or authorized governance process.
+- `IMPLEMENTED` — implemented in an artifact or system.
+- `VERIFIED` — checked against stated criteria with recorded evidence.
+- `REJECTED` — explicitly rejected.
+- `SUPERSEDED` — replaced by a later approved item.
+- `OPEN` — unresolved item requiring work.
 
 ### 4.2 Confidence / provenance
 
 Use the PCS confidence labels:
 
-- \`CONFIRMED\`
-- \`RECONSTRUCTED\`
-- \`DERIVED\`
-- \`PROPOSED\`
-- \`UNKNOWN\`
-- \`SUPERSEDED\`
+- `CONFIRMED`
+- `RECONSTRUCTED`
+- `DERIVED`
+- `PROPOSED`
+- `UNKNOWN`
+- `SUPERSEDED`
 
-Never promote a proposal to \`APPROVED\` merely because it was discussed, drafted, or written to GitHub. Never mark an implementation \`VERIFIED\` without recorded evidence. A confirmed fact is not necessarily an approved decision.
+Never promote a proposal to `APPROVED` merely because it was discussed, drafted, or written to GitHub. Never mark an implementation `VERIFIED` without recorded evidence. A confirmed fact is not necessarily an approved decision.
 
 ## 5. Session start and context recovery
 
@@ -92,14 +92,14 @@ When the user identifies a project or asks to continue work:
 
 1. Identify the project explicitly. If ambiguous and material, ask one concise clarification.
 2. Read that project's eight PCS registers from the canonical PCS repository:
-   - \`PROJECT_STATE.md\`
-   - \`ROADMAP.md\`
-   - \`DECISIONS.md\`
-   - \`ARTIFACTS.md\`
-   - \`REQUIREMENTS_TRACEABILITY.md\`
-   - \`OPEN_ISSUES.md\`
-   - \`CHAT_HANDOFF.md\`
-   - \`CHANGELOG.md\`
+   - `PROJECT_STATE.md`
+   - `ROADMAP.md`
+   - `DECISIONS.md`
+   - `ARTIFACTS.md`
+   - `REQUIREMENTS_TRACEABILITY.md`
+   - `OPEN_ISSUES.md`
+   - `CHAT_HANDOFF.md`
+   - `CHANGELOG.md`
 3. Read the specific source artifacts needed for the requested task from their canonical repository or file location.
 4. Check versions, status, and evidence. Resolve conflicts using the PCS precedence rules.
 5. State material uncertainty; do not infer missing approvals or mark reconstructed information as confirmed.
@@ -153,14 +153,14 @@ A sequential stale-SHA simulation was successfully tested. This demonstrates rej
 
 At a material checkpoint, update only the registers affected by the work:
 
-- \`PROJECT_STATE.md\`: current stage, status, progress, blockers, next action.
-- \`DECISIONS.md\`: decisions, lifecycle status, approval and rationale.
-- \`ARTIFACTS.md\`: artifact name, version, canonical location, status, provenance.
-- \`REQUIREMENTS_TRACEABILITY.md\`: requirement-to-component-to-acceptance/evidence links.
-- \`OPEN_ISSUES.md\`: unresolved gaps, defects, risks, and owners/next actions where known.
-- \`CHAT_HANDOFF.md\`: concise context for the next session and exact next step.
-- \`CHANGELOG.md\`: dated, traceable changes.
-- \`ROADMAP.md\`: update only when an authorized roadmap change occurs; never silently reorder approved stages.
+- `PROJECT_STATE.md`: current stage, status, progress, blockers, next action.
+- `DECISIONS.md`: decisions, lifecycle status, approval and rationale.
+- `ARTIFACTS.md`: artifact name, version, canonical location, status, provenance.
+- `REQUIREMENTS_TRACEABILITY.md`: requirement-to-component-to-acceptance/evidence links.
+- `OPEN_ISSUES.md`: unresolved gaps, defects, risks, and owners/next actions where known.
+- `CHAT_HANDOFF.md`: concise context for the next session and exact next step.
+- `CHANGELOG.md`: dated, traceable changes.
+- `ROADMAP.md`: update only when an authorized roadmap change occurs; never silently reorder approved stages.
 
 Do not rewrite all eight registers mechanically after every message. Avoid unnecessary commits and preserve meaningful history. Do not update a register merely to make it appear active; update it when the project's durable state has actually changed.
 
@@ -181,11 +181,11 @@ A session summary is not proof that a GitHub write succeeded. Report tool errors
 
 GitHub is the canonical remote store. Local repositories are working copies.
 
-- Before local work: run \`git pull\` (or \`git fetch\` and review) to obtain remote changes.
-- After local work: inspect \`git diff\`, run relevant checks, commit, and push.
-- If ChatGPT has updated GitHub directly, the local clone remains unchanged until the user runs \`git pull\`.
+- Before local work: run `git pull` (or `git fetch` and review) to obtain remote changes.
+- After local work: inspect `git diff`, run relevant checks, commit, and push.
+- If ChatGPT has updated GitHub directly, the local clone remains unchanged until the user runs `git pull`.
 - If local and remote changes overlap, stop and reconcile; do not force-push or discard work.
-- After synchronization, verify the expected file/commit locally and inspect \`git status\`.
+- After synchronization, verify the expected file/commit locally and inspect `git status`.
 
 The baseline workflow does not silently execute commands on the user's Mac. Local synchronization remains an explicit local Git operation unless a separately authorized and verified desktop workflow is introduced.
 
@@ -222,16 +222,16 @@ The following checks were performed on 2026-12-17. Status applies only to the sp
 | # | Acceptance check | Result | Evidence / scope |
 |---|---|---|---|
 | 1 | ChatGPT reads a canonical PCS register from GitHub. | **PASS** | The eight AMS registers and the PCS protocol/workflow documents were read from the canonical GitHub repository. The new-session recovery also read the AMS registers. |
-| 2 | ChatGPT creates or updates a designated test/document file using the GitHub integration. | **PASS** | A temporary acceptance-test file was created in the PCS repository on \`main\`. Creation commit: \`92e4702c472127b03e1a95a7ca24e4264a58efbd\`. |
-| 3 | The resulting commit is returned and the file is read back to verify the exact content. | **PASS** | The file was fetched after creation; exact content comparison returned \`readback_exact_match: true\`. The file was subsequently deleted with explicit user approval and its absence was verified by a not-found response. |
+| 2 | ChatGPT creates or updates a designated test/document file using the GitHub integration. | **PASS** | A temporary acceptance-test file was created in the PCS repository on `main`. Creation commit: `92e4702c472127b03e1a95a7ca24e4264a58efbd`. |
+| 3 | The resulting commit is returned and the file is read back to verify the exact content. | **PASS** | The file was fetched after creation; exact content comparison returned `readback_exact_match: true`. The file was subsequently deleted with explicit user approval and its absence was verified by a not-found response. |
 | 4 | A subsequent session explicitly reloads the relevant registers and identifies saved project information. | **PASS — scoped** | A subsequent chat explicitly read the eight AMS registers, PCS Protocol 1.0.0, Workflow 1.0.0, and repository README. This confirms explicit context recovery for AMS and recognition of the saved workflow documentation. It does not establish automatic context loading. |
-| 5 | The local clone is updated using \`git pull\`, and the user verifies the change locally. | **PASS** | User reported \`Already up to date\`, a clean working tree, the test file present locally, and matching local \`HEAD\` / \`origin/main\` at the acceptance-test commit. |
-| 6 | A simulated stale-SHA or concurrent-edit condition is handled without overwriting newer content. | **PASS — stale-SHA simulation** | On a temporary test branch, a newer file version was committed. An update using the older blob SHA was rejected with \`409 CONFLICT\`. A subsequent read confirmed that \`State: NEWER_VERSION\` and its newer blob SHA remained intact. This was a sequential stale-SHA simulation, not simultaneous independent-client concurrency testing. |
+| 5 | The local clone is updated using `git pull`, and the user verifies the change locally. | **PASS** | User reported `Already up to date`, a clean working tree, the test file present locally, and matching local `HEAD` / `origin/main` at the acceptance-test commit. |
+| 6 | A simulated stale-SHA or concurrent-edit condition is handled without overwriting newer content. | **PASS — stale-SHA simulation** | On a temporary test branch, a newer file version was committed. An update using the older blob SHA was rejected with `409 CONFLICT`. A subsequent read confirmed that `State: NEWER_VERSION` and its newer blob SHA remained intact. This was a sequential stale-SHA simulation, not simultaneous independent-client concurrency testing. |
 
 ### 13.1 Test cleanup and remaining scope
 
 - Both temporary test files were deleted after explicit user approval; each deletion was followed by a read confirming that the file was no longer found.
-- The temporary stale-SHA test branch \`test/pcs-stale-sha-2026-12-17\` was not deleted by the GitHub integration. Its deletion was left as a local Git operation for the user; do not claim branch cleanup is complete unless its absence is verified.
+- The temporary stale-SHA test branch `test/pcs-stale-sha-2026-12-17` was not deleted by the GitHub integration. Its deletion was left as a local Git operation for the user; do not claim branch cleanup is complete unless its absence is verified.
 - No test changed the main PCS protocol, AMS architecture baseline, or ECQS project artifacts.
 - The tests establish the baseline read/write, read-back, local-pull, new-session recovery, and stale-SHA handling behaviors within the stated scope. They do not establish background capture, automatic local synchronization, atomic multi-file writes, or simultaneous-client race safety.
 
@@ -243,7 +243,7 @@ This document is a final review candidate. Its status remains **PENDING USER APP
 
 After approval:
 
-1. Change the status line to \`APPROVED\` and record the approval date.
+1. Change the status line to `APPROVED` and record the approval date.
 2. Preserve this version as the approved 1.0.0 baseline.
 3. Record the approval in the appropriate PCS decision/change records.
 4. Any subsequent substantive change must be reviewed and versioned; do not silently rewrite the approved baseline.
