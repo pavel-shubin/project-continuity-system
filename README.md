@@ -19,7 +19,7 @@ Project evidence, decisions, requirements, and artifacts must never be mixed acr
 
 ## Repository structure
 
-- `protocol/` — normative PCS protocol.
+- `protocol/` — normative PCS protocol and working procedures.
 - `templates/` — reusable templates for the eight continuity registers.
 - `AMS/` — AMS continuity registers.
 - `ECQS/` — ECQS continuity registers.
@@ -34,4 +34,7 @@ At each material checkpoint, update the affected registers and `CHANGELOG.md`. D
 
 The protocol and project registers are maintained in this private repository. A handoff is a navigation aid, not an independent source of truth.
 
-See [PCS Protocol 1.0.0](protocol/PROJECT_CONTINUITY_SYSTEM_1.0.0.md).
+## Working protocols
+
+- [PCS Protocol 1.0.0](protocol/PROJECT_CONTINUITY_SYSTEM_1.0.0.md)
+- [ChatGPT ↔ GitHub Workflow 1.0.0](protocol/CHATGPT_GITHUB_WORKFLOW_1.0.0.md)
