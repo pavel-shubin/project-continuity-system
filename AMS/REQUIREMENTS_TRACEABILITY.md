@@ -61,3 +61,10 @@ The same proposal recommends preserving Vanilla HTML/CSS/JavaScript. This recomm
 - The target frontend stack is confirmed by explicit user approval of Platform Package 3: React + Next.js + TypeScript. The Academy proposal's Vanilla stack note is superseded for target architecture; current Vanilla MVP is a legacy implementation baseline.
 - Full Academy curriculum, exercises, assessments, skills, adaptive path and AI Mentor are later-stage target capabilities, not delivered MVP functionality.
 - Link audit covers 18 architecture Markdown files with zero broken relative links.
+
+
+## Browser evidence update — 2026-12-19
+
+Playwright browser push/PR runs 50406759970 and 50406766757 passed on commit ababdc14. Evidence now covers the A2 modes, reader/fullscreen, TOC/navigation, reading-position storage, templates, theme, mobile layout, callout and SVG diagram rendering. API smoke coverage includes RU/EN content retrieval and independent progress by version.
+
+Still not verified: independent UI-language vs content-language selection, full reload-and-restore after a fresh page load, entire content corpus, and full WCAG 2.2 AA accessibility. These remain explicit acceptance gaps; do not claim full Academy 1.0 delivery.
