@@ -455,3 +455,15 @@ The branch updates current audit/report references and summary counts only. Bran
 - PR title/body updated and read-back verified. Current PR mergeable=true, but main `670b89d840f0738e251de2f3028e810fcabbe7b2`; branch diverged, 22 ahead / 11 behind. Recheck main/head/CI/mergeability before any future merge and require explicit owner authorization.
 - Package 5 benchmark blocked on owner-approved workload assumptions and pinned environment/engine. Package 6 policy blocked on accountable owners, jurisdictional facts, qualified legal review and explicit owner approval.
 - Stage 3 In Progress; ADR-009 Open; physical audit NOT PASSED; no P-07 gate closed; no production SQL/DDL/ORM schema/migrations/provisioning. Next bounded Package 4 work: reconcile FK-026 and FK-027 against canonical source, then add probes only where justified.
+
+
+## 2026-12-19 — HLA handoff: FK-026/FK-027 probe work (CI pending)
+- PR #29 https://github.com/shubinlabs/human-life-architecture/pull/29; branch `stage-03/pkg04-fk019-020-simple-probes-001`; head `fd354a56f2e3de52ee4fe65322c03c70b066fe83`; Open/unmerged. Do not merge.
+- Canonical FK-026: `science.argument_component.argument_id → argument_record.id`; FK-027: `science.evidence_component.evidence_id → evidence_record.id`. Both NOT NULL / ON DELETE RESTRICT.
+- Added disposable SQLite FK026-01..05 and FK027-01..04; PostgreSQL PG-46..PG-54. Delete restriction uses isolated child fixtures; NULL and missing parent rejection included.
+- Coverage report v0.7.0: 14/60 (11 simple, 3 composite); 46 remain. Coverage table and untested-ID list reconciled.
+- Exact-head CI pending: Package push `50411836563`, Package PR `50411844593` (SQLite passed both, PostgreSQL initializing); Mermaid push `50411836886`, Mermaid PR `50411844624` (in progress). Verify all four terminal conclusions and PostgreSQL logs/artifacts before marking DONE.
+- Earlier head `bb27a233a516903dc2482bc9d6286c385dae479c` failed because FK-026 delete test had no child referencing ARG3; corrected with isolated AC4/ARG3 fixture. Do not count failed run as evidence.
+- Package 5 benchmark blocked on owner-approved workload assumptions and pinned environment/engine. Package 6 policy blocked on accountable owners, jurisdictional facts, qualified legal review and explicit owner approval.
+- Stage 3 In Progress; ADR-009 Open; physical audit NOT PASSED; no P-07 gate closed; no production SQL/DDL/ORM schema/migrations/provisioning.
+- Next: finish exact-head CI, update PR description with terminal run results, then continue FK-028/FK-029 if appropriate.
