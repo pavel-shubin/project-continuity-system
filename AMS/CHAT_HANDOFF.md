@@ -107,3 +107,18 @@ The target frontend stack is resolved by explicit user approval on 2026-12-16: P
 The Library AI Academy 1.0 proposal's Vanilla stack recommendation is superseded for the target platform. The current Vanilla MVP is a legacy implementation baseline; migration planning belongs to Stage 05 / implementation stages. The proposal's remaining Academy scope, API, data, localization, AI Mentor and acceptance requirements remain useful. See AI_ACADEMY_ARCHITECTURE_TRACEABILITY.md.
 
 Independent UI-language and learning-content-language selection is a source requirement and remains NOT VERIFIED in current MVP. The frontend stack conflict is resolved; no user decision is needed on it.
+
+
+## Latest checkpoint — 2026-12-19
+
+AMS branch mvp/bootstrap HEAD is 0fc57f805336fc3ad78473becba3d2e23ec02a37. main is 77f8d992616d9f8d934f91046b1236eba67becce; preserve the new "Create static.yml" commit.
+
+PR #1 remains open and mergeable but unstable while latest-head checks run. PR #2 remains open/dirty and is based on an older main commit; re-evaluate after PR #1 integration. No force push/rewrite.
+
+The expanded API + Playwright quality gate passed on c91bf7eee2bad6dc32faed01cfb180486f91fcd4 in both push run 50405643347 and PR run 50405652399. Latest documentation-only head checks are still running/queued (push 50406534333, PR 50406544877).
+
+A 25-page Library AI Academy 1.0 Architecture Proposal was found and mapped in AI_ACADEMY_ARCHITECTURE_TRACEABILITY.md. It requires independent UI/content language settings; not yet verified in MVP. Full curriculum, assessment, exercises, competencies and AI Mentor are target/later-stage scope.
+
+Platform stack is no longer ambiguous: Package 3 was explicitly approved as React + Next.js + TypeScript on 2026-12-16. Academy proposal's Vanilla stack note is superseded for target architecture; current Vanilla MVP is legacy and migration belongs to Stage 05/implementation.
+
+AUDIT-03.5 remains BLOCKED; AUDIT-04/05/06 preliminary/blocked; GAP-031–039 open; Stage 01 IN_PROGRESS; Stage 02 blocked.
