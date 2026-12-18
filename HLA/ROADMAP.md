@@ -519,3 +519,11 @@ No P-07 gate closed. Stage 3 remains In Progress; physical audit remains NOT PAS
 ### Overall disposition
 - PRs #25 and #26 are open and mergeable, awaiting explicit owner acceptance; neither has been merged. PR #24 remains open and unmerged; its exact-head CI is green.
 - Stage 3 remains In Progress. No P-07 gate is closed. No engine selected, no production SQL/DDL/ORM schema/migrations/provisioning. Continue respecting Package 2 dependencies and the physical-audit/owner-approval constraints.
+
+
+## 2026-12-19 — Owner-authorized merge: HLA PR #24
+- Owner explicitly authorized merge of PRs #24, #25 and #26, with independent pre-merge checks and post-merge PCS updates.
+- PR #24 rechecked immediately before merge: exact head `2d8f72fb717ce85810415f2b5e8dbc534da70ee1`; main `8d6a906e9d8ddba3d795b6b5419cb319b0956e25`; PR Mermaid run `50406060780` SUCCESS; push Mermaid run `50406053942` SUCCESS; state Open, mergeable=true.
+- Merged using expected_head_sha. GitHub returned merged=true; merge commit `0ebe027f7fc337d8893b849dae3a157d5b16cfad`. Post-merge read-back confirms PR #24 closed/merged and main points to that merge commit.
+- Evidence boundary unchanged: Package 4 FK behavioral coverage is 2/60; ADR-009/P07-G07 remain Open; no engine selection or production DDL/migrations; no P-07 gate closed.
+- Next authorized merge: independently recheck PR #25 head/main/CI/mergeability, then merge with expected_head_sha; after its post-merge verification update PCS before proceeding to PR #26.
