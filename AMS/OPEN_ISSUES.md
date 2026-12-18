@@ -12,7 +12,7 @@
 | GAP-038 | Secrets Delivery Specification incomplete | Secret exposure risk | Define secure delivery and lifecycle | OPEN |
 | GAP-039 | Exact Infrastructure Profiles not defined | Deployment sizing unclear | Define Light/Standard/Extended profiles | OPEN |
 
-| ACADEMY-A2-VERIFY | A2 Prompt Engineering is committed to the feature branch but has not been run against the local AMS stack | A2 cannot be accepted yet | Run curriculum unit tests, rebuild Docker Compose, verify RU/EN content, A/B/AB/BA modes, lesson rendering, and separate progress; record evidence | OPEN |
+| ACADEMY-A2-VERIFY | A2 Prompt Engineering and shared content presentation are in `mvp/bootstrap`; Python unit tests and local AMS runtime have not been verified. Existing GitHub Actions checks are Pages/Jekyll build and deployment only, not app tests. | A2 cannot be accepted yet | Run `python3 -m unittest discover -s tests -v`, rebuild Docker Compose, verify RU/EN content, A/B/AB/BA modes, lesson rendering, API behavior, and persisted progress; record evidence. Add/enable an app-test CI gate only after its workflow is reviewed. | OPEN |
 | ACADEMY-MODULE-MODEL | Current Academy persistence model has Course and Lesson entities but no separate LearningModule entity; A2 is represented as a dedicated course entry | Formal curriculum hierarchy is not yet represented in the database | Revisit when the planned curriculum data-model slice is implemented; do not expand LMS scope just to complete A2 content | DEFERRED |
 
 ## Rule
