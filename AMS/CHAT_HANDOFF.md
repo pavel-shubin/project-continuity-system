@@ -1,6 +1,6 @@
 # AMS — Chat Handoff
 
-**Updated:** 2026-12-17
+**Updated:** 2026-12-18
 
 ## Current state
 Stage 01 Architecture 1.0.0 remains IN_PROGRESS and NOT COMPLETE. Five architecture packages are approved; final audits and GAP-031–039 remain open.
@@ -26,3 +26,29 @@ Recover and verify canonical AMS source requirements and documents; then complet
 
 ## Confidence
 This handoff is a navigation aid. The project registers and canonical source artifacts take precedence.
+
+
+## Latest work — A2 Prompt Engineering
+
+A2 has been added to the AMS AI Academy in feature branch `mvp/bootstrap` of `pavel-shubin/ai-mastery-system`.
+
+- Ten bilingual lessons.
+- Stack A (practical) and Stack B (deep).
+- Modes A, B, AB, BA; default/recommended sequence AB.
+- Structural tests added but not yet run.
+- Runtime verification is pending.
+- Current MVP presents A2 as a dedicated course entry because the current data model does not yet have a separate LearningModule entity.
+
+## Next action
+
+Verify the A2 feature branch locally before acceptance:
+
+1. Inspect local working-tree changes before switching branches.
+2. Fetch and update `mvp/bootstrap` without merging into `main`.
+3. Run `python -m unittest discover -s tests`.
+4. Rebuild and start the local stack with Docker Compose.
+5. Verify A2 appears in AI Academy in Russian and English.
+6. Verify A/B/AB/BA selection, lesson content, and separate progress for Stack A and Stack B.
+7. Record test output and any defects in the AMS registers.
+
+Do not mark A2 accepted until these checks pass. Do not change the AMS stage order or claim Stage 01 completion.
