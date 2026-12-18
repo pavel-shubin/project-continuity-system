@@ -601,3 +601,11 @@ No P-07 gate closed. Stage 3 remains In Progress; physical audit remains NOT PAS
 - PR #29 remains Open/unmerged; latest fetch reports mergeable=true, but current main is `cdde19cd3abba9336f5855cf98f70d1ac4b135a2` while PR base snapshot is `f51b2b4e4bca29a1ea5e2231d80f3b1ccc7a28b9`. Do not merge absent explicit owner authorization; repeat exact-head/main/CI/mergeability checks before any future merge.
 - Stage 3 remains In Progress; ADR-009 Open, no engine selected, physical audit NOT PASSED, no P-07 gate closed. No production DDL/ORM schema/migrations/provisioning.
 - Next bounded Package 4 work: select the next exact FK IDs from the reconciliation source and expand the disposable probes; do not count DDL presence or valid fixtures alone as behavioral coverage.
+
+
+## 2026-12-19 — HLA Package 4: FK-022/FK-023 probe expansion (PR #29)
+- Reconciled exact FK IDs against `PHYSICAL_FK_COLUMN_RECONCILIATION.md`: FK-022 is `content_asset_reference.revision_id → content_revision.id`; FK-023 is `content_asset_reference.asset_id → media_asset.id`.
+- Added matching disposable SQLite/PostgreSQL assertions for each FK: valid reference, missing-parent rejection, and RESTRICT on deletion of the referenced parent. Updated `P07_PACKAGE_04_FK_EXECUTION_COVERAGE.md` to v0.5.0.
+- Exact head `5a9eb05a52d7a069a4da19248f036c84cd35887e`; Package workflow push `50410689091` SUCCESS and PR `50410693956` SUCCESS. Both: SQLite 38/38 (artifact push `17277271389`, PR `17277446594`); PostgreSQL 39/39 (artifact push `17277026684`, PR `17276812294`). Mermaid push `50410688945` SUCCESS; Mermaid PR run `50410693985` was still pending at the latest check.
+- Coverage now 10/60 (7 simple, 3 composite); 50 remain untested. This remains bounded synthetic evidence only. PR #29 remains Open/unmerged; no merge authorization was given or inferred. Current PR read-back reports mergeable=true, but any future merge requires fresh exact-head/main/CI/mergeability checks and explicit owner authorization.
+- Package 5 representative workload/benchmark remains blocked on owner-approved assumptions and a pinned environment/engine. Package 6 policy remains blocked on accountable owner(s), jurisdictional facts, qualified legal review and explicit owner approval. Stage 3 remains In Progress; no P-07 gate closed; no production DDL/migrations/provisioning.
