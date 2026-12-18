@@ -225,7 +225,7 @@ AUDIT-04 finding AUD-04-05 is now LOW / RESOLVED BY APPROVED PACKAGE PRECEDENCE.
 
 **Current Stage 01**
 - Stage 01 remains IN_PROGRESS / NOT COMPLETE; merge of the MVP and public site does not complete architecture acceptance.
-- AUDIT-03.5 remains BLOCKED / NOT PASSED due original ADR source gaps and independent traceability review.
+- AUDIT-03.5 is PASS WITH LIMITATIONS due original ADR source gaps and independent traceability review.
 - AUDIT-04/05/06 remain preliminary/blocked pending final audit dispositions.
 - GAP-031–039 remain OPEN pending evidence and required approvals.
 - Stage 02 remains blocked until Stage 01 passes and user explicitly accepts it.
@@ -303,9 +303,9 @@ AUDIT-04 finding AUD-04-05 is now LOW / RESOLVED BY APPROVED PACKAGE PRECEDENCE.
 - FR-001–FR-018, NFR-001–NFR-015 and AC-01–AC-13 accepted as reconstructed baselines, not verbatim originals. ADR-001–010 accepted as reconstructed records. ADR-011–027 accepted only to the extent of recovered titles/anchors; unknown historical text/status remains UNKNOWN.
 - Approved directions: ten-module API boundaries and contract-first REST/OpenAPI/Pydantic; one authoritative writer per data domain; provider-neutral storage and job/event reliability principles; target identity/RBAC/workload identity/sandbox/allowlist/human approval/audit; secrets lifecycle principles; Light/Standard/Extended as planning profiles only; local-first localhost-only deployment constraints; React + Next.js + TypeScript target stack; AI Academy 1.0 as M1 reference with full capability implementation deferred.
 - GAP-032: CLOSED BY EXPLICIT USER-APPROVED RECONSTRUCTION DISPOSITION. Original wording remains unavailable and must not be represented as verbatim.
-- GAP-031: OPEN — independent row-by-row forward/reverse traceability review pending.
+- GAP-031: CLOSED BY INDEPENDENT REVIEW — structural coverage and three semantic mapping corrections verified.
 - GAP-033–039: PARTIAL / OPEN — architecture directions approved, but detailed schemas, adapters, queue semantics, sandbox and secret-manager specifics, resource sizing and verification evidence remain.
-- AUDIT-03.5: BLOCKED / NOT PASSED pending independent traceability review and evidence checks.
+- AUDIT-03.5: PASS WITH LIMITATIONS — provenance disposition accepted; forward/reverse traceability independently reviewed. Detailed AC evidence remains in AUDIT-05/06.
 - AUDIT-04: PASS WITH OPEN FINDINGS.
 - AUDIT-05: PRELIMINARY / BLOCKED / NOT PASSED; proposal approval does not turn partial evidence into PASS.
 - AUDIT-06: BLOCKED / NOT PASSED.
@@ -318,7 +318,7 @@ AUDIT-04 finding AUD-04-05 is now LOW / RESOLVED BY APPROVED PACKAGE PRECEDENCE.
 - Structural comparison confirms all 18 FR, 15 NFR and 13 AC identifiers appear in the baseline and both forward/reverse matrices; reverse matrix includes 6 layers, 10 modules, 9 cross-cutting components and 6 data-store/interface rows.
 - Independent review found three semantic issues: PostgreSQL reverse mapping omits module-owned relational requirements; API Gateway mapping is inconsistent with the REST/OpenAPI interface mapping; Identity & Access mapping under-represents agent/connector requirements.
 - Canonical review: ai-mastery-system:main/docs/architecture/TRACEABILITY_INDEPENDENT_REVIEW_2026-12-19.md.
-- GAP-031 remains OPEN pending correction and re-review. GAP-032 remains CLOSED BY APPROVED DISPOSITION. GAP-033–039 remain PARTIAL / OPEN.
+- GAP-031 is CLOSED after correction and independent re-review. GAP-032 remains CLOSED BY APPROVED DISPOSITION. GAP-033–039 remain PARTIAL / OPEN.
 - AUDIT-03.5 remains BLOCKED / NOT PASSED; Stage 01 remains IN_PROGRESS / NOT COMPLETE; Stage 02 BLOCKED.
 
 
