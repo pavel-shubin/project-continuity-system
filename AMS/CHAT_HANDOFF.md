@@ -5,7 +5,7 @@
 ## Current state
 Stage 01 Architecture 1.0.0 remains IN_PROGRESS and NOT COMPLETE. Five architecture packages are approved; final audits and GAP-031–039 remain open.
 
-Canonical AMS repository: `https://github.com/shubinlabs/ai-mastery-system`. PR #1 (`Restore the complete AMS MVP history on main`) is OPEN; do not treat the MVP implementation as merged. Current `main` contains only the README; the implementation remains on `mvp/bootstrap`.
+Canonical AMS repository: `https://github.com/shubinlabs/ai-mastery-system`. PR #1 (`Restore the complete AMS MVP history on main`) is OPEN; do not treat the MVP implementation as merged. Current `main` contains only the README; the implementation remains on `mvp/bootstrap`. Latest inspected branch head: `3eec778bdbbba2a62f3e85bd8c0ce8e408784bbd`.
 
 ## Next action
 Recover and verify canonical AMS source requirements and documents; then complete AUDIT-03.5 and resolve GAP-031–039.
@@ -37,7 +37,8 @@ A2 has been added to the AMS AI Academy in feature branch `mvp/bootstrap` of `sh
 - Ten bilingual lessons.
 - Stack A (practical) and Stack B (deep).
 - Modes A, B, AB, BA; default/recommended sequence AB.
-- Structural tests added but not yet run.
+- Structural unit tests added in `tests/test_prompt_engineering_curriculum.py` and `tests/test_content_presentation.py`; not yet run.
+- GitHub Actions currently runs Pages/Jekyll build and deployment, not the Python unit tests.
 - Runtime verification is pending.
 - Current MVP presents A2 as a dedicated course entry because the current data model does not yet have a separate LearningModule entity.
 
@@ -45,12 +46,13 @@ A2 has been added to the AMS AI Academy in feature branch `mvp/bootstrap` of `sh
 
 Verify the A2 feature branch locally before acceptance:
 
-1. Inspect local working-tree changes before switching branches.
-2. Fetch `mvp/bootstrap` from `shubinlabs/ai-mastery-system`; inspect the existing PR #1 and its diff. Do not merge until required checks and acceptance review are complete.
-3. Run `python -m unittest discover -s tests`.
-4. Rebuild and start the local stack with Docker Compose.
-5. Verify A2 appears in AI Academy in Russian and English.
-6. Verify A/B/AB/BA selection, lesson content, and separate progress for Stack A and Stack B.
-7. Record test output and any defects in the AMS registers.
+1. In the local clone, inspect `git status --short --branch` and `git remote -v` before switching branches; preserve all local/untracked files.
+2. Ensure VS Code's `code` shell command is available (`which code`); if not, install it through VS Code's Command Palette: **Shell Command: Install 'code' command in PATH**.
+3. Fetch `mvp/bootstrap` from `shubinlabs/ai-mastery-system`; inspect PR #1 and its diff. Do not merge until application tests and acceptance review are complete.
+4. Run `python3 -m unittest discover -s tests -v`.
+5. Recheck free disk space, copy `.env.example` to `.env`, set a local-only password, then rebuild and start with Docker Compose.
+6. Verify A2 appears in AI Academy in Russian and English.
+7. Verify A/B/AB/BA selection, lesson content, API behavior, and separate progress for Stack A and Stack B.
+8. Record test output and defects in the AMS registers.
 
 Do not mark A2 accepted until these checks pass. Do not change the AMS stage order or claim Stage 01 completion.
