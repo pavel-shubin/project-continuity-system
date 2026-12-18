@@ -618,3 +618,12 @@ No P-07 gate closed. Stage 3 remains In Progress; physical audit remains NOT PAS
 - Exact head `97d4d9118b9ac606d09b93bc1163d5d3d1cbc532`. CI launched: Package push `50411250997` (in progress), Package PR `50411253432` (queued), Mermaid push `50411251006` (queued), Mermaid PR `50411253582` (pending). No exact-head CI conclusion available at this checkpoint; verify all four before calling validation complete.
 - PR #29 title/body updated and read-back verified; remains Open/unmerged. No merge authorization.
 - Package 5 benchmark remains blocked on owner-approved workload assumptions and pinned environment/engine. Package 6 policy remains blocked on accountable owners, jurisdictional facts, qualified legal review and owner approval. Stage 3 remains In Progress; ADR-009 Open; physical audit NOT PASSED; no P-07 gate closed; no production DDL/migrations/provisioning.
+
+
+## 2026-12-19 — HLA Package 4 FK-024/FK-025 exact-head validation complete
+- Exact PR #29 head `97d4d9118b9ac606d09b93bc1163d5d3d1cbc532`; source IDs and column relationships reconciled against canonical FK inventory/integrity matrix.
+- SQLite and PostgreSQL push/PR workflows all SUCCESS: push `50411250997` and PR `50411253432`; each SQLite 44/44 (artifacts `17277372730`, `17277351753`) and PostgreSQL 45/45 (artifacts `17276647703`, `17276398442`). Logs confirm all six FK-024/FK-025 assertions; zero failures.
+- Mermaid push `50411251006` and PR `50411253582` both SUCCESS; artifacts `17277587308` and `17277775476`.
+- Coverage report v0.6.0: 12/60 explicit FK behavior assertions (9 simple, 3 composite); 48 remain. Evidence remains bounded to disposable synthetic schemas.
+- PR #29 title/body updated and read-back verified. PR remains Open/unmerged. Latest main `670b89d840f0738e251de2f3028e810fcabbe7b2`; PR branch 22 ahead / 11 behind (diverged), GitHub mergeable=true. No merge authorization; do not merge.
+- Packages 5 and 6 retain all owner/legal gates. Stage 3 In Progress; ADR-009 Open; physical audit NOT PASSED; no P-07 gate closed; no production DDL/migrations/provisioning.
