@@ -138,3 +138,13 @@ PR #1 and PR #2 are merged. GitHub Pages deploy passed; post-merge main app CI p
 - PR #1 and PR #2 merged; Pages deploy and post-merge app tests passed.
 - main HEAD d41a91074b663300a48acdf5ceef79438236004d; mvp/bootstrap 1583abf41023f16db9b00237bf9ad25c27844d86. Latest main CI queued at last inspection; previous docs-only runs passed.
 - Stage 01 remains IN_PROGRESS / NOT COMPLETE; AUDIT-03.5/05/06 and GAP-031–039 remain open; Stage 02 blocked.
+
+
+## Final checkpoint — 2026-12-19
+
+- main = mvp/bootstrap = 8633fa1cf1b8632180a38bcf18e1005c88cbd307.
+- PR #1/#2 merged; Pages deploy and post-merge app tests passed.
+- API + Playwright gates passed on tested release heads; latest docs-only CI still in progress.
+- AUDIT-04 PASS WITH OPEN FINDINGS; AUDIT-03.5 blocked; AUDIT-05 partial/preliminary; AUDIT-06 blocked.
+- Forward/reverse traceability matrices and physical SQLAlchemy schema map added; 19 architecture Markdown files have zero broken links.
+- GAP-031–039 remain open pending independent review/approval/evidence. Stage 01 IN_PROGRESS; Stage 02 blocked.
