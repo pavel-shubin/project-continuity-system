@@ -91,3 +91,13 @@ No architecture gap is closed by document creation or CI alone.
 The target frontend stack ambiguity is RESOLVED by retrieved user approval: Platform Architecture Package 3 accepted React + Next.js + TypeScript on 2026-12-16. The AI Academy 1.0 proposal's Vanilla stack note is superseded for target platform architecture. Current Vanilla MVP migration is a later delivery task, not an unresolved Stage 01 decision. No ADR ID was present in the approval record.
 
 Remaining Academy-specific gap: independent UI-language and learning-content-language selection is required by the Academy source proposal but is not yet verified in the current MVP.
+
+
+## Latest status correction — 2026-12-19
+
+- Current mvp/bootstrap HEAD: 0fc57f805336fc3ad78473becba3d2e23ec02a37. main HEAD: 77f8d992616d9f8d934f91046b1236eba67becce.
+- PR #1 open, mergeable=true, mergeable_state=unstable while latest checks run. PR #2 open, dirty, base is older main; re-evaluate after PR #1.
+- API + Playwright gates passed on c91bf7e in both push and PR runs (50405643347, 50405652399); latest documentation-only checks on 0fc57f8 pending.
+- Academy source proposal mapped; independent UI/content language remains unverified. Platform stack ambiguity is resolved in favor of approved Package 3 React + Next.js + TypeScript; Vanilla MVP migration is later delivery work.
+- Link audit: 18 architecture Markdown files, zero broken relative links.
+- No Stage 01 gap is closed by these results. AUDIT-03.5 blocked, AUDIT-04–06 preliminary/blocked; Stage 02 remains blocked.
