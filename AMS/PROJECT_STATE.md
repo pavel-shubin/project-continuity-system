@@ -268,3 +268,12 @@ AUDIT-04 finding AUD-04-05 is now LOW / RESOLVED BY APPROVED PACKAGE PRECEDENCE.
 - Main and mvp/bootstrap are synchronized at 8633fa1cf1b8632180a38bcf18e1005c88cbd307; no open PRs.
 - The previous latest-docs CI run on d41a9107 completed SUCCESS: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50408342700.
 - Current HEAD 8633fa1c has main push run 50408548350 in progress, mvp/bootstrap push run 50408569597 in progress, and dynamic Pages check 50408567720 queued. These are documentation/status-only updates; code/API/browser release gates already passed on the tested release head.
+
+
+
+## 2026-12-19 — Stage 01 acceptance package added
+
+- Canonical AMS now includes docs/architecture/STAGE_01_ACCEPTANCE_PACKAGE.md, a single review packet consolidating requirements/ADR provenance, API/data/reliability, security/infrastructure, Platform Package 3, Academy source scope and final acceptance gates.
+- Status: DRAFT — NOT APPROVED. It is not an acceptance record and does not close any gap.
+- The package is linked from the architecture index and Stage 01 dashboard. User review can be bundled into one decision point, with individual edits retained.
+- The last fully verified cross-document link audit covered 19 architecture Markdown files with zero broken relative links. The newly added acceptance package links only to existing architecture artifacts; a fresh full inventory check was not completed after that addition.
