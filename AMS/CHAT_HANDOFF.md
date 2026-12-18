@@ -5,7 +5,7 @@
 ## Current state
 Stage 01 Architecture 1.0.0 remains IN_PROGRESS and NOT COMPLETE. Five architecture packages are approved; final audits and GAP-031–039 remain open.
 
-Canonical AMS repository: `https://github.com/shubinlabs/ai-mastery-system`. PR #1 (`Restore the complete AMS MVP history on main`) is OPEN; do not treat the MVP implementation as merged. Current `main` contains only the README; the implementation remains on `mvp/bootstrap`. Latest inspected branch head: `3eec778bdbbba2a62f3e85bd8c0ce8e408784bbd`.
+Canonical AMS repository: `https://github.com/shubinlabs/ai-mastery-system`. Current `main` HEAD: `993605185bec7c24b6d2171cc8c728fe655c9cb8`; its tree contains only `README.md`. PR #1 (`Restore the complete AMS MVP history on main`) is OPEN, source branch `mvp/bootstrap`, latest head `3eec778bdbbba2a62f3e85bd8c0ce8e408784bbd`; GitHub reports mergeable but unstable while checks are pending. Do not treat the MVP implementation as merged. The implementation remains on `mvp/bootstrap`.
 
 ## Next action
 Recover and verify canonical AMS source requirements and documents; then complete AUDIT-03.5 and resolve GAP-031–039.
