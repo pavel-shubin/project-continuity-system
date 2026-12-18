@@ -73,3 +73,28 @@ The Python unittest suite passed (18 tests) on current mvp/bootstrap HEAD 2ae3eb
 - https://github.com/shubinlabs/ai-mastery-system/actions/runs/50403649057
 
 PR #1 is now mergeable_state=clean but remains open/unmerged until full local/API/functional acceptance is recorded. PR #2 remains dirty/not mergeable and follows PR #1. Continue the parallel architecture workstreams; Stage 01 remains incomplete.
+
+
+## 2026-12-19 — Latest Stage 01 execution handoff
+
+AMS branch mvp/bootstrap HEAD: 6d70386004acda0f8c577a8b7a995abc250086fa. main remains 993605185bec7c24b6d2171cc8c728fe655c9cb8.
+
+PR #1 is open and currently mergeable but mergeable_state=unstable while the expanded checks run. PR #2 remains dirty/not mergeable and depends on PR #1. Do not merge either yet.
+
+New architecture artifacts:
+- ADR_REGISTRY.md (ADR-001–010 reconstructed under explicit authorization; ADR-011–027 titles/anchors recovered from PCS continuity, original source text/status still needs verification).
+- COMPONENT_TRACEABILITY.md.
+- AUDIT_03_5_FINAL_TRACEABILITY.md — BLOCKED / NOT PASSED.
+- MODULE_API_CONTRACTS.md and DATA_OWNERSHIP_MATRIX.md.
+- SECURITY_CONTROL_MATRIX.md and INFRASTRUCTURE_PROFILES.md.
+- ARCHITECTURE_1.0.0_CANDIDATE.md — consolidated 0.9.0 candidate, not approved.
+- MVP_ACCEPTANCE_MATRIX.md.
+
+Quality gate:
+- Run 50404711297 (push) and 50404716884 (PR) passed Python tests, JS syntax, Compose config, Docker build/start, health, API/curriculum smoke tests and cleanup.
+- Playwright browser tests have been added for A/B/AB/BA, reader/fullscreen, templates, theme and mobile. The first run failed on an immediate count assertion; test synchronization waits were added. Latest run on current head is pending at last inspection. Do not mark browser acceptance passed until a completed successful run is observed.
+- User-confirmed local browser launch remains a basic smoke test only.
+
+Current Stage 01 status: IN_PROGRESS / NOT COMPLETE; GAP-031–039 open; AUDIT-03.5 blocked; AUDIT-04–06 open; Stage 02 blocked.
+
+Next: finish current Playwright gate, update MVP acceptance matrix, independently review Packages A–C, then complete AUDIT-04–06 and ordered PR integration. No user action currently required.
