@@ -84,3 +84,10 @@ Successful CI/API evidence:
 Both completed successfully, including Python unit tests, browser JS syntax, Compose config, Docker build/start, health check, API/curriculum smoke tests and cleanup. Playwright browser acceptance is a newer gate and remains pending; do not conflate the successful API smoke run with full UI acceptance.
 
 No architecture gap is closed by document creation or CI alone.
+
+
+## Platform stack decision status correction — 2026-12-19
+
+The target frontend stack ambiguity is RESOLVED by retrieved user approval: Platform Architecture Package 3 accepted React + Next.js + TypeScript on 2026-12-16. The AI Academy 1.0 proposal's Vanilla stack note is superseded for target platform architecture. Current Vanilla MVP migration is a later delivery task, not an unresolved Stage 01 decision. No ADR ID was present in the approval record.
+
+Remaining Academy-specific gap: independent UI-language and learning-content-language selection is required by the Academy source proposal but is not yet verified in the current MVP.
