@@ -89,3 +89,15 @@ Do not mark A2 as accepted until the automated tests and local runtime checks pa
 ### Governance
 
 This is a user-authorized AI Academy content slice. It does not change the approved architecture baseline, the eight-stage AMS roadmap, or the current Stage 01 status. Stage 01 remains IN_PROGRESS and NOT COMPLETE; no later stage is declared complete by this work.
+
+
+## 2026-12-19 — Local branch synchronization checkpoint
+
+- The user inspected the local Mac clone on branch `mvp/bootstrap`: working tree clean; local HEAD `a7dae0582a894ecf45b879fe132d8d007ee341dd`; remote `origin` points to `https://github.com/shubinlabs/ai-mastery-system.git`.
+- `git fetch origin` completed. Local `mvp/bootstrap` is behind `origin/mvp/bootstrap` by 83 commits; the local-only commit list is empty.
+- Independently verified through GitHub compare: base `a7dae05`, head `mvp/bootstrap`, status `ahead`, `ahead_by=83`, `behind_by=0`, and merge base equals the local HEAD. This is a strict fast-forward; no rebase, merge commit, reset, or force push is needed.
+- Current remote feature-branch HEAD: `3eec778bdbbba2a62f3e85bd8c0ce8e408784bbd`.
+- Immediate local action: run `git pull --ff-only origin mvp/bootstrap`, then verify `git status --short --branch` and `git rev-parse HEAD`. Keep `main` unchanged.
+- PR #1 (`Restore the complete AMS MVP history on main`) remains OPEN and unmerged; GitHub reports it mergeable with `mergeable_state=clean`. Do not merge until application tests and local runtime/acceptance checks are complete.
+- Application tests and local Docker/runtime verification have NOT YET BEEN RUN in this checkpoint. After fast-forward, run `python3 -m unittest discover -s tests -v`, validate Compose configuration, rebuild/start without deleting volumes, and verify health/API/UI.
+- The canonical PCS registers are maintained in the separate repository `shubinlabs/project-continuity-system`, under `AMS/`; they are not files in the AMS application repository.
