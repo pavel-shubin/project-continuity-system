@@ -85,3 +85,14 @@
 - Confirmed via prior conversation retrieval that the user explicitly approved Platform Architecture Package 3 on 2026-12-16, including React + Next.js + TypeScript. No ADR ID was present. No later Vanilla approval/superseding decision was found.
 - The Academy proposal's Vanilla stack note is superseded for the target platform. Current Vanilla MVP is a legacy implementation baseline; migration planning belongs to Stage 05/implementation.
 - Updated AUDIT-04/06 and candidate architecture; platform stack ambiguity is resolved. Independent UI/content language selection remains unverified in MVP.
+
+
+## 2026-12-19 — Academy source integration and final-gate preparation
+
+- Located the 25-page Library AI Academy 1.0 Architecture Proposal and mapped its hierarchy, bilingual independent language settings, AI Mentor modes, data entities, API families, security and acceptance criteria in AI_ACADEMY_ARCHITECTURE_TRACEABILITY.md.
+- Updated M1 API contracts and data ownership to reflect the Academy source.
+- Confirmed prior user approval of Platform Architecture Package 3 on 2026-12-16: React + Next.js + TypeScript. The Academy proposal's Vanilla recommendation is superseded for target platform architecture; the current Vanilla MVP is a legacy baseline for later migration.
+- Added preliminary AUDIT-04/05/06 reports and a single Stage 01 execution dashboard.
+- Expanded link audit to 18 architecture Markdown files; zero broken relative links.
+- API + Playwright push/PR runs passed on c91bf7e; latest documentation-only head checks on 0fc57f8 pending.
+- PR #1 remains open/unmerged pending latest-head checks; PR #2 remains dirty and dependent on PR #1.
