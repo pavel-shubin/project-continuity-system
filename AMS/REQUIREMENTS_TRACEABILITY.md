@@ -52,3 +52,12 @@ AUDIT-03.5 is documented as BLOCKED / NOT PASSED. GAP-031/032 remain OPEN pendin
 The user's Library contains a 25-page AI Academy 1.0 Architecture Proposal. It requires independent UI-language and learning-content-language selection, twelve directions, exercises/assessments, personal learning path, skills/competency profile, six AI Mentor modes, Academy-specific APIs/data entities and security/reliability controls. Canonical working mapping: ai-mastery-system:mvp/bootstrap/docs/architecture/AI_ACADEMY_ARCHITECTURE_TRACEABILITY.md.
 
 The same proposal recommends preserving Vanilla HTML/CSS/JavaScript. This recommendation is superseded for the target platform by the user's explicit approval of Platform Architecture Package 3 on 2026-12-16, including React + Next.js + TypeScript. The current Vanilla MVP is a legacy baseline; migration belongs to Stage 05 / implementation planning. The exact ADR identifier for Package 3 is not present in the retrieved approval record.
+
+
+## Latest evidence and source update — 2026-12-19
+
+- Detailed Academy source mapping: ai-mastery-system:mvp/bootstrap/docs/architecture/AI_ACADEMY_ARCHITECTURE_TRACEABILITY.md.
+- The Academy proposal requires independent UI language and learning-content language, but current MVP test evidence only proves RU/EN content retrieval with one locale setting. Mark independent locale selection NOT VERIFIED.
+- The target frontend stack is confirmed by explicit user approval of Platform Package 3: React + Next.js + TypeScript. The Academy proposal's Vanilla stack note is superseded for target architecture; current Vanilla MVP is a legacy implementation baseline.
+- Full Academy curriculum, exercises, assessments, skills, adaptive path and AI Mentor are later-stage target capabilities, not delivered MVP functionality.
+- Link audit covers 18 architecture Markdown files with zero broken relative links.
