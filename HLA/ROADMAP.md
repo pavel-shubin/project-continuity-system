@@ -574,3 +574,21 @@ No P-07 gate closed. Stage 3 remains In Progress; physical audit remains NOT PAS
 - Merged using `expected_head_sha=a729337a296fec3c313fee93542ccdda2700297c`. GitHub returned merged=true; merge commit `8655741893aa07825b1b8091bdf069d98604e4c3`. Post-merge read-back confirms PR #28 closed/merged and main points to the same merge commit.
 - Package 4 explicit FK behavior coverage: 3/60 candidate constraints (FK-018, FK-021, FK-030), including all 3 composite candidates; 57/60 remain without explicit behavior assertions. FK-030 evidence remains bounded synthetic SQLite/PostgreSQL candidate behavior, not full-schema/production validation.
 - Continue Stage 3 with exact-ID FK probe expansion after source-to-probe reconciliation. ADR-009 remains Open; no engine selected; no production DDL/migrations; no P-07 gate closed; physical audit NOT PASSED.
+
+
+## 2026-12-19 — HLA Stage 3: PR #28 merged; Package 4 FK expansion PR #29
+
+### PR #28 owner-authorized merge
+- Pre-merge exact head `a729337a296fec3c313fee93542ccdda2700297c`; current main at pre-merge check `21255728c6f4c6ff9160237a6dad1fcf7642222a`; mergeable=true/clean; exact-head Package 4 CI `50408831860` SUCCESS (SQLite 18/18; PostgreSQL 19/19); Mermaid PR/push CI `50408903714` / `50408831748` SUCCESS.
+- Merged with `expected_head_sha`; merge commit `8655741893aa07825b1b8091bdf069d98604e4c3`. Post-merge PR read-back closed/merged; main read-back matched merge commit. PCS updated and read-back verified.
+
+### Package 4 follow-up — PR #29
+- PR: https://github.com/shubinlabs/human-life-architecture/pull/29; branch `stage-03/pkg04-fk019-020-simple-probes-001`; exact head `93244b4ce390d7ef8a3472f79985f495d28a1ced`; Open/unmerged. No merge authorization for PR #29 has been given.
+- Added matching disposable SQLite/PostgreSQL assertions for FK-015, FK-017, FK-019 and FK-020. FK-015 and FK-017 each test valid reference, missing parent rejection and RESTRICT on parent deletion; FK-019 tests valid/missing content binding and RESTRICT; FK-020 tests missing content and RESTRICT, with valid hierarchy fixture.
+- Coverage report updated to v0.3.0: 7/60 candidate FK constraints have explicit behavior assertions in both engines (4 simple, 3 composite); 53/60 remain untested. The IDs covered are FK-015, FK-017, FK-018, FK-019, FK-020, FK-021 and FK-030. This is bounded synthetic evidence only.
+- Exact-head Package CI: push run `50409881874` SUCCESS; PR run `50409883689` SUCCESS. SQLite 29/29 assertions, artifact `17276311923`; PostgreSQL 30/30 assertions, artifact `17276766670`. Mermaid push run `50409881791` and PR run `50409883720` both SUCCESS. PR body and report read-back updated.
+- Latest PR read-back: still Open/unmerged at exact head above; current main at last check `0014971a40abde380de7ecf9dc8a9d51e554a6ac`; GitHub mergeability currently reports false. Do not merge absent owner authorization; recheck exact base/head/CI/mergeability before any future merge.
+
+### Stage 3 constraints
+- Stage 3 remains In Progress. ADR-009 Open; no engine selected. Physical audit remains NOT PASSED. No P-07 gate closed. No production DDL, ORM schema, migrations or provisioning authorized.
+- Next bounded Package 4 step: reconcile and test FK-016 (content_body.revision_id, PK/FK) and then remaining exact-ID constraints. Package 5 representative workload/benchmark remains blocked on approved workload assumptions/engine decision; Package 6 legal-owner/jurisdiction assessment remains blocked on accountable owner and qualified legal review.
