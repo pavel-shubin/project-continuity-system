@@ -54,3 +54,11 @@
 - Python unittest suite passed on the updated test commit and again on the latest branch head via push-triggered CI. A separate PR-triggered run remained in progress at the last inspection.
 - User confirmed browser app works; recorded only as basic smoke evidence.
 - PR #1 remains open/unmerged and PR #2 remains dirty/not mergeable pending PR #1. No merge or Stage 01 acceptance was performed.
+
+
+## 2026-12-19 — CI gate completed successfully
+
+- Confirmed both push-triggered and PR-triggered application test workflows passed all 18 unit tests on mvp/bootstrap HEAD 2ae3eb3639d03374e2f647c7957a960630bcf6d5.
+- PR #1 now reports mergeable_state=clean but remains open and unmerged pending full functional/API acceptance.
+- PR #2 remains open and dirty/not mergeable, dependent on PR #1.
+- No Stage 01 gap was closed and no architecture approval was inferred from CI success.
