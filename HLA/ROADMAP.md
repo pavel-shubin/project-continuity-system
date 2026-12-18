@@ -638,3 +638,15 @@ No P-07 gate closed. Stage 3 remains In Progress; physical audit remains NOT PAS
 - PR #29 description updated/read back with current head and CI state; remains Open/unmerged. No merge authorization.
 - Package 5 benchmark remains blocked on approved workload assumptions and pinned environment/engine. Package 6 policy remains blocked on accountable owners, jurisdictional facts, qualified legal review and explicit owner approval.
 - Stage 3 In Progress; ADR-009 Open; physical audit NOT PASSED; no P-07 gate closed; no production DDL/migrations/provisioning.
+
+
+## 2026-12-19 — HLA Package 4 FK-026/FK-027 exact-head CI complete
+- Final exact branch/PR head `07abf560fd7ee39b31042bbbd44f1bfe4279d335`.
+- Canonical FK-026 and FK-027 sources confirmed; SQLite assertions FK026-01..05 and FK027-01..04; PostgreSQL PG-46..PG-54. Both include valid references, missing-parent and NULL rejection, and isolated parent-delete RESTRICT checks.
+- Package push `50412002875` SUCCESS: SQLite 53/53, PostgreSQL 54/54, zero failures; artifacts SQLite `17276663447`, PostgreSQL `17276448779`.
+- Package PR `50412008127` SUCCESS: SQLite 53/53, PostgreSQL 54/54, zero failures; artifacts SQLite `17277267451`, PostgreSQL `17277950290`.
+- Mermaid push `50412002887` SUCCESS (artifact `17277129985`); Mermaid PR `50412008004` SUCCESS. All four exact-head workflows green.
+- Coverage matrix v0.7.0: 14/60 (11 simple, 3 composite), 46 remaining. Evidence remains bounded to disposable synthetic schemas.
+- PR #29 description updated with final run IDs/results and read-back verified; remains Open/unmerged. No merge authorization.
+- Package 5 remains blocked on owner-approved workload assumptions and pinned environment/engine. Package 6 remains blocked on accountable owners, jurisdictional facts, qualified legal review and explicit owner approval.
+- Stage 3 In Progress; ADR-009 Open; physical audit NOT PASSED; no P-07 gate closed; no production DDL/migrations/provisioning.
