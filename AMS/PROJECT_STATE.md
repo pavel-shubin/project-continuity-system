@@ -291,3 +291,23 @@ AUDIT-04 finding AUD-04-05 is now LOW / RESOLVED BY APPROVED PACKAGE PRECEDENCE.
 - Latest main CI on acceptance-package HEAD a8b89c629e8a6c51d83f8fdf9f36caa20a0035ab completed SUCCESS: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50408744899.
 - mvp/bootstrap is synchronized at the same HEAD; branch-triggered runs 50408894491 and 50408895345 were still in progress at last inspection. Main is green on current HEAD.
 - No open PRs. PR #1 and #2 remain merged. Stage 01 remains IN_PROGRESS / NOT COMPLETE; the acceptance package is draft-only.
+
+
+## 2026-12-19 — Stage 01 acceptance package A–E approved by user
+
+**Supersedes the stale repository/PR/runtime statements earlier in this reconstructed register.** Canonical AMS repository is https://github.com/shubinlabs/ai-mastery-system. PR #1 and PR #2 are merged; Pages deployment and post-merge application checks passed. Current decision and audit state are recorded in the AMS canonical artifacts.
+
+- User explicitly approved the complete recommended Stage 01 Acceptance Package sections A–E, including every caveat, provenance label, implementation boundary and deferred detail.
+- Canonical decision record: `docs/architecture/STAGE_01_USER_DECISION_2026-12-19.md`.
+- Acceptance package status: USER APPROVED — ARCHITECTURE PACKAGE DISPOSITIONS; NOT final Stage 01 acceptance.
+- FR-001–FR-018, NFR-001–NFR-015 and AC-01–AC-13 accepted as reconstructed baselines, not verbatim originals. ADR-001–010 accepted as reconstructed records. ADR-011–027 accepted only to the extent of recovered titles/anchors; unknown historical text/status remains UNKNOWN.
+- Approved directions: ten-module API boundaries and contract-first REST/OpenAPI/Pydantic; one authoritative writer per data domain; provider-neutral storage and job/event reliability principles; target identity/RBAC/workload identity/sandbox/allowlist/human approval/audit; secrets lifecycle principles; Light/Standard/Extended as planning profiles only; local-first localhost-only deployment constraints; React + Next.js + TypeScript target stack; AI Academy 1.0 as M1 reference with full capability implementation deferred.
+- GAP-032: CLOSED BY EXPLICIT USER-APPROVED RECONSTRUCTION DISPOSITION. Original wording remains unavailable and must not be represented as verbatim.
+- GAP-031: OPEN — independent row-by-row forward/reverse traceability review pending.
+- GAP-033–039: PARTIAL / OPEN — architecture directions approved, but detailed schemas, adapters, queue semantics, sandbox and secret-manager specifics, resource sizing and verification evidence remain.
+- AUDIT-03.5: BLOCKED / NOT PASSED pending independent traceability review and evidence checks.
+- AUDIT-04: PASS WITH OPEN FINDINGS.
+- AUDIT-05: PRELIMINARY / BLOCKED / NOT PASSED; proposal approval does not turn partial evidence into PASS.
+- AUDIT-06: BLOCKED / NOT PASSED.
+- Stage 01 remains IN_PROGRESS / NOT COMPLETE. Stage 02 remains BLOCKED.
+- No Stage 01 final acceptance has been given. A separate explicit user decision is required after all gates pass.
