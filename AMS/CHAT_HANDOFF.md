@@ -45,3 +45,22 @@ Begin the parallel workstreams from issues #3, #4, #5 and #7. Do not ask the use
 
 ## Confidence
 This handoff is a navigation aid. The project registers and canonical source artifacts take precedence.
+
+
+## 2026-12-19 — Latest execution checkpoint
+
+Parallel work packages are tracked in AMS GitHub issues #3–#7. Packages A (#3), B (#4), C (#5), and MVP Quality/Release (#7) are active in parallel; Package D (#6) is gated on A–C.
+
+Architecture drafts now exist on mvp/bootstrap:
+- docs/architecture/REQUIREMENTS_BASELINE.md — reconstructed FR-001–FR-018, NFR-001–NFR-015, and AC-01–AC-13. User authorized reconstruction; original wording must not be claimed as verbatim.
+- docs/architecture/API_DATA_RELIABILITY.md — derived/proposed contracts and matrices for GAP-033–036.
+- docs/architecture/SECURITY_INFRASTRUCTURE.md — derived/proposed specifications for GAP-037–039.
+- docs/architecture/README.md — package index and provenance rules.
+
+All three are drafts only. No architecture gap is closed and no new proposal is approved.
+
+The Python test workflow is now configured. Initial run found two stale structural assertions; tests were aligned to the actual dynamic lesson TOC and reading-position implementation. The 18-test suite passed on the updated test commit, and the push-triggered run passed again on current branch HEAD 2ae3eb3639d03374e2f647c7957a960630bcf6d5. The PR-triggered run and Pages checks were still being processed at the last inspection.
+
+PR #1 remains open/unmerged, current head 2ae3eb3639d03374e2f647c7957a960630bcf6d5. PR #2 remains open/dirty and follows PR #1. Do not merge either until the full quality gate and required checks pass.
+
+Next: continue evidence review of the three architecture drafts, observe all current CI/Pages checks, complete local/API/functional acceptance, then run integrated AUDIT-04–06 after A–C are reviewed. Keep Stage 02 blocked.
