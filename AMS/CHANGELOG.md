@@ -13,7 +13,7 @@
 - Added structural unit tests for lesson count, localization, track completeness, and acceptance sections.
 - Recorded that the current MVP represents A2 as a dedicated course entry because a separate LearningModule entity is not yet implemented.
 - Static content checks passed. Automated tests and local runtime verification remain pending.
-- Feature branch: `pavel-shubin/ai-mastery-system:mvp/bootstrap`; latest commit at this checkpoint: `3fa0a024c07a063c8bc1932a1e32ffaf8d3feaa7`.
+- Feature branch: `shubinlabs/ai-mastery-system:mvp/bootstrap`; latest commit at this checkpoint: `3fa0a024c07a063c8bc1932a1e32ffaf8d3feaa7`.
 
 
 ## 2026-12-19 — AMS repository moved to shubinlabs
@@ -22,3 +22,10 @@
 - Verified that PR #1 (`Restore the complete AMS MVP history on main`) remains open and targets `main` from `mvp/bootstrap`.
 - Verified that the current `main` tree contains only `README.md`; the MVP implementation has not yet been merged into `main`.
 - This is a repository-location update only; it does not change the approved architecture, stage order, or deployment constraints.
+
+## 2026-12-19 — AMS repository and MVP branch review
+- Updated the AMS main README and the `mvp/bootstrap` README to point to `shubinlabs/project-continuity-system`.
+- Inspected PR #1 and confirmed the latest branch head is `3eec778bdbbba2a62f3e85bd8c0ce8e408784bbd`; PR remains open and unmerged.
+- Confirmed `main` currently contains only `README.md`; application files and tests remain on `mvp/bootstrap`.
+- Confirmed the observed GitHub Actions checks are Pages/Jekyll build and deployment, not application unit tests. Python unit tests and local Docker/runtime verification remain pending.
+- No merge, database operation, or change to the approved architecture/stage order was performed.
