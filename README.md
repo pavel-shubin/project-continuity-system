@@ -28,6 +28,8 @@ Project evidence, decisions, requirements, and artifacts must never be mixed acr
 
 At the start of a session, read the relevant project's `PROJECT_STATE.md`, `CHAT_HANDOFF.md`, roadmap, decisions, artifacts, traceability, and open issues. Verify referenced artifacts and versions before relying on them.
 
+After every completed user request, write a concise completion summary to the relevant PCS project record. Include the outcome, changed artifacts and commit/PR references, verification results, decisions, unresolved issues, and next action where applicable. For requests with no durable project impact, do not create an artificial project update; record the completion in the appropriate conversational/session continuity record when one exists. Never claim a PCS update unless the write has been verified.
+
 At each material checkpoint, update the affected registers and `CHANGELOG.md`. Do not mark a decision approved, an artifact stable, or a stage complete without the required approval and evidence.
 
 ## Authority
