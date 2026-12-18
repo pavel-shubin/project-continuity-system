@@ -1,7 +1,14 @@
 # AMS — Project State
 
-**Last updated:** 2026-12-18  
+**Last updated:** 2026-12-19  
 **Confidence:** RECONSTRUCTED from confirmed prior project decisions and current working context.
+
+## Repository location
+
+- Canonical source repository: `https://github.com/shubinlabs/ai-mastery-system`.
+- Default branch: `main`; latest inspected commit: `f3757f6d7acd767a1ee0c711f23f32a3ca491460`.
+- The repository is public and hosted under the `shubinlabs` organization.
+- PR #1, `Restore the complete AMS MVP history on main`, remains OPEN; its source branch is `mvp/bootstrap`. The current `main` tree contains only `README.md`; implementation files remain in the PR branch and are not yet part of `main`.
 
 ## Current stage
 
@@ -60,7 +67,7 @@ This register is a reconstructed starting point, not a substitute for original s
 - The Academy exposes learning modes A, B, AB, and BA. Recommended sequence: AB (A → B).
 - Each practical lesson contains practice, an assignment or capstone, common mistakes, a knowledge check, and completion criteria. Deep lessons contain a lab or capstone, knowledge checks, and completion criteria.
 - The module is integrated into the existing Academy course catalogue and uses the existing lesson-version progress mechanism.
-- Implementation branch: `pavel-shubin/ai-mastery-system:mvp/bootstrap`.
+- Implementation branch: `shubinlabs/ai-mastery-system:mvp/bootstrap`.
 - Latest feature-branch commit at this checkpoint: `3fa0a024c07a063c8bc1932a1e32ffaf8d3feaa7`.
 - Main content file: `app/prompt_engineering_content.py`; integration in `app/main.py`, `app/academy_content.py`, and `app/static/index.html`; structural tests in `tests/test_prompt_engineering_curriculum.py`.
 
