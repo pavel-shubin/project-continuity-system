@@ -170,3 +170,14 @@ This is a user-authorized AI Academy content slice. It does not change the appro
 3. Package A–C evidence review; then independent AUDIT-04–06.
 4. Re-evaluate PR #1; integrate only after all release gates pass. Rebase/reconcile PR #2 only after PR #1; preserve history.
 5. Keep PCS synchronized with exact commits and completed checks.
+
+
+## 2026-12-19 — Platform stack approval and Academy source correction
+
+A prior-conversation retrieval confirmed the user's explicit approval on 2026-12-16 of Stage 01 Package 3 — Platform Architecture — in the proposed configuration, including React + Next.js + TypeScript. The retrieved user approval contains no ADR identifier. No user approval of Vanilla HTML/CSS/JavaScript or later superseding decision was found.
+
+The 25-page Library document "AI Academy 1.0 — Детальная архитектура и план реализации" is a component Architecture Proposal. It recommends preserving the existing Vanilla stack, but that recommendation is superseded for the target platform by the approved Platform Package 3. The current Vanilla HTML/CSS/JavaScript MVP is a legacy implementation baseline; migration planning belongs to Stage 05 / implementation stages. The rest of the Academy proposal remains a valuable source for M1 architecture.
+
+Added ai-mastery-system:mvp/bootstrap/docs/architecture/AI_ACADEMY_ARCHITECTURE_TRACEABILITY.md and aligned MODULE_API_CONTRACTS.md and DATA_OWNERSHIP_MATRIX.md. The Academy source's requirements include independent UI-language and learning-content-language selection, twelve learning directions, exercises/assessments, skills/recommendations and six AI Mentor modes. The current MVP only implements a subset; independent locale selection remains NOT VERIFIED.
+
+AUDIT-04 finding AUD-04-05 is now LOW / RESOLVED BY APPROVED PACKAGE PRECEDENCE. AUDIT-06 no longer treats the target frontend stack as an unresolved decision. The current Vanilla implementation-to-target React/Next.js/TypeScript migration remains a later delivery gap, not a Stage 01 decision ambiguity.
