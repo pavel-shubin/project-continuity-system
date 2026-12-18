@@ -50,3 +50,8 @@ Do not close an issue merely because a correction was proposed. Record verificat
 | PR #2 | Open, dirty/not mergeable; dependent on PR #1. | OPEN / WAIT FOR PR #1 |
 
 No GAP-031–039 is closed by draft creation or test success. Each gap requires evidence review and the appropriate user approval.
+
+
+## CI status correction — 2026-12-19
+
+The PR-triggered Python unit-test run has now completed successfully as well as the push-triggered run. Both passed all 18 tests on current feature-branch HEAD 2ae3eb3639d03374e2f647c7957a960630bcf6d5. PR #1 is now mergeable_state=clean but remains open/unmerged pending full functional acceptance. PR #2 remains dirty/not mergeable. No architecture gap is closed by this CI result.
