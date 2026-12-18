@@ -217,3 +217,10 @@
 - Read-back confirms the homepage cards for AI Academy and Prompt Lab route to their existing views; Playwright coverage added.
 - Post-merge CI checkpoint: Python unit tests, JS syntax and Compose validation passed; Playwright installation and subsequent application/browser checks were still running. Pages build/upload passed; deploy queued.
 - Full verification and deployment status pending final workflow completion.
+
+
+## 2026-12-19 — PR #8 merged and Pages deployment completed
+
+- PR #8 merged to `mvp/bootstrap` at `41d041237fca11fe0fbe9c36026a9820b5b3de9c`; target-branch code read-back confirmed the service-card navigation.
+- Pages workflow 50414425203 completed successfully, including deployment.
+- Application workflow 50414425151: Python tests, JS syntax, Compose config and Playwright installation passed; Docker build/start remained in progress at last refresh. API/browser runtime gates remain unverified.
