@@ -55,3 +55,32 @@ No GAP-031–039 is closed by draft creation or test success. Each gap requires 
 ## CI status correction — 2026-12-19
 
 The PR-triggered Python unit-test run has now completed successfully as well as the push-triggered run. Both passed all 18 tests on current feature-branch HEAD 2ae3eb3639d03374e2f647c7957a960630bcf6d5. PR #1 is now mergeable_state=clean but remains open/unmerged pending full functional acceptance. PR #2 remains dirty/not mergeable. No architecture gap is closed by this CI result.
+
+
+## 2026-12-19 — Current evidence and blockers
+
+| Item | Latest evidence | Status |
+|---|---|---|
+| ADR registry | ADR-001–010 reconstructed; ADR-011–027 titles/anchors recovered from prior context; original files/text/status not in current AMS tree | REVIEW REQUIRED |
+| GAP-031 | Full initial component traceability matrix added | OPEN pending independent verification |
+| GAP-032 | FR/NFR/AC reconstructed and labelled; source wording unavailable | OPEN pending review/disposition |
+| GAP-033 | Detailed proposed module API catalogue added | OPEN pending contract approval and schemas/tests |
+| GAP-034 | Detailed proposed data ownership/lifecycle matrix added | OPEN pending physical schema mapping and approval |
+| GAP-035 | Storage Service Protocol proposal in API_DATA_RELIABILITY.md | OPEN pending approval and test evidence |
+| GAP-036 | Job/Event reliability proposal in API_DATA_RELIABILITY.md | OPEN pending implementation/contract verification |
+| GAP-037 | Security control matrix added; agent runtime controls not implemented in MVP | OPEN |
+| GAP-038 | Secrets control matrix added; managed secret delivery/rotation not implemented | OPEN |
+| GAP-039 | Light/Standard/Extended resource profiles proposed; figures not measured/approved | OPEN |
+| AUDIT-03.5 | Evidence report says BLOCKED / NOT PASSED | BLOCKED |
+| AUDIT-04–06 | Final cross-document and acceptance audit not run | OPEN |
+| MVP browser acceptance | Playwright gate added; first test attempt failed on timing, waits corrected; latest run pending | IN PROGRESS |
+| PR #1 | Head 6d70386004acda0f8c577a8b7a995abc250086fa; mergeable=true, state unstable while checks run | OPEN / DO NOT MERGE |
+| PR #2 | Head 90fe2c9dde72f51e975b66c00734c9cd707c4930; dirty/not mergeable | OPEN / WAIT FOR PR #1 |
+
+Successful CI/API evidence:
+- https://github.com/shubinlabs/ai-mastery-system/actions/runs/50404711297
+- https://github.com/shubinlabs/ai-mastery-system/actions/runs/50404716884
+
+Both completed successfully, including Python unit tests, browser JS syntax, Compose config, Docker build/start, health check, API/curriculum smoke tests and cleanup. Playwright browser acceptance is a newer gate and remains pending; do not conflate the successful API smoke run with full UI acceptance.
+
+No architecture gap is closed by document creation or CI alone.
