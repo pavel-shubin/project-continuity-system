@@ -80,3 +80,12 @@ Record exact version, status, source, and verification evidence. Never infer a f
 
 
 | Independent Traceability Review | 0.1.0 | STRUCTURAL COVERAGE PASS WITH SEMANTIC FINDINGS | ai-mastery-system:main/docs/architecture/TRACEABILITY_INDEPENDENT_REVIEW_2026-12-19.md | 18 FR, 15 NFR, 13 AC IDs present in both matrices; 3 semantic findings remain; GAP-031 open. |
+
+
+## 2026-12-19 — Package B/C detailed specifications
+
+| Artifact | Version | Status | Canonical location | Notes |
+|---|---|---|---|---|
+| Package B/C Detailed Architecture Specifications | 0.1.0 | ARCHITECTURE SPEC COMPLETE — INDEPENDENT REVIEW PENDING | ai-mastery-system:mvp/bootstrap/docs/architecture/PACKAGE_BC_DETAILED_SPECIFICATIONS.md | Defines GAP-033–039 and AC-03–AC-12 architecture contracts; implementation/operational gates remain open. |
+| AUDIT-05 Acceptance Criteria | 0.2.0 | PRELIMINARY — EVIDENCE REVIEW COMPLETE; FINAL INTEGRATED REVIEW PENDING | ai-mastery-system:mvp/bootstrap/docs/architecture/AUDIT_05_ACCEPTANCE_CRITERIA.md | AC-01 PASS; AC-02–AC-12 PASS WITH LIMITATIONS; AC-13 pending final gates. |
+| Stage 01 Acceptance Package | 0.2.0 | USER APPROVED — PACKAGE DISPOSITIONS ONLY | ai-mastery-system:mvp/bootstrap/docs/architecture/STAGE_01_ACCEPTANCE_PACKAGE.md | A–E accepted; no final Stage 01 acceptance. |
