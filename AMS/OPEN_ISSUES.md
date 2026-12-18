@@ -2,15 +2,15 @@
 
 | ID | Issue | Impact | Required action | Status |
 |---|---|---|---|---|
-| GAP-031 | Full FR/NFR → Component matrix missing | Traceability incomplete | Recover source requirements and build matrix | OPEN |
-| GAP-032 | Exact AC-01–AC-13 texts unavailable | Acceptance cannot be verified | Recover original AC or mark reconstructed | OPEN |
-| GAP-033 | Module API Contracts matrix missing | Interface ownership unclear | Build and review contracts | OPEN |
-| GAP-034 | Database Ownership Matrix not approved | Data boundaries unresolved | Define and approve ownership | OPEN |
-| GAP-035 | Storage Service Protocol unresolved | Storage integration incomplete | Specify and review protocol | OPEN |
-| GAP-036 | Background Job/Event Reliability Protocol unresolved | Reliability semantics unclear | Specify retries, idempotency, failure handling | OPEN |
-| GAP-037 | Agent Security Specification incomplete | Agent execution risk | Complete security specification | OPEN |
-| GAP-038 | Secrets Delivery Specification incomplete | Secret exposure risk | Define secure delivery and lifecycle | OPEN |
-| GAP-039 | Exact Infrastructure Profiles not defined | Deployment sizing unclear | Define Light/Standard/Extended profiles | OPEN |
+| GAP-031 | Independent verification of FR/NFR → Component matrix pending | Traceability completeness not yet certified | Review every forward/reverse mapping, decision anchor and evidence path | OPEN |
+| GAP-032 | Original AC-01–AC-13 wording unavailable | Historical fidelity limitation retained; reconstructed baseline explicitly user-approved | Preserve RECONSTRUCTED label and UNKNOWN original wording | CLOSED BY APPROVED DISPOSITION |
+| GAP-033 | Detailed Module API contracts incomplete | Exact schemas/errors/verification not finalized | Complete and verify schemas, errors, versioning and compatibility | PARTIAL / OPEN |
+| GAP-034 | Target data ownership/schema incomplete | Physical MVP schema verified; target schema/migration remains | Complete Academy target schema and future multi-user/tenant migration design | PARTIAL / OPEN |
+| GAP-035 | Storage adapter and failure semantics incomplete | Storage principles/protocol direction approved | Specify adapter, metadata/access/lifecycle/failure behavior and tests | PARTIAL / OPEN |
+| GAP-036 | Queue/worker and fault evidence incomplete | Reliability principles approved | Specify delivery/retry/idempotency, observability, recovery and tests | PARTIAL / OPEN |
+| GAP-037 | Detailed agent security contracts incomplete | Target security principles approved | Specify workload identity, sandbox, tool scopes, approval/audit and tests | PARTIAL / OPEN |
+| GAP-038 | Production secrets delivery details incomplete | Secret lifecycle principles approved | Specify manager, injection, rotation, revocation, redaction and tests | PARTIAL / OPEN |
+| GAP-039 | Quantitative infrastructure sizing incomplete | Planning profiles approved; resource envelopes unmeasured | Measure and validate resource envelopes and portability | PARTIAL / OPEN |
 
 | ACADEMY-A2-VERIFY | A2 Prompt Engineering and shared content presentation are in mvp/bootstrap; Python unit tests and full local AMS runtime acceptance are not yet verified. | A2 cannot be accepted yet | Run the unittest suite; verify RU/EN content, A/B/AB/BA modes, lesson rendering, API behavior, and persisted progress; record evidence. | OPEN |
 | ACADEMY-MODULE-MODEL | Current Academy persistence model has Course and Lesson entities but no separate LearningModule entity; A2 is represented as a dedicated course entry | Formal curriculum hierarchy is not yet represented in the database | Revisit when the planned curriculum data-model slice is implemented; do not expand LMS scope just to complete A2 content | DEFERRED |
