@@ -203,3 +203,15 @@ The currently open P-07 items are Stage 3 data-model evidence gates and unresolv
 - All six execution trackers, package probe sources and P07 evidence register 0.6.6 verified on main.
 - Main CI read-back: evidence workflow 50400120893 SUCCESS; Pages deployment 50400120865 SUCCESS; Mermaid workflow 50400120877 IN_PROGRESS at last check.
 - PCS ROADMAP and CHAT_HANDOFF updated and read back. Stage 3 remains In Progress; P07 gates remain open/deferred as listed; physical audit NOT PASSED.
+
+
+## 2026-12-19 — Current continuation: four focused evidence PRs awaiting owner merge acceptance
+
+HLA main baseline remains e7fad8dfb38ec9496a94aecfbe01c07de264095d. New focused PRs:
+- #15 Package 1 editorial diff/merge evidence — branch stage-03/package-01-editorial-diff-merge-001, head 85efbb85dcaa5286164fb0121e2c6e09d593a9f0; workflow 50401329862 PASS 9/9.
+- #16 Package 2 IAM deny/SoD evidence — branch stage-03/package-02-resolver-hardening-001, head 09594f367fdf75c824f21d3ad07fcceca095122c; workflow 50401336122 PASS 107/107.
+- #17 Package 4 isolated PostgreSQL validation — branch stage-03/package-04-postgres-validation-001, head 16e5eab05ba739d83257e9d67bdbe6f66229ec0a; corrected workflow 50401413819 PASS 14/14 on PostgreSQL 16.6; 13 matched selected constraints align with SQLite 13/13, plus concurrency row-lock test.
+- #18 Package 6 privacy domain/location crosswalk — branch stage-03/package-06-inventory-crosswalk-001, head c8b58f9e0c6aa7bc7750c360082124d56e5334a2; workflow 50401341186 PASS, 108 pairs explicitly UNASSESSED.
+
+Package execution trackers updated on their respective branches. PR diffs reviewed; each contains only the focused workflow, probe and execution-tracker evidence. No owner merge action has been taken. At least one Mermaid validation run succeeded on each exact PR head; duplicate runs were still in progress at handoff.
+Next: obtain owner acceptance to merge PRs #15–#18, then update HLA P07 evidence register and repeat main read-back. Do not close gates or select policies/engines/formats based on these bounded results.
