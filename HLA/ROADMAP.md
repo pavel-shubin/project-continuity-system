@@ -527,3 +527,10 @@ No P-07 gate closed. Stage 3 remains In Progress; physical audit remains NOT PAS
 - Merged using expected_head_sha. GitHub returned merged=true; merge commit `0ebe027f7fc337d8893b849dae3a157d5b16cfad`. Post-merge read-back confirms PR #24 closed/merged and main points to that merge commit.
 - Evidence boundary unchanged: Package 4 FK behavioral coverage is 2/60; ADR-009/P07-G07 remain Open; no engine selection or production DDL/migrations; no P-07 gate closed.
 - Next authorized merge: independently recheck PR #25 head/main/CI/mergeability, then merge with expected_head_sha; after its post-merge verification update PCS before proceeding to PR #26.
+
+
+## 2026-12-19 — Owner-authorized merge: HLA PR #25
+- PR #25 pre-merge recheck: exact head `7dbe12e552180476634ed74262659bc9f7afeefa`; main `0ebe027f7fc337d8893b849dae3a157d5b16cfad`; PR Mermaid run `50407851426` SUCCESS; Package 5 run `50407844939` SUCCESS; push Mermaid run `50407844895` SUCCESS; mergeable=true. GitHub initially transiently returned mergeable=false after PR #24; a subsequent fetch and compare refresh returned mergeable=true, and all pre-merge checks were repeated immediately before merge.
+- Merged with expected_head_sha. GitHub returned merged=true; merge commit `b5fc11e0d2f987e9b4137154369856596affa077`. Post-merge read-back confirms PR #25 closed/merged and main points to this commit.
+- Evidence remains synthetic ACL predicate coverage (821/821); no real IAM adapter/policy, benchmark, query plan, latency or SLO. ADR-010/ADR-011 and P07-G04/PM-AUD-008 remain open/partially addressed; no P-07 gate closed.
+- Next: independently recheck PR #26 head/main/CI/mergeability before merge.
