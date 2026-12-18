@@ -198,7 +198,7 @@ AUDIT-03.5 remains BLOCKED / NOT PASSED; AUDIT-04 PASS WITH OPEN FINDINGS; AUDIT
 
 Canonical report: https://github.com/shubinlabs/ai-mastery-system/blob/main/docs/architecture/TRACEABILITY_INDEPENDENT_REVIEW_2026-12-19.md.
 
-Structural coverage passes for all 18 FR, 15 NFR and 13 AC identifiers in baseline/forward/reverse matrices, plus 6 layers, 10 modules, 9 cross-cutting components and 6 store/interface rows. GAP-031 is CLOSED because three semantic findings need correction: (1) PostgreSQL reverse mapping omits module-owned relational requirements; (2) API Gateway row is inconsistent with REST/OpenAPI interface mapping; (3) Identity & Access row under-maps agent and connector requirements. Correct the matrices and independently re-run the review before closing GAP-031 or passing AUDIT-03.5.
+Structural coverage passed for all 18 FR, 15 NFR and 13 AC identifiers in baseline/forward/reverse matrices, plus 6 layers, 10 modules, 9 cross-cutting components and 6 store/interface rows. The three semantic findings (PostgreSQL relational mapping, API Gateway vs REST/OpenAPI mapping, Identity & Access mapping for agents/connectors) were corrected and independently re-reviewed. GAP-031 is CLOSED BY INDEPENDENT REVIEW; AUDIT-03.5 is PASS WITH LIMITATIONS. See the canonical review report.
 
 
 ## Latest superseding disposition — 2026-12-19
