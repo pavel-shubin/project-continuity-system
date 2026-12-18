@@ -352,3 +352,14 @@ AUDIT-04 finding AUD-04-05 is now LOW / RESOLVED BY APPROVED PACKAGE PRECEDENCE.
 - Package A is COMPLETE WITH LIMITATIONS; original ADR source text/status remains UNKNOWN where unavailable and must not be fabricated.
 - AMS main and mvp/bootstrap synchronized at ba0063122f43ad15315b1ea3815b604aef4e98cc. Latest Application tests run 50412688756 was QUEUED at last check.
 - Packages B/C remain partial/open; Package D remains gated. AUDIT-04 pass with open findings; AUDIT-05 preliminary/blocked; AUDIT-06 blocked. Stage 01 remains incomplete; Stage 02 blocked.
+
+
+## 2026-12-19 — Package B/C detailed architecture specification checkpoint
+
+AMS canonical working branch mvp/bootstrap now contains PACKAGE_BC_DETAILED_SPECIFICATIONS.md (commit 302f50b7e38936ced9138902d6043b578c611532, followed by audit/dashboard documentation updates). It elaborates the already user-approved A–E dispositions; it does not select unapproved vendors or claim future runtime implementation.
+
+- GAP-033–039 now have detailed architecture-level specifications and explicit implementation/operational gates. Do not silently close these implementation gates or claim runtime readiness.
+- AC-03–AC-12 are provisionally PASS WITH LIMITATIONS at architecture-specification level. AC-13 remains pending final integrated gates and separate user acceptance.
+- AUDIT-05 evidence review is complete, but the integrated audit is still pending; AUDIT-06 remains not passed.
+- CI run 50412705311 completed SUCCESS on the detailed-spec commit; all Python, JS, Compose, Playwright install, Docker build/start, health, API/curriculum and browser interaction steps passed. Latest subsequent docs-only commits require their own run observation.
+- Stage 01 remains IN_PROGRESS / NOT COMPLETE; Stage 02 remains BLOCKED. No final Stage 01 acceptance has been given.
