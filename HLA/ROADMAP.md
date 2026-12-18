@@ -319,3 +319,21 @@ Every package follows the same short cycle:
 - Do not start Package 7 audit until all six queues have either complete evidence or explicit, owner-reviewed blocker dispositions.
 
 **Current disposition (superseded by launch record above):** Package 0 is merged; six isolated queues are launched with the dependency limits stated above.
+
+
+## Package 0 accepted; Packages 1–6 launched (2026-12-19)
+
+- PR #8 is merged. GitHub PR API confirms `merged=true`, `merged_at=2026-12-18T22:07:45Z`, merge commit `2699d609f1de2bdc0a4d25e7aec5e76bb798f36c`. The review endpoint returned no reviews. Owner explicitly confirmed this is a single-maintainer repository and instructed removal of the independent-APPROVE requirement. The merge commit records owner-authorized acceptance; no fictitious independent review was created.
+- Canonical HLA `main` read-back confirms exact SHA `2699d609f1de2bdc0a4d25e7aec5e76bb798f36c`, matching PR #8 merge commit. Branch API reports `protected=false`; do not claim required branch protection is enabled.
+- PR #8 final-head checks: 2/2 check-runs completed successfully on `6b45d1a4f918afc84e2e83fa955aec7b78c2c13b`.
+- Launched all six prepared queues from the verified main baseline, each on an isolated branch with a kickoff record and an open PR:
+  - Package 1 — branch `stage-03/package-01-content-format`, PR #9.
+  - Package 2 — branch `stage-03/package-02-identity-authorization`, PR #10.
+  - Package 3 — branch `stage-03/package-03-lifecycle-events`, PR #11; reconciliation starts now, policy-dependent contracts/tests remain gated by Packages 2 and 6.
+  - Package 4 — branch `stage-03/package-04-db-constraints`, PR #12; PostgreSQL runtime validation remains dependent on an isolated PostgreSQL environment.
+  - Package 5 — branch `stage-03/package-05-workload-search-acl`, PR #13; generator/oracle preparation starts now, ACL and performance claims remain gated by Package 2 and owner-approved workload/engine inputs.
+  - Package 6 — branch `stage-03/package-06-privacy-retention`, PR #14; legal conclusions and retention policy remain gated by qualified review and owner approval.
+- Kickoff artifacts: `docs/data-model/execution/PKG-01-EXECUTION.md` through `PKG-06-EXECUTION.md`. These record queue activation only; no tests or package evidence are claimed complete by the kickoff commits.
+- All six PRs are open. Their CI and review/owner acceptance remain pending; merge them individually after checking their diffs and checks. This does not mean the packages themselves are complete.
+- Stage 3 remains In Progress; physical model remains Draft; physical audit remains NOT PASSED. No production SQL/DDL/ORM schema/migrations/provisioning. Package 7 integrated audit must wait for all six packages' evidence or explicit owner-reviewed blocker dispositions.
+- Operating rule clarified by owner: no independent reviewer is required in this single-maintainer repository. Use CI, evidence review and explicit owner acceptance; never fabricate an independent APPROVE.
