@@ -373,3 +373,14 @@ AMS canonical working branch mvp/bootstrap now contains PACKAGE_BC_DETAILED_SPEC
 - Canonical code change: https://github.com/shubinlabs/ai-mastery-system/pull/8; branch `fix/homepage-service-navigation`; head `2395535834471b403ec8ff569bd22cee47f90999`.
 - PR is OPEN and mergeable into `mvp/bootstrap`; not merged. The Application tests workflow currently triggers PR checks only for `main`, so no PR workflow run was created for this correct implementation-branch target. Merge/push to `mvp/bootstrap` should trigger the branch push workflow; verify Python, JS, Compose, Docker/API and Playwright gates after merge.
 - Status: AWAITING ACCEPTANCE / MERGE. Do not mark the change released or runtime-verified yet.
+
+
+## 2026-12-19 — PR #8 merged; post-merge CI in progress
+
+- User authorized merge of AMS PR #8 into `mvp/bootstrap`; GitHub confirmed successful merge.
+- Merge commit: `41d041237fca11fe0fbe9c36026a9820b5b3de9c`. PR: https://github.com/shubinlabs/ai-mastery-system/pull/8.
+- Read-back from `mvp/bootstrap` confirms homepage service-card renderer and delegated click handler are present.
+- Application tests run 50414425151: Python unit tests PASS; browser JavaScript syntax PASS; Docker Compose configuration PASS. Playwright browser installation was still IN_PROGRESS at checkpoint; Docker build/start, health, API and browser smoke tests pending.
+- Pages workflow run 50414425203: build/upload job SUCCESS; deploy job QUEUED at checkpoint.
+- CI links: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50414425151 and https://github.com/shubinlabs/ai-mastery-system/actions/runs/50414425203.
+- Status: MERGED / PARTIAL VERIFICATION. Do not mark fully verified or deployed until both workflows complete and final states are read back.
