@@ -384,3 +384,12 @@ AMS canonical working branch mvp/bootstrap now contains PACKAGE_BC_DETAILED_SPEC
 - Pages workflow run 50414425203: build/upload job SUCCESS; deploy job QUEUED at checkpoint.
 - CI links: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50414425151 and https://github.com/shubinlabs/ai-mastery-system/actions/runs/50414425203.
 - Status: MERGED / PARTIAL VERIFICATION. Do not mark fully verified or deployed until both workflows complete and final states are read back.
+
+
+## 2026-12-19 — PR #8 verification refresh
+
+- PR #8 merged into `mvp/bootstrap` at `41d041237fca11fe0fbe9c36026a9820b5b3de9c`; merged state and target-branch content independently read back.
+- Application tests run 50414425151: Python unit tests PASS; browser JavaScript syntax PASS; Docker Compose config PASS; Playwright browser installation PASS. Docker build/start remains IN_PROGRESS; health, API smoke and Playwright interaction tests have not started. Latest observed run state: IN_PROGRESS, no conclusion; do not report complete CI.
+- Pages workflow run 50414425203: build, artifact upload and deploy job all SUCCESS. This confirms Pages deployment workflow succeeded for the merge commit.
+- Evidence links: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50414425151 ; https://github.com/shubinlabs/ai-mastery-system/actions/runs/50414425203.
+- Change status: MERGED; Pages deployment PASS; application CI PARTIAL / BLOCKED AT DOCKER BUILD-START STEP (still reported in progress at last refresh). No browser runtime result is claimed.
