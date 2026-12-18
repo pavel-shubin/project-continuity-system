@@ -54,3 +54,10 @@
 ## PCS follow-up
 
 This is the first HLA continuity entry found/created in PCS. The other seven required registers (PROJECT_STATE, ROADMAP, DECISIONS, ARTIFACTS, REQUIREMENTS_TRACEABILITY, OPEN_ISSUES, CHANGELOG) still need to be established from canonical HLA documents and evidence. PCS README currently lists only AMS and ECQS; update project boundaries and repository structure when the HLA register set is established.
+
+
+## Clarification — project stage and architecture gaps (2026-12-19)
+
+HLA is at **Stage 3 — Data Model**. Stage 1 (Project Audit) and Stage 2 (Architecture Specification) were accepted on 2026-12-17. Do not describe the AMS Stage 01 GAP-031..039 items as HLA architecture gaps, and do not imply HLA must return to Stage 2 absent a specific verified defect.
+
+The currently open P-07 items are Stage 3 data-model evidence gates and unresolved decisions (ADR-005, ADR-009/010/011, event contracts, privacy/legal, typed-reference resolver, physical constraints and audit/acceptance). These are not, by themselves, evidence that the accepted Stage 2 architecture is incomplete. If a Stage 3 finding requires changing an accepted architectural decision, document the exact conflict/evidence and obtain owner approval under HLA governance.
