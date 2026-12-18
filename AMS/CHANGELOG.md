@@ -224,3 +224,14 @@
 - PR #8 merged to `mvp/bootstrap` at `41d041237fca11fe0fbe9c36026a9820b5b3de9c`; target-branch code read-back confirmed the service-card navigation.
 - Pages workflow 50414425203 completed successfully, including deployment.
 - Application workflow 50414425151: Python tests, JS syntax, Compose config and Playwright installation passed; Docker build/start remained in progress at last refresh. API/browser runtime gates remain unverified.
+
+
+## 2026-12-19 — Package B/C closed with limitations; PR #8 merged
+
+- Closed AMS Issue #4 (Package B) and Issue #5 (Package C) after detailed architecture specification and integrated cross-document review. Runtime and operational implementation gates remain explicitly deferred.
+- GAP-033–039 now have evidence-backed architecture dispositions; do not claim future runtime capabilities as delivered.
+- AUDIT-04 refreshed to 23 architecture Markdown files with zero broken relative links and resolved Platform Package 3 stack precedence.
+- AUDIT-05 records AC-01 PASS, AC-02–AC-12 PASS WITH LIMITATIONS, AC-13 pending final integrated gates.
+- AUDIT-06 remains preliminary pending current-head CI and final review.
+- PR #8 merged into mvp/bootstrap at 41d041237fca11fe0fbe9c36026a9820b5b3de9c; CI run 50414425151 in progress; Pages run 50414425203 build passed and deploy queued.
+- Stage 01 remains IN_PROGRESS / NOT COMPLETE; Stage 02 BLOCKED; separate final user acceptance remains mandatory.
