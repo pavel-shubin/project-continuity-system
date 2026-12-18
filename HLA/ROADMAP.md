@@ -455,3 +455,12 @@ No P-07 gate closed. Stage 3 remains In Progress; physical audit remains NOT PAS
 - Package 1: 962/962 bounded synthetic assertions; artifact `17273172002`; ADR-005/P07-G01 remain Open.
 - Package 3: 8/8 static consistency assertions; exact PR-head artifact `17273242337`; 31 event families, 141 candidate edges, 12 producer modules, 306 lifecycle rows; zero approved edges; EVT-OPEN-001..008 remain Open.
 - No P-07 gate closed by these merges. Stage 3 remains In Progress. Packages 2, 4, 5, 6 and integrated physical audit remain outstanding. Production SQL/DDL/ORM schema/migrations/provisioning and physical-model acceptance remain prohibited pending the established gates and explicit owner acceptance.
+
+
+## 2026-12-19 — HLA P-07 current audit-source reconciliation PR #21
+
+- Opened HLA PR #21: https://github.com/shubinlabs/human-life-architecture/pull/21, branch `stage-03/p07-current-audit-source-sync-001`, exact head `ed335e2286acd040aa42016ec49fc00d00f17f68`, base main `74894411a019d7436d09d774dccc005694c52144`.
+- Corrects stale current-source references in PHYSICAL_MODEL_AUDIT and PHYSICAL_MODEL_REVIEW_REPORT; updates current summary counts to 60 distinct FK child columns / 60 constraints / 63 memberships and 63/104 compact ER nodes with 41 intentional omissions, 63/63 registry mapping and 9/9 Mermaid renders.
+- HLA branch read-back confirms PHYSICAL_MODEL_AUDIT 1.11.8, PHYSICAL_MODEL_REVIEW_REPORT 1.2.32 and P-07 register 0.6.10. Historical dated snapshots remain preserved.
+- PR diff contains exactly these three documents. Exact-head Mermaid checks are queued/in progress at handoff (runs 50404830540 and 50404812419); no successful conclusion is claimed yet. PR #21 remains open/unmerged pending exact-head CI and owner acceptance.
+- No P-07 gate closed; P07-G10 remains NOT PASSED, P07-G11 not prepared, Stage 3 In Progress. No SQL/DDL/migrations or production implementation.
