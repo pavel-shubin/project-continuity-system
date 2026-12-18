@@ -270,3 +270,15 @@ Current dispositions:
 - Application CI 50414425151: Python unit tests, browser JS syntax, Compose validation and Playwright installation all SUCCESS. Docker build/start step remains IN_PROGRESS at last refresh; health/API/browser smoke tests are still pending. Run has no terminal conclusion yet: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50414425151.
 - Pages workflow 50414425203: build, upload and deploy jobs SUCCESS: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50414425203.
 - Do not claim full application CI or browser verification. Follow up by refreshing run 50414425151; if it eventually fails, inspect job logs and remediate. If it completes, record health/API/Playwright outcomes.
+
+
+## 2026-12-19 — Current handoff after Package B/C and PR #8
+
+- Do not ask the user to approve package A–E again; approval is already canonical.
+- Packages B/C are architecture-complete with limitations; Issues #4/#5 closed. Detailed evidence: ai-mastery-system:mvp/bootstrap/docs/architecture/PACKAGE_BC_DETAILED_SPECIFICATIONS.md.
+- GAP-033–039 have explicit architecture specifications and deferred delivery gates; do not misreport them as operationally delivered.
+- AUDIT-04 PASS WITH OPEN FINDINGS; 23 architecture Markdown links checked, zero broken; Platform Package 3 stack precedence resolved.
+- AUDIT-05 AC-01 PASS; AC-02–AC-12 PASS WITH LIMITATIONS at architecture level; AC-13 pending final integrated audit.
+- AUDIT-06 preliminary/not passed pending current-head CI and final integrated review.
+- PR #8 merged into mvp/bootstrap at 41d041237fca11fe0fbe9c36026a9820b5b3de9c. App workflow 50414425151 in progress: Python, JS syntax, Compose config and Playwright install passed; Docker build/start in progress; API/browser smoke pending. Pages workflow 50414425203 build/upload passed; deploy pending.
+- Next: observe both workflows; if green, fast-forward mvp/bootstrap to main without rewriting history; update/read back AMS dashboard/audits and PCS; finish AUDIT-05/06 with Stage 01 still IN_PROGRESS until separate user acceptance.
