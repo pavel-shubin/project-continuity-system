@@ -252,3 +252,13 @@ Current dispositions:
 - Read-back verification confirmed the updated renderer, delegated click handler, styles and test assertions. No runtime/browser execution has yet been performed.
 - CI note: `.github/workflows/application-tests.yml` runs PR checks only when the PR base is `main`; this PR correctly targets `mvp/bootstrap`, so no PR run exists. After authorized merge, inspect the push-triggered workflow for `mvp/bootstrap` and require all configured gates to pass.
 - Next action: merge PR #8 when authorized; then verify actual merged head and CI (Python tests, JS syntax, Compose, Docker startup, API smoke and Playwright browser smoke). Do not claim overall AMS MVP or architecture-stage completion from this UI slice.
+
+
+## 2026-12-19 — PR #8 merge and verification checkpoint
+
+- PR #8 merged into `mvp/bootstrap` with merge commit `41d041237fca11fe0fbe9c36026a9820b5b3de9c`: https://github.com/shubinlabs/ai-mastery-system/pull/8.
+- Read-back of `app/static/index.html` on `mvp/bootstrap` confirms both available homepage services are wired to their existing views.
+- Application CI run 50414425151: Python unit tests, browser JS syntax and Compose validation passed. Playwright installation in progress at checkpoint; Docker build/start, health, API smoke and Playwright browser smoke pending.
+- Pages workflow 50414425203: build and artifact upload passed; deploy job queued.
+- Links: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50414425151 ; https://github.com/shubinlabs/ai-mastery-system/actions/runs/50414425203.
+- Next: refresh both run statuses, inspect failed/pending job steps if any, and update PCS with terminal evidence. Do not claim complete validation/deployment before then.
