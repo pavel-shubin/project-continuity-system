@@ -1,6 +1,6 @@
 # AMS — Project State
 
-**Last updated:** 2026-12-17  
+**Last updated:** 2026-12-18  
 **Confidence:** RECONSTRUCTED from confirmed prior project decisions and current working context.
 
 ## Current stage
@@ -49,3 +49,33 @@ Recover and verify canonical AMS source documents and exact FR/NFR requirements;
 ## Confidence notes
 
 This register is a reconstructed starting point, not a substitute for original specifications, ADR files, or verification evidence. Unknown exact texts and stage details must remain marked UNKNOWN until sourced.
+
+
+## AI Academy — A2 Prompt Engineering (2026-12-18)
+
+**Status:** CONTENT IMPLEMENTED IN FEATURE BRANCH — RUNTIME VERIFICATION PENDING.
+
+- Added ten bilingual lessons for A2 Prompt Engineering.
+- Stack A is the practical track; Stack B is separately authored deep content.
+- The Academy exposes learning modes A, B, AB, and BA. Recommended sequence: AB (A → B).
+- Each practical lesson contains practice, an assignment or capstone, common mistakes, a knowledge check, and completion criteria. Deep lessons contain a lab or capstone, knowledge checks, and completion criteria.
+- The module is integrated into the existing Academy course catalogue and uses the existing lesson-version progress mechanism.
+- Implementation branch: `pavel-shubin/ai-mastery-system:mvp/bootstrap`.
+- Latest feature-branch commit at this checkpoint: `3fa0a024c07a063c8bc1932a1e32ffaf8d3feaa7`.
+- Main content file: `app/prompt_engineering_content.py`; integration in `app/main.py`, `app/academy_content.py`, and `app/static/index.html`; structural tests in `tests/test_prompt_engineering_curriculum.py`.
+
+### Implementation boundary
+
+The current Academy persistence model has Course and Lesson entities but no separate LearningModule entity. To avoid a schema migration and keep the work content-first, A2 is currently surfaced as a dedicated Academy course entry with A2.1–A2.10 lesson codes. This is a documented MVP representation, not a claim that the formal module-level data model is complete.
+
+### Verification state
+
+- Static curriculum checks: PASSED (10 lesson records; English/Russian content for both tracks; practice/lab, knowledge-check, and acceptance sections; A/B/AB/BA sequence mapping).
+- Automated unittest file: ADDED, NOT YET EXECUTED.
+- Local Docker/database seeding, API responses, UI behavior, locale switching, mode selection, and persisted progress: NOT YET VERIFIED.
+
+Do not mark A2 as accepted until the automated tests and local runtime checks pass.
+
+### Governance
+
+This is a user-authorized AI Academy content slice. It does not change the approved architecture baseline, the eight-stage AMS roadmap, or the current Stage 01 status. Stage 01 remains IN_PROGRESS and NOT COMPLETE; no later stage is declared complete by this work.
