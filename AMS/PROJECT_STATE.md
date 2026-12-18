@@ -9,6 +9,8 @@
 - Default branch: `main`; latest inspected commit: `f3757f6d7acd767a1ee0c711f23f32a3ca491460`.
 - The repository is public and hosted under the `shubinlabs` organization.
 - PR #1, `Restore the complete AMS MVP history on main`, remains OPEN; its source branch is `mvp/bootstrap`. The current `main` tree contains only `README.md`; implementation files remain in the PR branch and are not yet part of `main`.
+- Latest inspected `mvp/bootstrap` head after the repository-link correction: `3eec778bdbbba2a62f3e85bd8c0ce8e408784bbd`.
+- The Pages workflow on the prior PR head completed successfully, but its jobs were Jekyll build/deploy only. The latest head has a Pages `build` check queued; no application unit-test check is configured or evidenced.
 
 ## Current stage
 
@@ -78,7 +80,8 @@ The current Academy persistence model has Course and Lesson entities but no sepa
 ### Verification state
 
 - Static curriculum checks: PASSED (10 lesson records; English/Russian content for both tracks; practice/lab, knowledge-check, and acceptance sections; A/B/AB/BA sequence mapping).
-- Automated unittest file: ADDED, NOT YET EXECUTED.
+- Automated unittest files: `tests/test_prompt_engineering_curriculum.py` and `tests/test_content_presentation.py` are present; NOT YET EXECUTED.
+- GitHub Actions checks observed so far validate GitHub Pages/Jekyll publication, not the Python application tests.
 - Local Docker/database seeding, API responses, UI behavior, locale switching, mode selection, and persisted progress: NOT YET VERIFIED.
 
 Do not mark A2 as accepted until the automated tests and local runtime checks pass.
