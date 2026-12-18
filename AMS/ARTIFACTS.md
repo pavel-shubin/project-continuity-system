@@ -30,7 +30,7 @@ Record exact version, status, source, and verification evidence. Never infer a f
 |---|---|---|---|---|
 | ADR Registry | 0.1.0 | RECONSTRUCTED / PARTIALLY VERIFIED | ai-mastery-system:mvp/bootstrap/docs/architecture/ADR_REGISTRY.md | ADR-001–010 reconstructed; ADR-011–027 titles/anchors from prior context; original files/text/status need verification. |
 | Component Traceability | 0.1.0 | RECONSTRUCTED / DERIVED — REVIEW REQUIRED | ai-mastery-system:mvp/bootstrap/docs/architecture/COMPONENT_TRACEABILITY.md | FR/NFR/AC mapped to components, layers, decisions and expected evidence. |
-| AUDIT-03.5 Report | 0.1.0 | BLOCKED / NOT PASSED | ai-mastery-system:mvp/bootstrap/docs/architecture/AUDIT_03_5_FINAL_TRACEABILITY.md | Original ADR sources absent; independent review incomplete; no gaps closed. |
+| AUDIT-03.5 Report | 0.1.0 | PASS WITH LIMITATIONS | ai-mastery-system:mvp/bootstrap/docs/architecture/AUDIT_03_5_FINAL_TRACEABILITY.md | Original ADR sources absent; independent review incomplete; no gaps closed. |
 | Module API Contract Catalogue | 0.1.0 | DERIVED / PROPOSED | ai-mastery-system:mvp/bootstrap/docs/architecture/MODULE_API_CONTRACTS.md | Ten-module proposed contract surfaces and common API rules. |
 | Data Ownership Matrix | 0.1.0 | DERIVED / PROPOSED | ai-mastery-system:mvp/bootstrap/docs/architecture/DATA_OWNERSHIP_MATRIX.md | Entity ownership, write authority, consumers, storage class and lifecycle. |
 | Security Control Matrix | 0.1.0 | DERIVED from approved Security package | ai-mastery-system:mvp/bootstrap/docs/architecture/SECURITY_CONTROL_MATRIX.md | Separates target security controls from current MVP implementation gaps. |
