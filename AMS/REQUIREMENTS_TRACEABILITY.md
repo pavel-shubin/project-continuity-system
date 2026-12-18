@@ -82,3 +82,9 @@ AUDIT-04 cross-document consistency now PASS WITH OPEN FINDINGS. All 18 architec
 - All layers/modules/cross-cutting components/stores/interfaces have initial reverse FR/NFR/AC mapping; independent row-by-row review remains.
 - Physical progress tables are single-user (no user_id/tenant_id); multi-user expansion requires schema/auth migration.
 - AUDIT-04 PASS WITH OPEN FINDINGS; AUDIT-03.5 blocked; Stage 01 incomplete.
+
+## User approval of reconstructed baseline — 2026-12-19
+
+The user explicitly approved Stage 01 Acceptance Package section A. FR-001–FR-018, NFR-001–NFR-015 and AC-01–AC-13 are accepted as reconstructed working baselines, not verbatim historical texts. ADR-001–ADR-010 are accepted as reconstructed records. ADR-011–ADR-027 are accepted only to the extent of supported recovered titles/anchors; unavailable original text, rationale, alternatives, dates and statuses remain UNKNOWN. This is an approved provenance disposition, not source recovery.
+
+GAP-032 is CLOSED BY APPROVED DISPOSITION. GAP-031 remains OPEN pending independent review of the forward and reverse matrices. AUDIT-03.5 remains BLOCKED / NOT PASSED until independent mapping verification and all remaining evidence checks pass. Canonical decision record: ai-mastery-system:main/docs/architecture/STAGE_01_USER_DECISION_2026-12-19.md.
