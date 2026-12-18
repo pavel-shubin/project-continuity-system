@@ -21,3 +21,22 @@ Record exact version, status, source, and verification evidence. Never infer a f
 | Architecture Working Package Index | 0.1.0 | DRAFT | ai-mastery-system:mvp/bootstrap/docs/architecture/README.md | Index of Stage 01 working artifacts and provenance rules. |
 | Application Tests Workflow | 1.0.0 | IMPLEMENTED; push-triggered tests PASS | ai-mastery-system:mvp/bootstrap/.github/workflows/application-tests.yml | Python unittest workflow; PR-triggered run still pending at last inspection. |
 | Content Presentation Test Corrections | 1.0.1 | IMPLEMENTED; CI PASS | ai-mastery-system:mvp/bootstrap/tests/test_content_presentation.py | Updated stale assertions to match dynamic TOC and readingStorageKey implementation; 18 tests passed. |
+
+
+
+## 2026-12-19 — Stage 01 consolidated artifacts
+
+| Artifact | Version | Status | Canonical location | Notes |
+|---|---|---|---|---|
+| ADR Registry | 0.1.0 | RECONSTRUCTED / PARTIALLY VERIFIED | ai-mastery-system:mvp/bootstrap/docs/architecture/ADR_REGISTRY.md | ADR-001–010 reconstructed; ADR-011–027 titles/anchors from prior context; original files/text/status need verification. |
+| Component Traceability | 0.1.0 | RECONSTRUCTED / DERIVED — REVIEW REQUIRED | ai-mastery-system:mvp/bootstrap/docs/architecture/COMPONENT_TRACEABILITY.md | FR/NFR/AC mapped to components, layers, decisions and expected evidence. |
+| AUDIT-03.5 Report | 0.1.0 | BLOCKED / NOT PASSED | ai-mastery-system:mvp/bootstrap/docs/architecture/AUDIT_03_5_FINAL_TRACEABILITY.md | Original ADR sources absent; independent review incomplete; no gaps closed. |
+| Module API Contract Catalogue | 0.1.0 | DERIVED / PROPOSED | ai-mastery-system:mvp/bootstrap/docs/architecture/MODULE_API_CONTRACTS.md | Ten-module proposed contract surfaces and common API rules. |
+| Data Ownership Matrix | 0.1.0 | DERIVED / PROPOSED | ai-mastery-system:mvp/bootstrap/docs/architecture/DATA_OWNERSHIP_MATRIX.md | Entity ownership, write authority, consumers, storage class and lifecycle. |
+| Security Control Matrix | 0.1.0 | DERIVED from approved Security package | ai-mastery-system:mvp/bootstrap/docs/architecture/SECURITY_CONTROL_MATRIX.md | Separates target security controls from current MVP implementation gaps. |
+| Infrastructure Profiles | 0.1.0 | DERIVED / PROPOSED | ai-mastery-system:mvp/bootstrap/docs/architecture/INFRASTRUCTURE_PROFILES.md | Light/Standard/Extended planning envelopes; not measured or approved. |
+| Architecture 1.0.0 Candidate | 0.9.0-candidate | CONSOLIDATED / NOT APPROVED | ai-mastery-system:mvp/bootstrap/docs/architecture/ARCHITECTURE_1.0.0_CANDIDATE.md | Consolidates layers, modules, decisions, contracts, security, operations, roadmap and open gates. |
+| MVP Acceptance Matrix | 0.1.0 | IN PROGRESS | ai-mastery-system:mvp/bootstrap/docs/architecture/MVP_ACCEPTANCE_MATRIX.md | Records automated/manual evidence and open UI checks. |
+| API Smoke Tests | 0.1.0 | IMPLEMENTED; CI PASS | ai-mastery-system:mvp/bootstrap/tests/smoke_api.py | Docker-backed health, curriculum, RU/EN, A2, progress isolation, Prompt Lab CRUD, 404. |
+| Browser Smoke Tests | 0.1.0 | IMPLEMENTED; CI PENDING | ai-mastery-system:mvp/bootstrap/tests/browser_smoke.mjs | Playwright A/B/AB/BA, reader/fullscreen, templates, theme, responsive layout. |
+| Application Tests Workflow | 1.1.0 | IMPLEMENTED; API gate PASS; browser gate pending | ai-mastery-system:mvp/bootstrap/.github/workflows/application-tests.yml | Python, JS syntax, Compose config, Docker, API and Playwright gates. |
