@@ -128,3 +128,13 @@ Remaining Academy-specific gap: independent UI-language and learning-content-lan
 AUDIT-04 is now PASS WITH OPEN FINDINGS. Cross-document consistency is verified; remaining ADR/requirements provenance, proposal approvals and acceptance criteria are tracked separately under AUDIT-03.5, AUDIT-05 and AUDIT-06. No GAP is closed by this pass.
 
 PR #1 and PR #2 are merged. GitHub Pages deploy passed; post-merge main app CI passed. Stage 01 remains IN_PROGRESS; Stage 02 blocked.
+
+
+## Traceability and schema update — 2026-12-19
+
+- GAP-031: forward and reverse matrices now exist; all layer/module/cross-cutting/data store/interface mappings are represented. Draft complete; independent review and provenance still open.
+- GAP-034: physical SQLAlchemy schema inventory and constraints verified from canonical source. Target Academy model remains broader; multi-user needs user/tenant migration.
+- AUDIT-04 PASS WITH OPEN FINDINGS; 19 architecture Markdown files, zero broken relative links.
+- PR #1 and PR #2 merged; Pages deploy and post-merge app tests passed.
+- main HEAD d41a91074b663300a48acdf5ceef79438236004d; mvp/bootstrap 1583abf41023f16db9b00237bf9ad25c27844d86. Latest main CI queued at last inspection; previous docs-only runs passed.
+- Stage 01 remains IN_PROGRESS / NOT COMPLETE; AUDIT-03.5/05/06 and GAP-031–039 remain open; Stage 02 blocked.
