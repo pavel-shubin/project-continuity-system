@@ -305,3 +305,12 @@ The branch updates current audit/report references and summary counts only. Bran
 - Merged with expected-head SHA precondition. Merge commit: `9ff537fc5a3014030511b9f0194a4c0086d6dfa0`. Post-merge read-back: PR #22 closed/merged; HLA main at the merge commit; `docs/data-model/P07_TYPED_REFERENCE_GAP_MATRIX.md` present on main (blob `a3c40f3750181dd64c31b4758f03435179def830`).
 - Evidence boundary unchanged: 8/31 typed-reference fields have bounded test-double evidence; 23/31 remain unexecuted. ADR-010 Open; PM-AUD-002 Partially Addressed; P07-G03/P07-G09 Open. Proposed TR-OPEN-009..013 are not approved decisions. No P-07 gate closed; no production SQL/DDL/ORM schema/migrations/provisioning.
 - Stage 3 remains In Progress. Continue independent Package 4/5/6 workstreams while respecting Package 2 dependencies and owner-policy gaps.
+
+
+## 2026-12-19 — HLA Package 4 FK execution coverage reconciliation / PR #24
+
+- After PR #22 merge, continued Package 4 by reconciling the 60 candidate local FK IDs in `PHYSICAL_FK_COLUMN_RECONCILIATION.md` against the actual Package 4 SQLite/PostgreSQL probe DDL and assertions.
+- Opened PR #24: https://github.com/shubinlabs/human-life-architecture/pull/24; branch `stage-03/pkg04-fk-execution-coverage-001`; exact head `2d8f72fb717ce85810415f2b5e8dbc534da70ee1`; base main `9ff537fc5a3014030511b9f0194a4c0086d6dfa0`.
+- Added `P07_PACKAGE_04_FK_EXECUTION_COVERAGE.md` 0.1.0. Explicit FK behavioral assertions cover only FK-018 and FK-021 in both engines: 2/60 distinct candidate constraints. The 58 remaining IDs are enumerated. FK-015/FK-017/FK-020 appear in synthetic DDL/valid fixtures but lack explicit violation assertions; FK-030 is absent from these probes. Cycle-trigger checks are not counted as FK checks.
+- PR #24 is open and mergeable on initial read-back. Exact-head push Mermaid run `50406053942` was queued at the last check; no PR-event run was yet listed, so CI is not yet confirmed complete. No merge performed.
+- This is documentary coverage reconciliation only. ADR-009/P07-G07 remain Open; PM-AUD-006 remains static/documentary only; no engine selected, no production DDL/migrations, no P-07 gate closed. Stage 3 remains In Progress.
