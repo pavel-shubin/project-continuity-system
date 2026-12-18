@@ -627,3 +627,14 @@ No P-07 gate closed. Stage 3 remains In Progress; physical audit remains NOT PAS
 - Coverage report v0.6.0: 12/60 explicit FK behavior assertions (9 simple, 3 composite); 48 remain. Evidence remains bounded to disposable synthetic schemas.
 - PR #29 title/body updated and read-back verified. PR remains Open/unmerged. Latest main `670b89d840f0738e251de2f3028e810fcabbe7b2`; PR branch 22 ahead / 11 behind (diverged), GitHub mergeable=true. No merge authorization; do not merge.
 - Packages 5 and 6 retain all owner/legal gates. Stage 3 In Progress; ADR-009 Open; physical audit NOT PASSED; no P-07 gate closed; no production DDL/migrations/provisioning.
+
+
+## 2026-12-19 — HLA Package 4 FK-026/FK-027 probes (CI pending)
+- Canonical reconciliation/integrity matrix confirm FK-026 `science.argument_component.argument_id → argument_record.id` and FK-027 `science.evidence_component.evidence_id → evidence_record.id`; both NOT NULL / ON DELETE RESTRICT.
+- Added SQLite FK026-01..05 and FK027-01..04 assertions, including NULL rejection and isolated parent-delete fixtures. PostgreSQL PG-46..PG-54 equivalents.
+- Coverage matrix v0.7.0: 14/60 explicit FK behavior assertions (11 simple, 3 composite); 46 remain. Table rows and remaining-ID list updated.
+- Current branch head `fd354a56f2e3de52ee4fe65322c03c70b066fe83`. Exact-head CI: Package push `50411836563` and PR `50411844593` — SQLite SUCCESS, PostgreSQL still initializing; Mermaid push `50411836886` and PR `50411844624` still running. Validation is PARTIAL until all four finish successfully.
+- Initial attempt at head `bb27a233a516903dc2482bc9d6286c385dae479c` failed because the FK-026 parent-delete fixture lacked a child row; corrected with an isolated child fixture. Earlier attempts are superseded; do not count them as passing.
+- PR #29 description updated/read back with current head and CI state; remains Open/unmerged. No merge authorization.
+- Package 5 benchmark remains blocked on approved workload assumptions and pinned environment/engine. Package 6 policy remains blocked on accountable owners, jurisdictional facts, qualified legal review and explicit owner approval.
+- Stage 3 In Progress; ADR-009 Open; physical audit NOT PASSED; no P-07 gate closed; no production DDL/migrations/provisioning.
