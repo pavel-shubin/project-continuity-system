@@ -56,3 +56,22 @@ Verify the A2 feature branch locally before acceptance:
 8. Record test output and defects in the AMS registers.
 
 Do not mark A2 accepted until these checks pass. Do not change the AMS stage order or claim Stage 01 completion.
+
+
+## 2026-12-19 — Current synchronization checkpoint
+
+The local clone is clean on `mvp/bootstrap` at `a7dae0582a894ecf45b879fe132d8d007ee341dd`; `origin` is the canonical `shubinlabs/ai-mastery-system` repository and fetch has completed. The local branch is 83 commits behind. GitHub compare independently confirms a strict fast-forward: 83 commits ahead on remote, 0 behind, merge base equal to local HEAD, and no local-only commits.
+
+**Next immediate action on the user's Mac:**
+
+```bash
+git pull --ff-only origin mvp/bootstrap
+git status --short --branch
+git rev-parse HEAD
+```
+
+Expected new HEAD: `3eec778bdbbba2a62f3e85bd8c0ce8e408784bbd`, provided the remote branch has not advanced again. Do not use reset, rebase, force push, or modify `main`.
+
+Then run application tests (`python3 -m unittest discover -s tests -v`), validate Docker Compose, rebuild/start the local stack without deleting the PostgreSQL volume, and verify health/API/UI, RU/EN content, A/B/AB/BA modes, lesson version selection, reader behavior, and persisted progress. Record actual outputs and defects; do not mark MVP/A2 accepted before evidence.
+
+PR #1 remains OPEN and unmerged. Keep it that way until local verification and acceptance review are complete.
