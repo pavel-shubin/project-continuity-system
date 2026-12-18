@@ -62,3 +62,16 @@
 - PR #1 now reports mergeable_state=clean but remains open and unmerged pending full functional/API acceptance.
 - PR #2 remains open and dirty/not mergeable, dependent on PR #1.
 - No Stage 01 gap was closed and no architecture approval was inferred from CI success.
+
+
+## 2026-12-19 — Architecture traceability and expanded quality gate
+
+- Recovered ADR-011–ADR-027 titles and known decision anchors from prior project continuity. Original ADR files/text/statuses remain unverified and are explicitly labelled.
+- Added ADR_REGISTRY.md, COMPONENT_TRACEABILITY.md and AUDIT_03_5_FINAL_TRACEABILITY.md. AUDIT-03.5 result is BLOCKED / NOT PASSED; no gap closed.
+- Added MODULE_API_CONTRACTS.md and DATA_OWNERSHIP_MATRIX.md for detailed GAP-033/034 coverage.
+- Added SECURITY_CONTROL_MATRIX.md and INFRASTRUCTURE_PROFILES.md for GAP-037–039. Security controls absent from MVP and proposed resource envelopes are explicitly identified.
+- Added ARCHITECTURE_1.0.0_CANDIDATE.md (0.9.0-candidate), consolidating the architecture without claiming final approval.
+- Added tests/smoke_api.py and expanded application-tests.yml to run Docker-backed API acceptance. CI push run 50404711297 and PR run 50404716884 passed all steps.
+- Added Playwright browser acceptance tests. Initial browser run found an asynchronous UI timing issue in the test assertion, not yet confirmed as an application defect; explicit waits were added. Latest browser-enabled runs are still pending.
+- Added MVP_ACCEPTANCE_MATRIX.md to distinguish CI evidence, user-confirmed smoke testing, and unverified UI behavior.
+- PR #1 remains open/unmerged pending the expanded browser gate and final functional review. PR #2 remains dirty/not mergeable until PR #1 integration and re-evaluation.
