@@ -60,3 +60,9 @@ Record exact version, status, source, and verification evidence. Never infer a f
 
 
 | AUDIT-04 Cross-Document Consistency | 0.1.1 | PASS WITH OPEN FINDINGS | ai-mastery-system:main/docs/architecture/AUDIT_04_CROSS_DOCUMENT_CONSISTENCY.md | 18 architecture Markdown files; zero broken relative links; no unresolved cross-document contradictions. Provenance/approval findings remain elsewhere. |
+
+
+
+| Reverse Component Traceability | 0.1.0 | DERIVED / REVIEW REQUIRED | ai-mastery-system:main/docs/architecture/COMPONENT_REQUIREMENT_TRACEABILITY.md | Reverse mapping from layers/modules/cross-cutting components/stores/interfaces to FR/NFR/AC. |
+| Physical MVP Schema Inventory | 0.1.0 | VERIFIED FROM CODE | ai-mastery-system:main/docs/architecture/DATA_OWNERSHIP_MATRIX.md | SQLAlchemy table, FK, uniqueness and cascade inventory; single-user schema limitations. |
+| Stage 01 Dashboard | 0.1.1 | CURRENT | ai-mastery-system:main/docs/architecture/STAGE_01_STATUS.md | Updated with AUDIT-04 pass, merged PRs, Pages deploy and reverse traceability. |
