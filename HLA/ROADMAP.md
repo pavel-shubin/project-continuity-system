@@ -650,3 +650,16 @@ No P-07 gate closed. Stage 3 remains In Progress; physical audit remains NOT PAS
 - PR #29 description updated with final run IDs/results and read-back verified; remains Open/unmerged. No merge authorization.
 - Package 5 remains blocked on owner-approved workload assumptions and pinned environment/engine. Package 6 remains blocked on accountable owners, jurisdictional facts, qualified legal review and explicit owner approval.
 - Stage 3 In Progress; ADR-009 Open; physical audit NOT PASSED; no P-07 gate closed; no production DDL/migrations/provisioning.
+
+
+## 2026-12-19 — HLA Package 4: all 60 candidate local FK probes implemented and validated
+
+- Continued HLA PR #29 on branch `stage-03/pkg04-fk019-020-simple-probes-001`; exact head `82fc3ec2ddd6b169e56ab6ba251dce46d5f71497`. Reconciled the remaining 46 IDs against the canonical FK column reconciliation and physical integrity matrix.
+- Added isolated synthetic SQLite and PostgreSQL behavioral probes for FK-001–FK-014, FK-028–FK-029 and FK-031–FK-060. Each tests valid reference acceptance, missing-parent rejection, nullability and ON DELETE RESTRICT. FK-050 and FK-052 correctly accept NULL; the other 44 reject NULL.
+- Coverage report `P07_PACKAGE_04_FK_EXECUTION_COVERAGE.md` v0.8.0: **60/60** candidate local FK constraints have explicit behavioral assertions in both engines (57 simple, 3 composite); zero remain without explicit behavioral assertions.
+- Exact-head package push run `50413855851` SUCCESS and PR run `50413858525` SUCCESS. Each: SQLite 237/237, PostgreSQL 238/238, zero failures. Artifacts: push SQLite `17276864784`, push PostgreSQL `17279065058`; PR SQLite `17278127331`, PR PostgreSQL `17276864863`.
+- Exact-head Mermaid push `50413855853` SUCCESS (artifact `17278896507`); Mermaid PR `50413858490` SUCCESS (artifact `17277468775`). All four exact-head workflows green.
+- PR #29 title/body updated and read-back verified: https://github.com/shubinlabs/human-life-architecture/pull/29. PR remains Open/unmerged; no merge authorization. Latest PR read-back: head `82fc3ec2ddd6b169e56ab6ba251dce46d5f71497`, state Open, merged=false.
+- Evidence is limited to disposable per-constraint synthetic schemas for the 46 new simple FKs; no full owning-module schema, live catalog, production DDL/migrations, ORM, RLS, backup/restore or representative workload was validated. ADR-009 remains Open; no engine selected; no P-07 gate closed.
+- Package 5 benchmark remains blocked on owner-approved workload assumptions and pinned environment/engine. Package 6 privacy/retention/legal policy remains blocked on accountable owners, jurisdictional facts, qualified legal review and explicit owner approval.
+- Stage 3 remains In Progress. No production SQL/DDL/ORM schema/migrations/provisioning. Do not merge PR #29 without separate explicit owner authorization.
