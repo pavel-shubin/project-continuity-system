@@ -179,3 +179,19 @@ The currently open P-07 items are Stage 3 data-model evidence gates and unresolv
 - Package 1/5 initial runs failed on probe/harness issues; fixes were committed and reruns passed. Preserve initial failures as historical CI records; do not report every run as green.
 - These results are bounded and do not close P07 gates. Stage 3 remains In Progress; physical audit remains NOT PASSED; no production DDL or physical-model acceptance.
 - Next: synchronize HLA evidence gate register and PCS read-back; inspect latest PR heads/checks and integrate evidence branches without independent-reviewer requirement.
+
+
+## 2026-12-19 — Packages 1–6 merged; current HLA baseline
+
+- All six package PRs are merged:
+  - PR #9 → e7fad8dfb38ec9496a94aecfbe01c07de264095d (Package 1 + shared evidence register 0.6.6)
+  - PR #10 → 94a190da4b43ae300b76299fd64e7dc09e57d084 (Package 2)
+  - PR #11 → c6a49b1a5ec26e3c01221711086bf8b9e06e9d36 (Package 3)
+  - PR #12 → 034461640a12e4fd3efe948dd2de632cf2633765 (Package 4)
+  - PR #13 → 3eb6d31289c1bc1219aba783b238a781b70a40ed (Package 5)
+  - PR #14 → 59c91c10921760cfe7610d04d71dd0837710f572 (Package 6)
+- Canonical HLA main now reads back at e7fad8dfb38ec9496a94aecfbe01c07de264095d. All six execution trackers, six probe scripts and P07 evidence register 0.6.6 were read back from main.
+- Successful package runs: 50399627091 (P1), 50399753119 (P2), 50399759026 (P3), 50399764318 (P4), 50399769752 (P5), 50399773671 (P6). Initial P1/P5 failures remain in Actions history; fixes and successful reruns are recorded.
+- Main HEAD workflows triggered: evidence run 50400120893; Mermaid run 50400120877; Pages deployment run 50400120865. Read final conclusions before declaring main integration checks complete.
+- No P-07 gate closed by branch merges. Package evidence is bounded; P07-G10 physical audit remains NOT PASSED, P07-G11 not prepared, Stage 3 In Progress. No production SQL/DDL/ORM schema/migrations/provisioning.
+- Operating rule unchanged: single maintainer; no independent APPROVE requirement. CI, evidence review and explicit owner acceptance govern merges.
