@@ -102,3 +102,14 @@ Canonical detailed specification: ai-mastery-system:mvp/bootstrap/docs/architect
 - AC-10: secret custody/delivery/rotation/revocation/redaction and local rules defined — PASS WITH LIMITATIONS; managed secret service and drills remain later gates.
 - AC-11/12: infrastructure profile semantics, topology, observability and backup/restore procedure defined — PASS WITH LIMITATIONS; measurements and restore drill remain operational gates.
 - AC-13 remains pending final integrated audits and separate user acceptance. Stage 01 remains incomplete; Stage 02 blocked.
+
+
+## 2026-12-19 — Package B/C architecture disposition and PR #8
+
+- Packages B/C are architecture-complete with limitations; AMS Issues #4 and #5 are closed. Canonical technical specification: ai-mastery-system:mvp/bootstrap/docs/architecture/PACKAGE_BC_DETAILED_SPECIFICATIONS.md.
+- GAP-033–039 have explicit architecture-level definitions and deferred implementation gates. Do not report adapters, workers, sandbox, managed secrets, measured profiles or restore drills as delivered.
+- AC-01 PASS; AC-02–AC-12 PASS WITH LIMITATIONS at architecture level; AC-13 pending final audits.
+- AUDIT-04 PASS WITH OPEN FINDINGS; 23 architecture Markdown files checked, zero broken relative links.
+- AUDIT-05 evidence review complete but final integrated pass pending; AUDIT-06 preliminary/not passed.
+- PR #8 merged into mvp/bootstrap at 41d041237fca11fe0fbe9c36026a9820b5b3de9c. App CI run 50414425151 still in progress at checkpoint.
+- Stage 01 remains IN_PROGRESS / NOT COMPLETE; Stage 02 BLOCKED until all gates and separate explicit user acceptance.
