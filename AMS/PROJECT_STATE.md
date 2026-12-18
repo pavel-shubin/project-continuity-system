@@ -10,7 +10,7 @@
 - The repository is public and hosted under the `shubinlabs` organization.
 - PR #1, `Restore the complete AMS MVP history on main`, remains OPEN; its source branch is `mvp/bootstrap`. The current `main` tree contains only `README.md`; implementation files remain in the PR branch and are not yet part of `main`.
 - Latest inspected `mvp/bootstrap` head after the repository-link correction: `3eec778bdbbba2a62f3e85bd8c0ce8e408784bbd`.
-- The Pages workflow on the prior PR head completed successfully, but its jobs were Jekyll build/deploy only. The latest head has a Pages `build` check queued; no application unit-test check is configured or evidenced.
+- The Pages workflow on the prior PR head completed successfully, but its jobs were Jekyll build/deploy only. The latest head has a Pages `build` check in progress; no application unit-test check is configured or evidenced.
 
 ## Current stage
 
