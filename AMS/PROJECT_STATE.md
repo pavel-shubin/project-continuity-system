@@ -250,3 +250,15 @@ AUDIT-04 finding AUD-04-05 is now LOW / RESOLVED BY APPROVED PACKAGE PRECEDENCE.
 - PR #1 and PR #2 are merged; Pages deploy and post-merge main app tests passed.
 - Current AMS main HEAD: d41a91074b663300a48acdf5ceef79438236004d. Working mvp/bootstrap HEAD: 1583abf41023f16db9b00237bf9ad25c27844d86 (behind main by the latest docs-only commits; no divergent commits).
 - Latest main docs-only application CI run 50408342700 was queued at last inspection; earlier main docs-only runs 50408200991 and 50408219090 passed. Several intermediate runs were still in progress. Use the latest-head run as authoritative; no code changes are pending.
+
+
+## 2026-12-19 — Final session checkpoint
+
+- Canonical AMS main HEAD: 8633fa1cf1b8632180a38bcf18e1005c88cbd307.
+- Working branch mvp/bootstrap fast-forwarded to the same HEAD 8633fa1cf1b8632180a38bcf18e1005c88cbd307. No rebase, force push or history rewrite.
+- PR #1 merged normally (43b4e18c1fc4af0d3f60761c0735125edf7b1ae6); PR #2 merged normally (b76c9e08b1921de3440db79fc72782c528afb41a). Both closed/merged.
+- GitHub Pages deployment succeeded (50407471338); post-merge main application tests passed (50407471335).
+- Full API + Playwright push/PR gates passed on 44d492c and ababdc1. Browser coverage includes A/B/AB/BA, reader/fullscreen, TOC/navigation, progress storage, templates, theme, mobile, callout and SVG flowchart.
+- AUDIT-04 PASS WITH OPEN FINDINGS; 19 architecture Markdown files have zero broken relative links. Forward and reverse traceability matrices exist. Physical SQLAlchemy MVP schema and constraints are documented.
+- AUDIT-03.5 remains BLOCKED / NOT PASSED; AUDIT-05 remains preliminary/partial; AUDIT-06 remains BLOCKED. GAP-031–039 remain OPEN pending review/approval/evidence. Stage 01 remains IN_PROGRESS / NOT COMPLETE; Stage 02 remains blocked.
+- Latest docs-only CI run on d41a9107 was still in progress at last inspection; latest head 8633fa1 is a docs/status-only update and its CI run may be queued. Earlier code and post-merge application gates passed. No further code changes are pending.
