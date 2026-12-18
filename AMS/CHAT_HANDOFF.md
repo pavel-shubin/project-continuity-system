@@ -98,3 +98,12 @@ Quality gate:
 Current Stage 01 status: IN_PROGRESS / NOT COMPLETE; GAP-031–039 open; AUDIT-03.5 blocked; AUDIT-04–06 open; Stage 02 blocked.
 
 Next: finish current Playwright gate, update MVP acceptance matrix, independently review Packages A–C, then complete AUDIT-04–06 and ordered PR integration. No user action currently required.
+
+
+## Platform stack / Academy source update — 2026-12-19
+
+The target frontend stack is resolved by explicit user approval on 2026-12-16: Platform Architecture Package 3 accepted React + Next.js + TypeScript. The approval record retrieved from prior conversation has no ADR identifier. No later approval of Vanilla or superseding decision was found.
+
+The Library AI Academy 1.0 proposal's Vanilla stack recommendation is superseded for the target platform. The current Vanilla MVP is a legacy implementation baseline; migration planning belongs to Stage 05 / implementation stages. The proposal's remaining Academy scope, API, data, localization, AI Mentor and acceptance requirements remain useful. See AI_ACADEMY_ARCHITECTURE_TRACEABILITY.md.
+
+Independent UI-language and learning-content-language selection is a source requirement and remains NOT VERIFIED in current MVP. The frontend stack conflict is resolved; no user decision is needed on it.
