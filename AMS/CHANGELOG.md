@@ -29,3 +29,13 @@
 - Confirmed `main` currently contains only `README.md`; application files and tests remain on `mvp/bootstrap`.
 - Confirmed the observed GitHub Actions checks are Pages/Jekyll build and deployment, not application unit tests. Python unit tests and local Docker/runtime verification remain pending.
 - No merge, database operation, or change to the approved architecture/stage order was performed.
+
+
+## 2026-12-19 — Local synchronization and MVP acceptance package prepared
+
+- Inspected the user's local Git output: clean working tree, `mvp/bootstrap` at `a7dae05`, correct `origin`, fetch completed, 83 commits behind, and no local-only commits.
+- Independently compared the local commit with GitHub's `mvp/bootstrap`: strict fast-forward confirmed (83 ahead, 0 behind; identical merge base).
+- Prepared the safe local synchronization step: `git pull --ff-only origin mvp/bootstrap`. No reset, rebase, merge commit, force push, or change to `main`.
+- Reconfirmed PR #1 remains open/unmerged and mergeable; defer merge until app tests and runtime acceptance are complete.
+- Created one execution package: fast-forward and verify; run Python unit tests; validate/rebuild Docker Compose without volume deletion; check API health, UI, RU/EN, A/B/AB/BA, lesson versions, reader/navigation and progress persistence; record evidence and defects.
+- Test execution and local runtime verification remain PENDING; no acceptance claim made.
