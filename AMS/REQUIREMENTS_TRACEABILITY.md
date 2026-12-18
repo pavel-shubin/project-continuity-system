@@ -32,3 +32,16 @@ Canonical working artifact: ai-mastery-system:mvp/bootstrap/docs/architecture/RE
 ## Rules
 
 Do not invent historical wording, quantitative SLOs, priorities, owners, or missing decision numbers. Preserve the reconstructed labels and provenance. Package A must review the mappings; Package D must independently audit consistency and acceptance. Stage 01 remains IN_PROGRESS until all evidence gates pass and the user explicitly accepts it.
+
+
+## Detailed traceability artifact update — 2026-12-19
+
+Canonical detailed matrix: ai-mastery-system:mvp/bootstrap/docs/architecture/COMPONENT_TRACEABILITY.md.
+
+- FR-001–FR-018: each reconstructed functional requirement is mapped to primary module/platform component, architecture layer, known decision anchors and expected verification evidence.
+- NFR-001–NFR-015: each reconstructed quality/security/operations requirement is mapped to cross-cutting components/layers and evidence expectations.
+- AC-01–AC-13: each reconstructed acceptance criterion is mapped to requirements/components and an evidence artifact.
+- ADR-001–ADR-010: reconstructed registry exists in ADR_REGISTRY.md under explicit user authorization.
+- ADR-011–ADR-027: titles and known decision anchors recovered from prior continuity; original source files and full decision/status history remain unverified.
+
+AUDIT-03.5 is documented as BLOCKED / NOT PASSED. GAP-031/032 remain OPEN pending independent review and explicit disposition. The matrix is not proof that all ten modules are implemented; the MVP implements only a subset.
