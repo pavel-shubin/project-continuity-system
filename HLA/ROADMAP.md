@@ -376,3 +376,17 @@ Every package follows the same short cycle:
 - Main-branch GitHub Pages deployment 50400120865: SUCCESS.
 - Main-branch Mermaid rendering workflow 50400120877: still IN_PROGRESS at last read-back; do not claim final Mermaid integration check passed yet.
 - All six package-specific workflows passed on their package branch heads. Package 1's latest stress run on the final PR head also passed (50399931071); the successful Mermaid validation on that same head is 50399931159.
+
+
+## 2026-12-19 — Parallel package execution checkpoint 002 (PRs #15–#18)
+
+Independent work continued without reopening accepted design decisions. Four focused evidence PRs are open against HLA main:
+
+- PR #15 Package 1 editorial diff/merge: run 50401329862 SUCCESS, 9/9 logical-path merge assertions across A/B/C; one synthetic F-02 diff comparison (A title/body 2/3 changed lines; B 2/2; C 2/2). This is bounded serialized-view evidence, not human usability research or migration compatibility. ADR-005 remains Open.
+- PR #16 Package 2 IAM deny/SoD: run 50401336122 SUCCESS, 107/107 in-memory test-double assertions including expired session, revoked grant, stale policy version, invalid scope, self-grant and self-approval. No production owner adapters; 23/31 typed-reference fields remain blocked. ADR-010 remains Open.
+- PR #17 Package 4 PostgreSQL: corrected run 50401413819 SUCCESS, 14/14 on isolated PostgreSQL 16.6 (13 selected constraints matching SQLite probe plus bounded concurrent-writer lock test). Earlier PostgreSQL run 50401020921 used an incorrect synthetic subtype-slot shape and is troubleshooting history only. 13 matched selected invariants passed in both SQLite 3.46.1 and PostgreSQL 16.6. This is not full schema validation or engine selection; ADR-009 remains Open.
+- PR #18 Package 6 privacy crosswalk: run 50401341186 SUCCESS, 108 rows (12 domains × 9 processing locations), all explicitly UNASSESSED because source does not map each domain to each location. Zero legal decisions/retention periods inferred; LDM-OPEN-011 remains Deferred/Open.
+
+All four PRs have focused package workflows successful; Mermaid validation has at least one successful run on each exact PR head, with duplicate Mermaid runs still completing at last read. PRs #15–#18 remain open pending owner merge acceptance. No independent reviewer is required in this single-maintainer repository.
+
+No P-07 gate closed. Stage 3 remains In Progress; physical audit remains NOT PASSED; no production DDL/migrations, selected engine/content format, full IAM matrix, approved event edges, workload baseline or legal retention policy.
