@@ -100,3 +100,14 @@ The currently open P-07 items are Stage 3 data-model evidence gates and unresolv
 - Once the gate is satisfied: launch Packages 1, 2, 4 and 6 independently; start Package 3 reconciliation but defer policy-dependent contracts/tests until Packages 2 and 6 prerequisites are met; start Package 5 generator/oracle preparation but defer ACL/performance claims until Package 2 contracts and approved workload/engine inputs exist.
 - No package branches were created and no implementation was started by this preparation. Package 0 remains pending; Stage 3 remains In Progress; physical model remains Draft; physical audit remains NOT PASSED; production SQL/DDL/ORM schema/migrations/provisioning remain prohibited.
 - Next operational step: monitor PR #8 final-head CI and review/acceptance. Do not infer readiness from an earlier commit's successful run or a partially green status.
+
+
+## HLA PR #8 — ready for review, awaiting acceptance (2026-12-19)
+
+- Rechecked canonical PR #8 at final head `6b45d1a4f918afc84e2e83fa955aec7b78c2c13b`, base `76c91eef9d35b29b22f0160300bebe0817e818c7`; 8 files changed; diff is limited to baseline/version/evidence/handoff synchronization.
+- GitHub Actions workflow `HLA Mermaid validation` completed successfully on the exact final head. GitHub reports two check-runs, both `completed/success`. No failing check-run was observed.
+- PR was changed from Draft to Ready for review. Description now records final-head CI success and explicitly says independent/owner review and acceptance are still pending.
+- PR has no review submissions or discussion comments yet. The current integration identity is the PR author, so no self-approval is claimed or submitted.
+- Branch protection/ruleset remains unverified because the GitHub integration cannot read that endpoint. PR mergeability reports clean/true; this does not replace review acceptance.
+- **Package 0 is not accepted yet.** Do not merge or launch Packages 1–6 until an authorized independent/owner review acceptance is recorded and the PR is merged. Stage 3 remains In Progress; physical audit remains NOT PASSED; physical model remains Draft; production SQL/DDL/ORM schema/migrations/provisioning remain prohibited.
+- Next action requiring owner/reviewer: review and approve PR #8 in GitHub. After approval, merge PR #8, verify merge commit and main read-back, then launch prepared Packages 1, 2, 4 and 6 concurrently; start bounded preparation for 3 and 5 subject to the recorded dependencies.
