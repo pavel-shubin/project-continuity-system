@@ -166,3 +166,16 @@ The currently open P-07 items are Stage 3 data-model evidence gates and unresolv
 - Canonical HLA main advanced after the PR merge to `3a54e4a65a7ff184a25f4b52f285e2e0f65a1a8b` due project-state/handoff synchronization commits. The six package branches intentionally remain rooted at the accepted Package 0 merge baseline `2699d609f1de2bdc0a4d25e7aec5e76bb798f36c`; reconcile the documentation-only main delta before integrating package PRs.
 - Post-merge Actions read-back: Mermaid rendering, P-07.5 evidence probes and deploy each have successful check-runs; duplicate/cancelled workflow runs are also present. No failing conclusion was observed; do not represent every run as successful.
 - Package trackers are not completed evidence; no P-07 gate has been closed by creating them.
+
+
+## 2026-12-19 — Execution checkpoint 001: six packages
+
+- Package 1 branch head: f8bbcfd6852c63028e7c70fab0d2afa382e43dec; CI run 50399627091 PASS (278/278).
+- Package 2 branch head: 6bb3d994d24343ced36257621f5c4d2862904a80; CI run 50399357207 PASS (31 fields reconciled; 8 test-double-covered, 23 blocked).
+- Package 3 branch head: 94ccdd824da74c795108761171a1541fe6fc4d33; CI run 50399394299 PASS (31 candidate families / 141 candidate consumer rows; all deferred).
+- Package 4 branch head: d6457167217975b22c143e46648a37d341952d4e; CI run 50399467260 PASS (13/13 selected SQLite candidate constraints; PostgreSQL remains unrun).
+- Package 5 branch head: 53a849ad834eca6491c3ca647d51434fd885ca0a; CI run 50399631658 PASS (821/821 synthetic ACL assertions).
+- Package 6 branch head: eba38f20ffb55912345fb036d81523b4455614f2; CI run 50399551989 PASS (12 data domains / 9 processing locations).
+- Package 1/5 initial runs failed on probe/harness issues; fixes were committed and reruns passed. Preserve initial failures as historical CI records; do not report every run as green.
+- These results are bounded and do not close P07 gates. Stage 3 remains In Progress; physical audit remains NOT PASSED; no production DDL or physical-model acceptance.
+- Next: synchronize HLA evidence gate register and PCS read-back; inspect latest PR heads/checks and integrate evidence branches without independent-reviewer requirement.
