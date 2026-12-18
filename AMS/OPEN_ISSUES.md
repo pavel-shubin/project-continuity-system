@@ -34,3 +34,19 @@
 
 ## Rule
 Do not close an issue merely because a correction was proposed. Record verification evidence and approval where required.
+
+
+## Latest execution evidence — 2026-12-19
+
+| Work item | Latest evidence | Status |
+|---|---|---|
+| Architecture source recovery | PCS tree contains continuity registers but no original ADR/specification files; AMS feature branch did not contain an architecture source package. User authorized reconstruction of missing FR/NFR, AC-01–AC-13, ADR-001–010 with explicit labels. | IN PROGRESS |
+| Reconstructed requirements | docs/architecture/REQUIREMENTS_BASELINE.md added; FR/NFR and AC text clearly labelled RECONSTRUCTED, not verbatim. | REVIEW REQUIRED |
+| API/data/reliability | docs/architecture/API_DATA_RELIABILITY.md added for GAP-033–036. | DERIVED / PROPOSED |
+| Security/infrastructure | docs/architecture/SECURITY_INFRASTRUCTURE.md added for GAP-037–039. | DERIVED / PROPOSED |
+| Automated tests | Added application-tests workflow; corrected two stale assertions; 18-test suite passed on current branch push run. PR-triggered run was still in progress at last inspection. | PASS (push run); PR run pending |
+| Browser smoke test | User confirmed app opens and works in browser. | PASS (basic smoke only) |
+| PR #1 | Open, latest head 2ae3eb3; mergeable but unstable while checks run. | OPEN / DO NOT MERGE YET |
+| PR #2 | Open, dirty/not mergeable; dependent on PR #1. | OPEN / WAIT FOR PR #1 |
+
+No GAP-031–039 is closed by draft creation or test success. Each gap requires evidence review and the appropriate user approval.
