@@ -393,3 +393,15 @@ AMS canonical working branch mvp/bootstrap now contains PACKAGE_BC_DETAILED_SPEC
 - Pages workflow run 50414425203: build, artifact upload and deploy job all SUCCESS. This confirms Pages deployment workflow succeeded for the merge commit.
 - Evidence links: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50414425151 ; https://github.com/shubinlabs/ai-mastery-system/actions/runs/50414425203.
 - Change status: MERGED; Pages deployment PASS; application CI PARTIAL / BLOCKED AT DOCKER BUILD-START STEP (still reported in progress at last refresh). No browser runtime result is claimed.
+
+
+## 2026-12-19 — Package B/C architecture complete; PR #8 merged
+
+- Package B issue #4 CLOSED with architecture limitations recorded: detailed module API/data ownership/storage/job-event specifications are complete; operation-level schemas, adapter/worker runtime and tests remain delivery gates.
+- Package C issue #5 CLOSED with architecture limitations recorded: agent security/secrets/infrastructure/operations baseline complete; sandbox/secret-manager runtime, measured resource profiles and restore drill remain delivery gates.
+- GAP-033–039 have explicit architecture-level specifications and deferred implementation gates. Do not claim those runtime capabilities are delivered.
+- AUDIT-04 PASS WITH OPEN FINDINGS; 23 architecture Markdown files checked, zero broken relative links. Platform Package 3 precedence resolved.
+- AUDIT-05: AC-01 PASS; AC-02–AC-12 PASS WITH LIMITATIONS at architecture-specification level; AC-13 pending final integrated gates.
+- AUDIT-06 remains PRELIMINARY / NOT PASSED pending current-head application CI, final PCS reconciliation and final review.
+- PR #8 merged into mvp/bootstrap at 41d041237fca11fe0fbe9c36026a9820b5b3de9c; homepage service-card navigation changes and Playwright assertions are included. Application test run 50414425151 is still in progress: Python/JS/Compose passed; Playwright install passed; Docker build/start in progress; API/browser tests pending. Pages run 50414425203 build/upload passed; deploy pending.
+- Stage 01 remains IN_PROGRESS / NOT COMPLETE; Stage 02 remains BLOCKED; separate explicit final user acceptance is still required.
