@@ -10,3 +10,14 @@
 
 ## Registration rule
 Record exact version, status, source, and verification evidence. Never infer a file path or claim an artifact is committed without checking GitHub.
+
+
+
+| Artifact | Version | Status | Canonical location | Confidence / Notes |
+|---|---|---|---|---|
+| Requirements Baseline | 0.1.0 | RECONSTRUCTED — REVIEW REQUIRED — NOT APPROVED | ai-mastery-system:mvp/bootstrap/docs/architecture/REQUIREMENTS_BASELINE.md | FR-001–018, NFR-001–015, AC-01–13 reconstructed from approved architecture decisions; original full wording not preserved. |
+| API, Data & Reliability Contracts | 0.1.0 | DERIVED / PROPOSED — REVIEW REQUIRED | ai-mastery-system:mvp/bootstrap/docs/architecture/API_DATA_RELIABILITY.md | Working artifacts for GAP-033–036; no gap closed. |
+| Security, Secrets & Infrastructure | 0.1.0 | DERIVED / PROPOSED — REVIEW REQUIRED | ai-mastery-system:mvp/bootstrap/docs/architecture/SECURITY_INFRASTRUCTURE.md | Working artifacts for GAP-037–039; no gap closed. |
+| Architecture Working Package Index | 0.1.0 | DRAFT | ai-mastery-system:mvp/bootstrap/docs/architecture/README.md | Index of Stage 01 working artifacts and provenance rules. |
+| Application Tests Workflow | 1.0.0 | IMPLEMENTED; push-triggered tests PASS | ai-mastery-system:mvp/bootstrap/.github/workflows/application-tests.yml | Python unittest workflow; PR-triggered run still pending at last inspection. |
+| Content Presentation Test Corrections | 1.0.1 | IMPLEMENTED; CI PASS | ai-mastery-system:mvp/bootstrap/tests/test_content_presentation.py | Updated stale assertions to match dynamic TOC and readingStorageKey implementation; 18 tests passed. |
