@@ -98,3 +98,15 @@ Record exact version, status, source, and verification evidence. Never infer a f
 
 
 | Homepage Service Navigation | 0.1.0 | MERGED; PAGES DEPLOYED; APPLICATION CI PARTIAL | ai-mastery-system:mvp/bootstrap (`app/static/index.html`) | PR #8 merged at 41d041237fca11fe0fbe9c36026a9820b5b3de9c. Python, JS syntax, Compose and Playwright installation passed; Docker build/start still in progress, API/browser smoke pending. Pages deployment workflow 50414425203 succeeded. |
+
+
+## 2026-12-19 — Package B/C and PR #8 current status
+
+| Artifact | Version | Status | Canonical location | Notes |
+|---|---|---|---|---|
+| Package B/C Detailed Architecture Specifications | 0.1.0 | ARCHITECTURE COMPLETE WITH LIMITATIONS | ai-mastery-system:mvp/bootstrap/docs/architecture/PACKAGE_BC_DETAILED_SPECIFICATIONS.md | Architecture contracts for GAP-033–039 and AC-03–AC-12; runtime/operational gates deferred. |
+| AUDIT-04 Cross-Document Consistency | 0.2.0 | PASS WITH OPEN FINDINGS | ai-mastery-system:mvp/bootstrap/docs/architecture/AUDIT_04_CROSS_DOCUMENT_CONSISTENCY.md | 23 Markdown files; zero broken relative links; stack precedence resolved. |
+| AUDIT-05 Acceptance Criteria | 0.2.0 | PRELIMINARY — EVIDENCE REVIEW COMPLETE | ai-mastery-system:mvp/bootstrap/docs/architecture/AUDIT_05_ACCEPTANCE_CRITERIA.md | AC-01 PASS; AC-02–AC-12 PASS WITH LIMITATIONS; AC-13 pending integrated final gates. |
+| AUDIT-06 Final Architecture Review | 0.1.0 | PRELIMINARY / NOT PASSED | ai-mastery-system:mvp/bootstrap/docs/architecture/AUDIT_06_FINAL_ARCHITECTURE_REVIEW.md | Awaiting current-head CI and final integrated review. |
+| Stage 01 Dashboard | 0.1.0 | IN_PROGRESS / NOT COMPLETE | ai-mastery-system:mvp/bootstrap/docs/architecture/STAGE_01_STATUS.md | Package B/C issues closed with limitations; separate Stage 01 acceptance remains required. |
+| Homepage Service Navigation | 0.1.0 | MERGED; CI IN PROGRESS | ai-mastery-system:mvp/bootstrap/app/static/index.html | PR #8 merge 41d041; Playwright checks added; runtime gate pending. |
