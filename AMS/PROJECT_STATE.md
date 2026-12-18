@@ -195,3 +195,17 @@ AUDIT-04 finding AUD-04-05 is now LOW / RESOLVED BY APPROVED PACKAGE PRECEDENCE.
 - Found the 25-page Library AI Academy 1.0 Architecture Proposal and mapped it in AI_ACADEMY_ARCHITECTURE_TRACEABILITY.md. Its independent UI/content language requirement is not yet verified in the current MVP; full curriculum/AI Mentor/exercises/assessment are later-stage target capabilities.
 - Platform stack is resolved by explicit user approval on 2026-12-16 of Package 3: React + Next.js + TypeScript. The Academy proposal's Vanilla stack recommendation is superseded for target platform architecture. Current Vanilla MVP is a legacy baseline; migration belongs to Stage 05/implementation planning. Exact ADR ID for Package 3 was not in retrieved approval record.
 - AUDIT-04 finding AUD-04-05 is LOW / RESOLVED BY APPROVED PACKAGE PRECEDENCE. AUDIT-04/05/06 remain preliminary/blocked for other reasons; Stage 01 remains IN_PROGRESS / NOT COMPLETE; GAP-031–039 remain open; Stage 02 blocked.
+
+
+## 2026-12-19 — Browser acceptance expanded and current audit scope
+
+- Latest completed Playwright push/PR runs on commit ababdc14ee12404f8ae78bce25ec543ba14357ad both passed:
+  - https://github.com/shubinlabs/ai-mastery-system/actions/runs/50406759970
+  - https://github.com/shubinlabs/ai-mastery-system/actions/runs/50406766757
+- The browser suite now verifies Academy A/B/AB/BA modes; reader panel/fullscreen; TOC; previous/next navigation; local reading-position storage; seven templates; theme; mobile layout; and a rendered callout plus interactive SVG flowchart.
+- API smoke tests continue to pass: health, five courses/44 lessons, RU/EN content retrieval, A2 ten lessons and dual-track metadata, Stack A/B retrieval, independent base/advanced progress, Prompt Lab CRUD, 404.
+- Latest mvp/bootstrap HEAD is 4cfb2a5295ba86511575f861ffb1c739218f29d5. Latest push run 50406970083 and PR run 50406977601 are pending/in progress at last inspection.
+- PR #1 remains open, head 4cfb2a5295ba86511575f861ffb1c739218f29d5, mergeable=true / mergeable_state=unstable while checks run. PR #2 remains open/dirty and based on older main.
+- Main HEAD 77f8d992616d9f8d934f91046b1236eba67becce includes the user/org commit "Create static.yml" plus the earlier canonical PCS location update. PR #1 base ref metadata still reports older f3757f6; compare shows current main has two commits not in the PR branch. A normal merge commit (not rebase/squash/force) will preserve both main commits and the feature history if/when release gates pass.
+- Academy source mapping, target Platform stack approval and architecture-vs-implementation distinction are documented. Platform Package 3 React + Next.js + TypeScript is explicitly approved; Academy Vanilla stack note is superseded for target platform. Independent UI/content language selection remains not verified in the MVP.
+- Stage 01 remains IN_PROGRESS / NOT COMPLETE. AUDIT-03.5 blocked; AUDIT-04/05/06 preliminary/blocked; GAP-031–039 open; Stage 02 blocked.
