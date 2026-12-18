@@ -474,3 +474,12 @@ No P-07 gate closed. Stage 3 remains In Progress; physical audit remains NOT PAS
 - Five additional TR identifiers are marked as proposals only, not owner-approved decisions. No new target kinds, resolver policies, permissions or implementation semantics are inferred.
 - Both exact-head Mermaid checks completed SUCCESS on `c6c370dbe705d657d8874631555277fb5b8b1e2a`: PR-event run `50405536588` and push-event run `50405521757`; rendered artifact `17273409405`. PR #22 is mergeable and remains open/unmerged pending explicit owner acceptance.
 - ADR-010 remains Open; PM-AUD-002 Partially Addressed; P07-G03/P07-G09 open; no P-07 gate closed. No production SQL/DDL/migrations.
+
+
+## 2026-12-19 — HLA Package 2 PR #22 accepted and merged
+
+- User explicitly accepted PR #22 and authorized merge after fresh verification. Immediately before merge: PR open/unmerged, exact head `c6c370dbe705d657d8874631555277fb5b8b1e2a`, base/main `155aa362fbcc3ede8e9ecfa74e48efb58d3200dc`, mergeable=true.
+- Exact-head Mermaid CI: PR run `50405536588` SUCCESS; push run `50405521757` SUCCESS; rendered artifact `17273409405`. Combined commit status endpoint returned no additional status entries.
+- Merged with expected-head SHA precondition. Merge commit: `9ff537fc5a3014030511b9f0194a4c0086d6dfa0`. Post-merge read-back: PR #22 closed/merged; HLA main at the merge commit; `docs/data-model/P07_TYPED_REFERENCE_GAP_MATRIX.md` present on main (blob `a3c40f3750181dd64c31b4758f03435179def830`).
+- Evidence boundary unchanged: 8/31 typed-reference fields have bounded test-double evidence; 23/31 remain unexecuted. ADR-010 Open; PM-AUD-002 Partially Addressed; P07-G03/P07-G09 Open. Proposed TR-OPEN-009..013 are not approved decisions. No P-07 gate closed; no production SQL/DDL/ORM schema/migrations/provisioning.
+- Stage 3 remains In Progress. Continue independent Package 4/5/6 workstreams while respecting Package 2 dependencies and owner-policy gaps.
