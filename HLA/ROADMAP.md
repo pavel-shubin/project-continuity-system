@@ -159,3 +159,163 @@ Every package follows the same short cycle:
 - A passing Mermaid render is documentation evidence, not database integrity evidence.
 - Keep Stage 3 In Progress until Package 7 exit criteria are satisfied and the owner explicitly accepts the stage.
 - Use the existing HLA stage/work-package branch and PR workflow; do not commit working changes directly to main.
+
+---
+## Packages 1–6 — prepared independent work queues (2026-12-19)
+
+**Preparation status:** READY FOR POST–PACKAGE 0 LAUNCH. This is an operational queue, not authorization to bypass Package 0. No package branches or implementation work are started by this preparation. Package 0 remains pending final-head CI/review/acceptance of HLA PR #8.
+
+### Launch control
+- **Launch condition:** PR #8 is no longer Draft, all required checks on its final head have completed successfully, review/owner acceptance is recorded, and the accepted change is merged to canonical HLA main.
+- **Before launch:** refresh HLA main, P-07 evidence register, P-07.5 execution package, PROJECT_STATE and HANDOFF; reconcile versions and open blockers.
+- **Execution model:** create isolated work queues/branches for Packages 1–6 from the accepted baseline. Run independent tasks concurrently. Review integration conflicts before merge.
+- **Shared Definition of Done:** exact gate/source traceability; pinned environment and reproducible commands; machine-readable results plus human-readable report; separation of design, synthetic, test-double and runtime evidence; defect/blocker register; source read-back; audit disposition; HLA + PCS synchronization.
+- **Global prohibition:** no production SQL/DDL/ORM schema/migrations/provisioning, no physical-model acceptance, and no inferred engine/content/identity/event/workload/legal decisions.
+
+### Dependency graph
+- **Package 1 (content):** independently launchable after Package 0.
+- **Package 2 (identity, authorization, typed references):** independently launchable after Package 0; provides approved authorization/owner-boundary contracts to Packages 3 and 5.
+- **Package 3 (lifecycle/events):** inventory and reconciliation can start after Package 0; final event schemas, payload semantics and executable edge tests require exact owner-approved mappings and applicable Package 6 privacy/retention decisions.
+- **Package 4 (database/physical constraints):** independently launchable after Package 0; PostgreSQL validation additionally requires an isolated PostgreSQL runtime. Engine selection remains an owner decision.
+- **Package 5 (workload/search/ACL):** generator and correctness-oracle preparation can start after Package 0; ACL interpretation depends on Package 2, while performance benchmarking depends on owner-approved workload assumptions and an available pinned engine.
+- **Package 6 (privacy/retention/erasure):** independently launchable after Package 0; data inventory and qualified legal review proceed early. Final policy requires qualified legal review and explicit owner approval. Its decisions constrain Package 3 and Package 7.
+- **Package 7:** integrated audit starts only after Packages 1–6 report completed evidence or explicit blockers/dispositions.
+
+### Package 1 — Content format and safe canonical content
+**Gate / trace:** P07-G01, ADR-005; related PM-AUD-011.
+
+**Work queue**
+1. Reconcile ADR-005 source version, candidate definitions and current synthetic evidence; preserve F-01 exclusion until provenance and permission are confirmed.
+2. Extend deterministic/property/fuzz corpus for nested Markdown, metadata, malformed/unknown fields, Unicode, boundary cases and serialization stability.
+3. Exercise each candidate serializer → sanitizer → renderer path with hostile HTML/SVG, attributes, URL schemes, nested blocks, links, images and code.
+4. Verify semantic preservation, safe output, deterministic round trips and preservation of native non-Markdown originals.
+5. Test versioned schema evolution, import/export, migration chains, interrupted/invalid/repeated migration and rollback on synthetic fixtures.
+6. Compare editorial diff/merge ergonomics using repeatable representative editing scenarios.
+7. Publish candidate comparison and owner decision record; do not select A/B/C by inference.
+
+**Acceptance criteria**
+- Reproducible corpus, seeds, environment/dependency versions and exact commands are recorded.
+- Every test category has explicit pass/fail/blocked disposition; no unexplained failures remain.
+- Serializer, sanitizer and renderer integration is tested end-to-end for every candidate claimed as covered.
+- Native-original preservation and migration/backward-compatibility results are evidenced.
+- Trade-offs and unresolved limitations are documented; ADR-005 remains Open until evidence is complete and the owner explicitly decides.
+
+**External/owner gates:** F-01 provenance/permission; explicit canonical format selection.
+
+### Package 2 — Identity, authorization and typed-reference integrity
+**Gate / trace:** P07-G03 / ADR-010, P07-G09, PM-AUD-002.
+
+**Work queue**
+1. Reconcile the 31 typed-reference fields against the current registry and accepted owner contracts.
+2. Classify each field as approved policy + executable adapter, approved policy + adapter pending, blocked by missing owner contract, or not applicable with rationale.
+3. Resolve the 23 currently blocked fields only from exact owner contracts; record named blockers where unavailable. Never invent allowlists.
+4. Complete the action × resource × scope × subject × state × context permission matrix using accepted semantics only.
+5. Implement/test real owner adapters only where the owning module contract and runtime are available; label test doubles separately.
+6. Execute positive/negative vectors for type/subtype, ownership, lifecycle, visibility, authorization, version pinning, ambiguity, missing targets, adapter failure/timeout, idempotency and fail-closed behavior.
+7. Test deny-by-default, scope boundaries, SoD/COI, emergency access, session expiry, revocation, cache races and audit evidence where contracts permit.
+
+**Acceptance criteria**
+- All 31 fields have a traceable disposition; every blocked or unexecuted vector names its missing contract/input and resumption condition.
+- The permission matrix is complete for approved semantics, with unresolved decisions explicitly isolated.
+- Test results distinguish pure functions, test doubles, real owner adapters and runtime enforcement.
+- No consumer bypasses owner adapters or crosses module boundaries.
+- Revocation/session/cache and failure-path evidence is reproducible where executable; otherwise the precise runtime blocker is recorded.
+- ADR-010/P07-G03 and P07-G09 are not marked Passed merely from test-double or pure-function results.
+
+**Dependencies:** Package 2's approved authorization/owner-boundary contracts feed Packages 3 and 5. Identity provider, MFA and session-provider choices remain owner decisions.
+
+### Package 3 — Lifecycle, event contracts and reconciliation
+**Gate / trace:** P07-G05, EVT-OPEN-001..008; related PM-AUD-005 and PM-AUD-009.
+
+**Work queue**
+1. Reuse accepted aggregate kinds, transition profiles, lifecycle crosswalks and existing inventories; do not re-model state machines without a demonstrated source defect.
+2. Reconcile all 31 candidate event families and 141 candidate producer/consumer assignments against exact owner commands, transitions, aggregate identity/version and module contracts.
+3. Produce an owner decision matrix with per-event/per-edge accept, reject or defer disposition; batch the review while retaining item-level choices.
+4. For explicitly approved edges only, define minimal versioned payloads, sync/async semantics, ordering, idempotency, duplicate/replay, retry, poison handling and recovery.
+5. Map approved event/audit behavior to Package 6 privacy, retention, erasure, legal-hold and backup decisions; keep unresolved policy-dependent behavior bounded.
+6. Prepare and execute failure/retry/replay/out-of-order/partial-outage tests only for approved mappings and runnable adapters.
+7. Verify authorization is synchronous and is not delegated to asynchronous cache invalidation.
+
+**Acceptance criteria**
+- Each EVT-OPEN item has a traceable owner command/transition mapping and explicit disposition; candidate inventory is not treated as approval.
+- Every producer/consumer edge is explicitly approved, rejected or deferred; no inferred edge or payload schema.
+- Approved contracts define required delivery, ordering, idempotency, replay, failure and audit semantics.
+- Executable tests are tied to approved contracts and identify the exact harness/runtime.
+- Package 6 dependencies and unresolved retention/erasure impacts are explicit; no gate is closed while material policy blockers remain.
+
+**Dependencies:** Package 2 authorization contracts; Package 6 privacy/retention/erasure decisions; exact owner approval for each event mapping.
+
+### Package 4 — Database engine, physical constraints and ER integrity
+**Gate / trace:** P07-G02 / ADR-009, P07-G07; applicable PM-AUD-001/003/006/007/012.
+
+**Work queue**
+1. Reconcile the candidate physical model, dictionary, FK registry, integrity matrix and current audit findings; preserve Draft status.
+2. Prepare an isolated disposable validation harness from the candidate model. Harness artifacts are test-only and must not become production DDL/migrations/provisioning.
+3. Test candidate local/composite FKs, uniqueness/partial indexes, subtype XOR, same-revision references, hierarchy root/non-root rules, cycle prevention, delete/update semantics, deferrability and transaction atomicity.
+4. Add concurrent-writer, transaction rollback, constraint timing and merge/reconciliation scenarios.
+5. Run the full candidate suite on PostgreSQL when an isolated PostgreSQL environment is available; record exact server/client/driver versions and commands.
+6. Compare PostgreSQL with existing SQLite probes only for equivalent semantics; document engine-specific behavior and gaps.
+7. Compare candidate engines against integrity, concurrency, portability, security/RLS/privileges, operations/backup, migration tooling, performance and licensing.
+8. Reuse Mermaid/ER evidence already passed at bounded documentation/render scope; rerun only when relevant source diagrams/registries change.
+
+**Acceptance criteria**
+- Every candidate relationship/constraint has a traceable expected behavior and test disposition.
+- Machine-readable results include environment, versions, commands, exit status and raw output.
+- PostgreSQL full-model validation and concurrency evidence are present before claiming those criteria Passed; unavailable runtime is a blocker, not a pass.
+- SQLite probes are labeled synthetic and are not substituted for PostgreSQL validation.
+- Engine trade-offs and limitations are documented; ADR-009 remains Open until evidence and explicit owner decision.
+- No production DDL, schema, migration or provisioning is generated.
+
+**Dependencies:** isolated PostgreSQL runtime for PostgreSQL claims; exact physical-model source baseline; owner decision for engine selection.
+
+### Package 5 — Workload, search and ACL performance
+**Gate / trace:** P07-G04 / ADR-011; PM-AUD-008.
+
+**Work queue**
+1. Obtain owner approval for representative data volumes, query mix, concurrency, language distribution, access patterns and measurable targets before performance claims.
+2. Prepare a deterministic synthetic corpus generator, fixed seeds and query/ACL scenario catalogue from approved query/index and visibility/IAM contracts.
+3. Establish an ACL correctness oracle and test public/protected search, visibility transitions, revocation and leakage boundaries.
+4. Integrate Package 2 authorization contracts; verify fail-closed behavior and no cross-scope result leakage.
+5. Capture EXPLAIN/query plans and benchmark read, graph, search and ACL-sensitive workloads only after workload approval and engine availability.
+6. Compare search/index alternatives under the same reproducible workload, including multilingual relevance, filtering, ACL enforcement, index/rebuild cost and operational complexity.
+7. Report p50/p95/p99 only with approved workload profile and reproducible measurements.
+
+**Acceptance criteria**
+- Corpus generator, seed, query catalogue and ACL oracle are reproducible and versioned.
+- Correctness/security tests have explicit expected results and no unexplained leakage/failures.
+- Workload sizes, concurrency and targets are explicitly owner-approved, not inferred.
+- EXPLAIN plans and p50/p95/p99 measurements identify engine/version, environment, corpus and command.
+- Search recommendation is comparative and evidence-based; ADR-011 remains Open absent approved assumptions and owner decision.
+
+**Dependencies:** Package 2 authorization contracts; owner-approved workload profile; pinned runnable DB/search engine.
+
+### Package 6 — Privacy, retention and erasure
+**Gate / trace:** P07-G06 / LDM-OPEN-011; constraints for Packages 3 and 7.
+
+**Work queue**
+1. Build a traceable inventory of data classes, purposes, subjects, actors, processing locations, access paths, replicas, backups and derived projections.
+2. Identify potentially applicable jurisdictions and obtain qualified legal review; do not invent legal basis, retention period or exception.
+3. Prepare decision-ready policy alternatives for retention triggers, erasure, exceptions, legal holds, audit retention, backup expiry and derived-projection cleanup.
+4. Map each approved rule to data entities, lifecycle transitions, events, audit records, search/index projections and backup/restore behavior.
+5. Define testable lifecycle scenarios only after the relevant policy decisions are approved.
+6. Record unresolved legal questions, responsible reviewer, required evidence and resumption condition.
+
+**Acceptance criteria**
+- Data inventory is traceable to the current model and processing flows, with coverage gaps named.
+- Qualified legal review is recorded with scope/date/outcome; legal conclusions are not generated by inference.
+- Retention/erasure policy is explicitly owner-approved and includes exceptions, legal holds, audit, backups and derived copies.
+- Each approved policy rule maps to implementable lifecycle controls and test cases.
+- LDM-OPEN-011 remains Deferred/Open until qualified review and explicit owner approval are complete.
+
+**Dependencies:** qualified legal reviewer and applicable jurisdictional facts; outputs constrain Package 3 event/audit contracts and Package 7 integrated audit.
+
+### Parallel execution and synchronization rules
+- After Package 0 acceptance, launch Packages 1, 2, 4 and 6 immediately as independent queues.
+- Package 3 may start event inventory reconciliation immediately; do not finalize policy-dependent contracts or execute edge tests until Package 2 and Package 6 prerequisites are satisfied.
+- Package 5 may start generator/oracle preparation immediately; ACL and performance claims remain gated by Package 2 and owner-approved workload/engine inputs.
+- Each package reports READY, IN_PROGRESS, BLOCKED or COMPLETE; COMPLETE requires all acceptance criteria or a formally accepted bounded disposition. A blocker is not a pass.
+- Maintain one shared evidence index and dependency register; cross-link each artifact to gate, source version, task and result.
+- Integrate through reviewable PRs; resolve cross-package conflicts before merge. Package 7 consumes only read-back-verified artifacts.
+- Do not start Package 7 audit until all six queues have either complete evidence or explicit, owner-reviewed blocker dispositions.
+
+**Current disposition:** all six queues are prepared; none is launched. Package 0 / PR #8 remains the launch gate.
