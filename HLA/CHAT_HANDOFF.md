@@ -90,3 +90,13 @@ The currently open P-07 items are Stage 3 data-model evidence gates and unresolv
 - Rechecked PR #8: still Open and Draft, head 6b45d1a4f918afc84e2e83fa955aec7b78c2c13b, base 76c91eef9d35b29b22f0160300bebe0817e818c7, mergeable reported true.
 - Exact-head required check “Render repository Mermaid diagrams” completed successfully (run 65). A second workflow run (64) remains pending, and the combined commit status endpoint reports pending with no status entries. Therefore CI readiness is not yet unambiguously green; do not accept/merge PR #8 or mark Package 0 accepted on this evidence alone.
 - Package 0 remains pending PR acceptance. Stage 3 remains In Progress; physical model Draft; production SQL/DDL/ORM schema/migrations prohibited.
+
+
+## Packages 1–6 preparation — user-confirmed (2026-12-19)
+
+- User explicitly approved preparing independent work queues, acceptance criteria and dependency boundaries for Packages 1–6 in advance, without bypassing Package 0; launch all six after PR #8 is accepted/merged.
+- Prepared and committed the detailed queues to `HLA/ROADMAP.md` in PCS: commit `7b81f0a95dfc1aee7ff4de8005864ece8e479830`. The queues include task breakdowns, gate traceability, package-specific acceptance criteria, external/owner prerequisites, dependency graph, parallel launch rules and shared Definition of Done.
+- Package launch remains blocked until PR #8 is out of Draft, all required checks on its final head are successful, review/owner acceptance is recorded, and the accepted change is merged to canonical HLA main.
+- Once the gate is satisfied: launch Packages 1, 2, 4 and 6 independently; start Package 3 reconciliation but defer policy-dependent contracts/tests until Packages 2 and 6 prerequisites are met; start Package 5 generator/oracle preparation but defer ACL/performance claims until Package 2 contracts and approved workload/engine inputs exist.
+- No package branches were created and no implementation was started by this preparation. Package 0 remains pending; Stage 3 remains In Progress; physical model remains Draft; physical audit remains NOT PASSED; production SQL/DDL/ORM schema/migrations/provisioning remain prohibited.
+- Next operational step: monitor PR #8 final-head CI and review/acceptance. Do not infer readiness from an earlier commit's successful run or a partially green status.
