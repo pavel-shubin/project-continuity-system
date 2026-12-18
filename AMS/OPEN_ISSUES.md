@@ -232,3 +232,13 @@ The canonical AMS working branch contains PACKAGE_BC_DETAILED_SPECIFICATIONS.md,
 | GAP-039 | Light/Standard/Extended topology and operations/backup/restore baseline specified | Host measurements, approved limits, restore drill and measured RTO/RPO |
 
 AUDIT-05: criterion evidence review complete, final integrated review pending; AC-13 pending. AUDIT-06 not passed. Stage 01 remains IN_PROGRESS / NOT COMPLETE; Stage 02 remains BLOCKED.
+
+
+## 2026-12-19 — Package B/C closure and PR #8 integration status
+
+- AMS Issue #4 Package B CLOSED — architecture contracts complete with implementation gates deferred.
+- AMS Issue #5 Package C CLOSED — target security/operations specification complete with runtime/operational gates deferred.
+- AMS Issue #6 Package D remains OPEN — final integrated AUDIT-05/06 and Stage 01 gate reconciliation pending.
+- AMS Issue #7 MVP quality remains OPEN until current-head CI and remaining UI acceptance limitations are reconciled.
+- AMS PR #8 merged into mvp/bootstrap at 41d041237fca11fe0fbe9c36026a9820b5b3de9c; homepage service navigation is implemented; run 50414425151 is still running.
+- Stage 01 remains IN_PROGRESS / NOT COMPLETE; Stage 02 remains BLOCKED pending all gates and separate explicit user acceptance.
