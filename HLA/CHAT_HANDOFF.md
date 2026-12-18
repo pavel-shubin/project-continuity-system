@@ -433,3 +433,13 @@ The branch updates current audit/report references and summary counts only. Bran
 - PR body/title updated and read-back verified. PR remains Open/unmerged at exact head above. Latest main read-back: `670b89d840f0738e251de2f3028e810fcabbe7b2`; compare reports diverged (PR branch 18 commits ahead / 11 behind, merge base `6cc94434350087ad308eedca742cc08890c41e21`) while GitHub currently reports mergeable=true. Recheck current main SHA and PR mergeability immediately before any later merge; require explicit owner authorization.
 - Package 5: do not benchmark until workload assumptions/query mix/volume/concurrency/language/access profile and environment/engine are owner-approved and pinned. Package 6: do not infer jurisdiction, lawful basis, retention or erasure; require accountable owner(s), jurisdictional facts, qualified legal review and explicit owner approval.
 - Stage 3 In Progress; ADR-009 Open; physical audit NOT PASSED; no P-07 gate closed; no production SQL/DDL/ORM schema/migrations/provisioning. Next Package 4 step: reconcile next exact FK IDs (FK-024/FK-025 are the next simple candidates) and add bounded probes only where source supports them.
+
+
+## 2026-12-19 — HLA continuation handoff: Package 4 FK-024/FK-025
+- PR #29: https://github.com/shubinlabs/human-life-architecture/pull/29; branch `stage-03/pkg04-fk019-020-simple-probes-001`; exact head `97d4d9118b9ac606d09b93bc1163d5d3d1cbc532`; Open/unmerged, no merge authorization.
+- Canonical source reconciliation: FK-024 `localization_lineage.content_id → content_item.id`; FK-025 `render_projection.revision_id → content_revision.id`; both NOT NULL and ON DELETE RESTRICT. Projection purge/rebuild policy does not imply CASCADE.
+- Added matching disposable SQLite assertions FK024-01..03 and FK025-01..03; PostgreSQL PG-40..PG-45. Coverage report v0.6.0: 12/60 (9 simple, 3 composite), 48 remaining.
+- Exact-head CI run IDs: Package push `50411250997`, Package PR `50411253432`, Mermaid push `50411251006`, Mermaid PR `50411253582`. At handoff checkpoint, push Package was in progress, PR Package queued, Mermaid push queued, Mermaid PR pending. CI is NOT yet confirmed complete; retrieve final run conclusions and artifacts before marking done.
+- PR title/body updated and read-back verified. PR remains Open/unmerged. Do not merge absent explicit owner authorization.
+- Package 5 benchmark gate remains blocked on approved workload assumptions and pinned environment/engine. Package 6 policy remains blocked on accountable owner(s), jurisdictional facts, qualified legal review and explicit owner approval.
+- Stage 3 In Progress; ADR-009 Open; physical audit NOT PASSED; no P-07 gate closed; no production SQL/DDL/ORM schema/migrations/provisioning.
