@@ -150,3 +150,13 @@ No open PR remains. Stage 01 is still IN_PROGRESS / NOT COMPLETE: audits 03.5/04
 AUDIT-04 now PASS WITH OPEN FINDINGS. Cross-document review found no contradictions; 18 architecture Markdown files have zero broken relative links; all approved layer/module and requirement/ADR identifiers are covered. Source provenance gaps remain in AUDIT-03.5, and acceptance/proposal approval remains in AUDIT-05/06.
 
 PR #1 and PR #2 are both merged; Pages deployment and post-merge main application tests passed. Stage 01 is still incomplete; Stage 02 remains blocked.
+
+
+## Latest traceability/schema checkpoint — 2026-12-19
+
+- Forward and reverse traceability matrices now exist; reverse matrix covers all six layers, ten modules, cross-cutting services, data stores and interfaces. GAP-031 draft-complete, review still open.
+- DATA_OWNERSHIP_MATRIX.md now maps the current physical SQLAlchemy tables and constraints; current progress is single-user and not tenant-isolated.
+- 19 architecture Markdown files; zero broken relative links. AUDIT-04 PASS WITH OPEN FINDINGS.
+- PR #1 and #2 merged; Pages deploy and post-merge app tests passed.
+- main HEAD d41a91074b663300a48acdf5ceef79438236004d; mvp/bootstrap 1583abf41023f16db9b00237bf9ad25c27844d86, fast-forward-only relationship (working branch behind latest docs commits).
+- Latest main CI on d41a9107 queued at last inspection; earlier docs-only runs 3b9e9546/d500ca57 passed. Stage 01 still incomplete; AUDIT-03.5/05/06 and GAP-031–039 open; Stage 02 blocked.
