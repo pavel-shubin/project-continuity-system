@@ -414,3 +414,12 @@ The branch updates current audit/report references and summary counts only. Bran
 ### Stage 3 constraints
 - Stage 3 remains In Progress. ADR-009 Open; no engine selected. Physical audit remains NOT PASSED. No P-07 gate closed. No production DDL, ORM schema, migrations or provisioning authorized.
 - Next bounded Package 4 step: reconcile and test FK-016 (content_body.revision_id, PK/FK) and then remaining exact-ID constraints. Package 5 representative workload/benchmark remains blocked on approved workload assumptions/engine decision; Package 6 legal-owner/jurisdiction assessment remains blocked on accountable owner and qualified legal review.
+
+
+## 2026-12-19 — HLA Stage 3 continued: Package 4 FK-016 and PR #29 evidence refresh
+- Extended the same open Package 4 follow-up PR #29 (no merge authorization requested or inferred) with FK-016, the `content_body.revision_id → content_revision.id` PK/FK. Added a dedicated body/revision fixture so the delete restriction is attributable to FK-016, plus valid-reference, missing-revision and referenced-revision delete assertions in both disposable engines.
+- PR #29 now covers FK-015, FK-016, FK-017, FK-019 and FK-020, in addition to previously merged FK-018, FK-021 and FK-030. Coverage report v0.4.0 states 8/60 candidate FKs explicitly tested (5 simple, 3 composite); 52/60 remain without explicit behavior assertions. This is bounded synthetic evidence only.
+- Exact head: `32b6e2cbc7ef599ee6e4bcc227a0e23984e0d6b4`. Package CI push `50410152135` and PR `50410154945` SUCCESS; SQLite 32/32 (artifact `17277560476`), PostgreSQL 33/33 (artifact `17277530702`). Mermaid push `50410152129` and PR `50410154850` SUCCESS. PR title/body updated and read-back verified.
+- PR #29 remains Open/unmerged; latest fetch reports mergeable=true, but current main is `cdde19cd3abba9336f5855cf98f70d1ac4b135a2` while PR base snapshot is `f51b2b4e4bca29a1ea5e2231d80f3b1ccc7a28b9`. Do not merge absent explicit owner authorization; repeat exact-head/main/CI/mergeability checks before any future merge.
+- Stage 3 remains In Progress; ADR-009 Open, no engine selected, physical audit NOT PASSED, no P-07 gate closed. No production DDL/ORM schema/migrations/provisioning.
+- Next bounded Package 4 work: select the next exact FK IDs from the reconciliation source and expand the disposable probes; do not count DDL presence or valid fixtures alone as behavioral coverage.
