@@ -41,3 +41,8 @@ No new architecture decision was approved by creating the reconstructed registry
 - No later user approval of Vanilla HTML/CSS/JavaScript or superseding decision was found.
 - The AI Academy 1.0 Architecture Proposal's Vanilla stack recommendation is superseded for target platform architecture. The current Vanilla MVP is a legacy implementation baseline; migration planning belongs to Stage 05 / implementation stages.
 - This approval is authoritative for target platform stack; no additional user decision is required.
+
+
+## Source-precedence clarification — AI Academy proposal
+
+The user's Library AI Academy 1.0 Architecture Proposal recommends preserving the existing Vanilla HTML/CSS/JavaScript stack. This recommendation is superseded for the target platform by the user's explicit approval of Platform Architecture Package 3 on 2026-12-16 (React + Next.js + TypeScript). No later user decision reversing Package 3 was found. The current Vanilla MVP remains a legacy implementation baseline; migration planning belongs to Stage 05 / implementation stages. The rest of the Academy proposal remains a component-level architecture reference.
