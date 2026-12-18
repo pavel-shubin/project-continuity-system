@@ -209,3 +209,11 @@
 - Updated Stage 01 dashboard and acceptance package; final Stage 01 acceptance remains outstanding.
 - Updated PCS Project State, Handoff, Open Issues, Artifacts and Requirements Traceability.
 - CI run 50412705311 passed all steps on the detailed-spec commit. Later documentation-only commits require latest-head CI refresh.
+
+
+## 2026-12-19 — Homepage service navigation merged
+
+- User authorized and PR #8 merged into `mvp/bootstrap` at `41d041237fca11fe0fbe9c36026a9820b5b3de9c`.
+- Read-back confirms the homepage cards for AI Academy and Prompt Lab route to their existing views; Playwright coverage added.
+- Post-merge CI checkpoint: Python unit tests, JS syntax and Compose validation passed; Playwright installation and subsequent application/browser checks were still running. Pages build/upload passed; deploy queued.
+- Full verification and deployment status pending final workflow completion.
