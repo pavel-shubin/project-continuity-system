@@ -443,3 +443,15 @@ The branch updates current audit/report references and summary counts only. Bran
 - PR title/body updated and read-back verified. PR remains Open/unmerged. Do not merge absent explicit owner authorization.
 - Package 5 benchmark gate remains blocked on approved workload assumptions and pinned environment/engine. Package 6 policy remains blocked on accountable owner(s), jurisdictional facts, qualified legal review and explicit owner approval.
 - Stage 3 In Progress; ADR-009 Open; physical audit NOT PASSED; no P-07 gate closed; no production SQL/DDL/ORM schema/migrations/provisioning.
+
+
+## 2026-12-19 — HLA continuation handoff: FK-024/FK-025 validated
+- PR #29 https://github.com/shubinlabs/human-life-architecture/pull/29; branch `stage-03/pkg04-fk019-020-simple-probes-001`; exact head `97d4d9118b9ac606d09b93bc1163d5d3d1cbc532`; Open/unmerged. No merge authorization.
+- FK-024 `localization_lineage.content_id → content_item.id` and FK-025 `render_projection.revision_id → content_revision.id` verified against canonical reconciliation and integrity matrix; both NOT NULL / ON DELETE RESTRICT. Projection purge/rebuild policy does not imply CASCADE.
+- Added SQLite FK024-01..03 / FK025-01..03 and PostgreSQL PG-40..PG-45 matching positive, missing-parent and delete-restriction assertions.
+- Exact-head Package push `50411250997` SUCCESS and PR `50411253432` SUCCESS. Each: SQLite 44/44, PostgreSQL 45/45, zero failures. Artifacts push SQLite `17277372730`, push PostgreSQL `17276647703`; PR SQLite `17277351753`, PR PostgreSQL `17276398442`.
+- Exact-head Mermaid push `50411251006` SUCCESS (artifact `17277587308`); Mermaid PR `50411253582` SUCCESS (artifact `17277775476`). All four workflows are green on the exact head.
+- Coverage matrix `P07_PACKAGE_04_FK_EXECUTION_COVERAGE.md` v0.6.0: 12/60 (9 simple, 3 composite); 48 remain. Synthetic probes only; no full schema or production evidence.
+- PR title/body updated and read-back verified. Current PR mergeable=true, but main `670b89d840f0738e251de2f3028e810fcabbe7b2`; branch diverged, 22 ahead / 11 behind. Recheck main/head/CI/mergeability before any future merge and require explicit owner authorization.
+- Package 5 benchmark blocked on owner-approved workload assumptions and pinned environment/engine. Package 6 policy blocked on accountable owners, jurisdictional facts, qualified legal review and explicit owner approval.
+- Stage 3 In Progress; ADR-009 Open; physical audit NOT PASSED; no P-07 gate closed; no production SQL/DDL/ORM schema/migrations/provisioning. Next bounded Package 4 work: reconcile FK-026 and FK-027 against canonical source, then add probes only where justified.
