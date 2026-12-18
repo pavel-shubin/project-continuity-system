@@ -81,3 +81,12 @@ The currently open P-07 items are Stage 3 data-model evidence gates and unresolv
 - CI for the final PR head is queued/pending at the time of this handoff; earlier runs were cancelled by subsequent pushes. Recheck PR #8 checks before accepting Package 0.
 - Branch-protection/ruleset could not be read with the current GitHub integration permissions; do not claim it is configured. Prior repository notes say protection was unconfigured.
 - Packages 1–6 have not yet been launched as independent work branches. Start them after Package 0 CI and PR review/merge, preserving their dependency boundaries and continuing any preparatory work that does not require the synchronized baseline.
+
+
+## Workflow interaction preference and PR #8 readiness check (2026-12-19)
+
+- User requests interactive decision buttons at meaningful approval/choice points. Prefer a single bundled recommended action for the complete proposed decision set, with separate per-item choices or edits still available. Buttons must submit explicit user decisions; never infer approval from silence.
+- User reconfirmed the Stage 3 execution sequence: after successful CI and acceptance of PR #8, launch Packages 1–6 in parallel within their dependency boundaries. Package 2 supplies authorization contracts to Packages 3 and 5; Package 6 supplies privacy/legal constraints for events and integrated audit. Independent preparatory work may proceed without waiting where it does not violate gates.
+- Rechecked PR #8: still Open and Draft, head 6b45d1a4f918afc84e2e83fa955aec7b78c2c13b, base 76c91eef9d35b29b22f0160300bebe0817e818c7, mergeable reported true.
+- Exact-head required check “Render repository Mermaid diagrams” completed successfully (run 65). A second workflow run (64) remains pending, and the combined commit status endpoint reports pending with no status entries. Therefore CI readiness is not yet unambiguously green; do not accept/merge PR #8 or mark Package 0 accepted on this evidence alone.
+- Package 0 remains pending PR acceptance. Stage 3 remains In Progress; physical model Draft; production SQL/DDL/ORM schema/migrations prohibited.
