@@ -241,3 +241,14 @@ Current dispositions:
 - AUDIT-05 has been rewritten to show criterion-level evidence and findings; it is not yet final integrated pass. AUDIT-06 remains pending re-review.
 - Run 50412705311 passed all workflow steps on the detailed-spec commit. Latest docs-only commits need fresh CI observation.
 - Next: reconcile contradictory audit/package/PCS snapshots; perform link/consistency review; refresh latest CI; then final AUDIT-05/06. Keep Stage 01 IN_PROGRESS and Stage 02 BLOCKED until separate explicit final acceptance.
+
+
+## 2026-12-19 — AMS homepage service navigation handoff
+
+- PR #8: https://github.com/shubinlabs/ai-mastery-system/pull/8 (OPEN, mergeable, not merged).
+- Branch: `fix/homepage-service-navigation`; base: `mvp/bootstrap`; head: `2395535834471b403ec8ff569bd22cee47f90999`.
+- Changed `app/static/index.html`: the AI Academy and Prompt Lab cards on the dashboard and All modules page are full-card buttons that open their existing views. Planned modules remain non-clickable.
+- Changed `tests/browser_smoke.mjs`: added browser checks for both service-card destinations.
+- Read-back verification confirmed the updated renderer, delegated click handler, styles and test assertions. No runtime/browser execution has yet been performed.
+- CI note: `.github/workflows/application-tests.yml` runs PR checks only when the PR base is `main`; this PR correctly targets `mvp/bootstrap`, so no PR run exists. After authorized merge, inspect the push-triggered workflow for `mvp/bootstrap` and require all configured gates to pass.
+- Next action: merge PR #8 when authorized; then verify actual merged head and CI (Python tests, JS syntax, Compose, Docker startup, API smoke and Playwright browser smoke). Do not claim overall AMS MVP or architecture-stage completion from this UI slice.
