@@ -467,3 +467,15 @@ The branch updates current audit/report references and summary counts only. Bran
 - Package 5 benchmark blocked on owner-approved workload assumptions and pinned environment/engine. Package 6 policy blocked on accountable owners, jurisdictional facts, qualified legal review and explicit owner approval.
 - Stage 3 In Progress; ADR-009 Open; physical audit NOT PASSED; no P-07 gate closed; no production SQL/DDL/ORM schema/migrations/provisioning.
 - Next: finish exact-head CI, update PR description with terminal run results, then continue FK-028/FK-029 if appropriate.
+
+
+## 2026-12-19 — HLA handoff: FK-026/FK-027 validated on exact head
+- PR #29 https://github.com/shubinlabs/human-life-architecture/pull/29; branch `stage-03/pkg04-fk019-020-simple-probes-001`; exact head `07abf560fd7ee39b31042bbbd44f1bfe4279d335`; Open/unmerged. Do not merge.
+- FK-026 `science.argument_component.argument_id → argument_record.id`; FK-027 `science.evidence_component.evidence_id → evidence_record.id`; both NOT NULL / ON DELETE RESTRICT. Added SQLite FK026-01..05 and FK027-01..04; PostgreSQL PG-46..PG-54. Dedicated delete fixtures isolate FK-specific RESTRICT behavior.
+- Exact-head Package push `50412002875` SUCCESS and PR `50412008127` SUCCESS. Each SQLite 53/53 and PostgreSQL 54/54, zero failures. Artifacts push SQLite `17276663447`, push PostgreSQL `17276448779`; PR SQLite `17277267451`, PR PostgreSQL `17277950290`.
+- Exact-head Mermaid push `50412002887` SUCCESS (artifact `17277129985`); Mermaid PR `50412008004` SUCCESS. All four exact-head workflows green.
+- Coverage report v0.7.0: 14/60 (11 simple, 3 composite); 46 remaining. Synthetic evidence only.
+- PR title/body updated and read-back verified with final head, counts and CI run IDs. PR remains Open/unmerged; no merge authorization.
+- Package 5 benchmark blocked on owner-approved workload assumptions and pinned environment/engine. Package 6 policy blocked on accountable owners, jurisdictional facts, qualified legal review and explicit owner approval.
+- Stage 3 In Progress; ADR-009 Open; physical audit NOT PASSED; no P-07 gate closed; no production SQL/DDL/ORM schema/migrations/provisioning.
+- Next bounded Package 4 work: reconcile FK-028 and FK-029 against canonical source and add probes only where source supports them.
