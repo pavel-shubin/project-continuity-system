@@ -356,3 +356,14 @@ Every package follows the same short cycle:
 - Package 6: CI run 50399551989 reconciled 12 data domains / 9 processing locations; no legal decisions or retention periods invented; LDM-OPEN-011 remains Deferred/Open.
 - All six package execution trackers and evidence links are being synchronized. No gate is closed; Stage 3 remains In Progress; physical audit remains NOT PASSED; no production SQL/DDL/migrations.
 - Single-maintainer rule remains: independent reviewer is not required. Use CI, evidence review and explicit owner acceptance; never fabricate an independent APPROVE.
+
+
+## 2026-12-19 — Packages 1–6 evidence branches integrated
+
+- PR #9–#14 were merged into HLA main after reviewing each diff and confirming successful package-specific CI on the corresponding final package heads.
+- Merge commits: PR #9 e7fad8dfb38ec9496a94aecfbe01c07de264095d; #10 94a190da4b43ae300b76299fd64e7dc09e57d084; #11 c6a49b1a5ec26e3c01221711086bf8b9e06e9d36; #12 034461640a12e4fd3efe948dd2de632cf2633765; #13 3eb6d31289c1bc1219aba783b238a781b70a40ed; #14 59c91c10921760cfe7610d04d71dd0837710f572.
+- Verified HLA main read-back: all six PKG-0N-EXECUTION.md trackers, P07_EVIDENCE_GATE_REGISTER.md 0.6.6, and six package probe scripts are present.
+- Canonical HLA main HEAD after integration: e7fad8dfb38ec9496a94aecfbe01c07de264095d.
+- Package-specific CI evidence is green: P1 278/278; P2 registry 31/31 (8 historical test-double-covered, 23 blocked); P3 31 candidate families / 141 rows, all deferred; P4 13/13 SQLite candidate checks; P5 821/821; P6 12 domains / 9 locations.
+- Main-branch evidence, Mermaid and Pages deployment workflows were triggered on the integrated head; their final statuses must be read back before reporting full integration validation.
+- No P-07 gate closed. Stage 3 remains In Progress; physical audit NOT PASSED; no production SQL/DDL/migrations or physical-model acceptance.
