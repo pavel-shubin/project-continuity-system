@@ -10,5 +10,7 @@
 | Engineering | Contract-first, test layers, quality gates, SemVer, controlled CI/CD | APPROVED | Engineering package |
 | Operations | Local observability, backup/DR, controlled updates, resource profiles | APPROVED | Operations package |
 
+| AI Academy — A2 Prompt Engineering | Ten bilingual lessons; Stack A practical, Stack B deep; selectable modes A/B/AB/BA; recommended sequence AB | APPROVED | Confirmed dual-track curriculum decision and explicit user request to create A2 in AMS; implementation remains subject to runtime verification |
+
 ## Governance rule
 Proposals are not decisions. Only explicit user approval changes a decision to APPROVED.
