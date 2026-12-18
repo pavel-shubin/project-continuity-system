@@ -40,3 +40,7 @@ Record exact version, status, source, and verification evidence. Never infer a f
 | API Smoke Tests | 0.1.0 | IMPLEMENTED; CI PASS | ai-mastery-system:mvp/bootstrap/tests/smoke_api.py | Docker-backed health, curriculum, RU/EN, A2, progress isolation, Prompt Lab CRUD, 404. |
 | Browser Smoke Tests | 0.1.0 | IMPLEMENTED; CI PENDING | ai-mastery-system:mvp/bootstrap/tests/browser_smoke.mjs | Playwright A/B/AB/BA, reader/fullscreen, templates, theme, responsive layout. |
 | Application Tests Workflow | 1.1.0 | IMPLEMENTED; API gate PASS; browser gate pending | ai-mastery-system:mvp/bootstrap/.github/workflows/application-tests.yml | Python, JS syntax, Compose config, Docker, API and Playwright gates. |
+
+
+
+| AI Academy Architecture Traceability | 0.1.0 | SOURCE-BASED REFERENCE / PROPOSAL | ai-mastery-system:mvp/bootstrap/docs/architecture/AI_ACADEMY_ARCHITECTURE_TRACEABILITY.md | Maps the 25-page Library AI Academy 1.0 proposal to M1 API/data/localization/Mentor/acceptance. Platform stack note in source is superseded by approved Package 3. |
