@@ -30,3 +30,14 @@ Recovered ADR-011–ADR-027 titles from prior continuity:
 Approval anchors exist for ADR-011/012 and the later local-first/network constraints; related directions are reflected in the approved five architecture packages. However, original individual ADR source files and complete status transitions are absent from the current AMS branch tree. Do not treat a recovered title as proof of approval. Unknown statuses remain UNKNOWN until source evidence or explicit user disposition is obtained.
 
 No new architecture decision was approved by creating the reconstructed registry or candidate architecture.
+
+
+## Platform Architecture Package 3 — approval provenance recovered
+
+- Date: 2026-12-16.
+- User explicitly approved the proposed Platform Architecture package "в предложенной конфигурации".
+- Confirmed target frontend stack: React + Next.js + TypeScript.
+- The retrieved approval record did not contain an ADR identifier; do not invent one.
+- No later user approval of Vanilla HTML/CSS/JavaScript or superseding decision was found.
+- The AI Academy 1.0 Architecture Proposal's Vanilla stack recommendation is superseded for target platform architecture. The current Vanilla MVP is a legacy implementation baseline; migration planning belongs to Stage 05 / implementation stages.
+- This approval is authoritative for target platform stack; no additional user decision is required.
