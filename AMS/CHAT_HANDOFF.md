@@ -131,3 +131,15 @@ The Playwright browser suite passed in both push and PR runs on ababdc14ee12404f
 Latest branch HEAD 4cfb2a5295ba86511575f861ffb1c739218f29d5 has checks in progress (push 50406970083, PR 50406977601). PR #1 remains open/unstable; PR #2 remains dirty. Main HEAD 77f8d992616d9f8d934f91046b1236eba67becce includes two commits not in PR #1's recorded base. If PR #1 is integrated, use a normal merge commit to preserve main and feature history; do not rebase or force-push.
 
 AUDIT-05 now distinguishes architecture acceptance from later implementation: AC-08/09/12 are partial, not automatically failed because the MVP lacks future Agent Lab/auth/backup implementations. The target controls and verification plans still require review/approval. Stage 01 remains incomplete and Stage 02 blocked.
+
+
+## Release integration checkpoint — 2026-12-19
+
+PR #1 and PR #2 have both been merged:
+- PR #1 merge commit 43b4e18c1fc4af0d3f60761c0735125edf7b1ae6.
+- PR #2 merge commit b76c9e08b1921de3440db79fc72782c528afb41a.
+- GitHub Pages deploy succeeded: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50407471338.
+- Post-merge application quality run passed on b76c9e08: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50407471335.
+- mvp/bootstrap fast-forwarded to main at 99227f8e4b5c5861be698a548a6a4acf8e20cda5. Latest docs-only head checks were in progress (50407801835 / 50407816700 / 50407815483).
+
+No open PR remains. Stage 01 is still IN_PROGRESS / NOT COMPLETE: audits 03.5/04/05/06 and GAP-031–039 require final evidence/approval; Stage 02 remains blocked.
