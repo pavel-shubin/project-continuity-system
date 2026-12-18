@@ -4,7 +4,7 @@
 **Version:** 1.0.0  
 **Date:** 2026-12-17  
 **Applies to:** Project Continuity System (PCS), AI Mastery System (AMS), and ECQS  
-**Canonical repository:** `pavel-shubin/project-continuity-system`
+**Canonical repository:** `shubinlabs/project-continuity-system`
 
 > This is the final review candidate for Workflow 1.0.0. Operational tests provide evidence for the workflow but do not constitute user approval. The document remains unapproved until the user explicitly approves this exact revision.
 
@@ -32,8 +32,8 @@ A chat transcript is not automatically a canonical specification. When project-r
 
 ### 2.2 Repositories and project boundaries
 
-- `pavel-shubin/project-continuity-system`: PCS protocol, templates, and the eight continuity registers for AMS and ECQS.
-- `pavel-shubin/ai-mastery-system`: AMS source code and technical artifacts.
+- `shubinlabs/project-continuity-system`: PCS protocol, templates, and the eight continuity registers for AMS and ECQS.
+- `shubinlabs/ai-mastery-system`: AMS source code and technical artifacts.
 - ECQS source artifacts remain in their designated canonical locations until an explicit repository decision is made. PCS ECQS registers do not replace source specifications.
 
 The eight registers under `/AMS` belong to AMS; the eight registers under `/ECQS` belong to ECQS. They are not a global set of PCS registers.
