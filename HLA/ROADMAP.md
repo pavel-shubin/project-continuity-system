@@ -390,3 +390,16 @@ Independent work continued without reopening accepted design decisions. Four foc
 All four PRs have focused package workflows successful; Mermaid validation has at least one successful run on each exact PR head, with duplicate Mermaid runs still completing at last read. PRs #15–#18 remain open pending owner merge acceptance. No independent reviewer is required in this single-maintainer repository.
 
 No P-07 gate closed. Stage 3 remains In Progress; physical audit remains NOT PASSED; no production DDL/migrations, selected engine/content format, full IAM matrix, approved event edges, workload baseline or legal retention policy.
+
+
+## 2026-12-19 — Parallel evidence PRs #15–#18 merged to HLA main
+
+- Owner explicitly accepted the four-PR bundle. Before each merge, the current PR state, exact head SHA, target `main`, mergeability and all check-runs on that exact head were rechecked. GitHub merge requests used `expected_head_sha`; no force merge or bypass was used.
+- PR #15 (Package 1 editorial diff/merge) merged successfully; head `85efbb85dcaa5286164fb0121e2c6e09d593a9f0`; merge commit `a87b3f3fad2df0cc89279e543a451bddff3863d9`. Exact-head checks: editorial-diff-merge SUCCESS; Mermaid validation SUCCESS.
+- PR #16 (Package 2 IAM deny/SoD) merged successfully; head `09594f367fdf75c824f21d3ad07fcceca095122c`; merge commit `e289690ecad66ca21d6dc6b461af8884f23c229f`. Exact-head checks: iam-boundary SUCCESS; Mermaid validation SUCCESS.
+- PR #17 (Package 4 PostgreSQL candidate validation) merged successfully; head `16e5eab05ba739d83257e9d67bdbe6f66229ec0a`; merge commit `72a3eea6d8ec4aaff0c894707c7adb25739526de`. Exact-head checks: postgres-candidate SUCCESS (14/14 on PostgreSQL 16.6); Mermaid validation SUCCESS. After PR #15/#16 advanced main, GitHub briefly returned `mergeable=false`; merge was paused, then a fresh API read returned `mergeable=true`, `mergeable_state=clean`, and the exact-head CI was rechecked before merging.
+- PR #18 (Package 6 privacy domain/location crosswalk) merged successfully; head `c8b58f9e0c6aa7bc7750c360082124d56e5334a2`; merge commit `d9fee028e9942fc8c6748728664b3273e5960d81`. Exact-head checks: privacy-crosswalk SUCCESS; Mermaid validation SUCCESS.
+- Post-merge GitHub read-back confirms PRs #15–#18 are all closed with `merged=true`; canonical HLA `main` is exactly `d9fee028e9942fc8c6748728664b3273e5960d81`, matching PR #18 merge commit.
+- Main-head workflows triggered on this exact SHA: Mermaid rendering, deploy and P-07.5 evidence probes. At the first post-merge read all three were QUEUED; this is not a pass. Recheck their final conclusions before claiming integrated-main CI complete.
+- These merges integrate bounded evidence only. No P-07 gate is closed by this action; Stage 3 remains In Progress, physical model remains Draft, physical audit remains NOT PASSED. ADR-005/009/010 and LDM-OPEN-011 remain Open/Deferred as recorded. No production SQL/DDL/ORM schema/migrations/provisioning, no engine or content-format selection, no complete IAM matrix, no approved privacy policy.
+- Next: monitor the three main-head checks; then reconcile the canonical HLA P07 evidence gate register and continue independent package work / explicit blocker resolution. Package 7 integrated audit remains gated on evidence or explicit owner-approved blocker dispositions across Packages 1–6.
