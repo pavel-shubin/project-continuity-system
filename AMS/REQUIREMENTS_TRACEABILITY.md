@@ -73,3 +73,12 @@ Still not verified: independent UI-language vs content-language selection, full 
 ## Audit status update — 2026-12-19
 
 AUDIT-04 cross-document consistency now PASS WITH OPEN FINDINGS. All 18 architecture Markdown files have zero broken relative links; all approved layers/modules and FR/NFR/AC/ADR identifiers are represented; module API/data ownership maps cover all ten modules. AUDIT-03.5 source provenance remains blocked; AUDIT-05/06 remain open. No requirement or gap is closed solely by the consistency pass.
+
+
+## Reverse mapping and physical schema evidence — 2026-12-19
+
+- Companion reverse matrix: ai-mastery-system:main/docs/architecture/COMPONENT_REQUIREMENT_TRACEABILITY.md.
+- Physical MVP SQLAlchemy table/constraint inventory: ai-mastery-system:main/docs/architecture/DATA_OWNERSHIP_MATRIX.md.
+- All layers/modules/cross-cutting components/stores/interfaces have initial reverse FR/NFR/AC mapping; independent row-by-row review remains.
+- Physical progress tables are single-user (no user_id/tenant_id); multi-user expansion requires schema/auth migration.
+- AUDIT-04 PASS WITH OPEN FINDINGS; AUDIT-03.5 blocked; Stage 01 incomplete.
