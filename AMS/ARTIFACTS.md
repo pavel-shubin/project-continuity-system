@@ -56,3 +56,7 @@ Record exact version, status, source, and verification evidence. Never infer a f
 
 | Latest Playwright Browser Gate | 0.1.1 | IMPLEMENTED; PUSH + PR PASS | ai-mastery-system:mvp/bootstrap/tests/browser_smoke.mjs | A/B/AB/BA, reader/fullscreen, TOC/navigation, reading-position storage, templates, theme, mobile, callout and SVG diagram. |
 | Latest API Smoke Gate | 0.1.1 | IMPLEMENTED; PUSH + PR PASS | ai-mastery-system:mvp/bootstrap/tests/smoke_api.py | 5 courses/44 lessons, RU/EN, A2, Stack A/B, independent progress, Prompt Lab CRUD and 404. |
+
+
+
+| AUDIT-04 Cross-Document Consistency | 0.1.1 | PASS WITH OPEN FINDINGS | ai-mastery-system:main/docs/architecture/AUDIT_04_CROSS_DOCUMENT_CONSISTENCY.md | 18 architecture Markdown files; zero broken relative links; no unresolved cross-document contradictions. Provenance/approval findings remain elsewhere. |
