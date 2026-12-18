@@ -192,3 +192,17 @@ A consolidated Stage 01 user acceptance packet is now at ai-mastery-system:main/
 - Latest main CI on acceptance-package HEAD a8b89c629e8a6c51d83f8fdf9f36caa20a0035ab completed SUCCESS: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50408744899.
 - mvp/bootstrap is synchronized at the same HEAD; branch-triggered runs 50408894491 and 50408895345 were still in progress at last inspection. Main is green on current HEAD.
 - No open PRs. PR #1 and #2 remain merged. Stage 01 remains IN_PROGRESS / NOT COMPLETE; the acceptance package is draft-only.
+
+
+## 2026-12-19 — User approved Stage 01 Acceptance Package A–E
+
+The user explicitly approved the complete recommended package A–E, including all caveats and limitations. Canonical decision record: https://github.com/shubinlabs/ai-mastery-system/blob/main/docs/architecture/STAGE_01_USER_DECISION_2026-12-19.md. Acceptance packet: https://github.com/shubinlabs/ai-mastery-system/blob/main/docs/architecture/STAGE_01_ACCEPTANCE_PACKAGE.md.
+
+Current dispositions:
+- GAP-032 CLOSED BY APPROVED RECONSTRUCTION DISPOSITION; original full wording remains unavailable and is not claimed as verbatim.
+- GAP-031 OPEN pending independent row-by-row review of forward/reverse traceability.
+- GAP-033–039 PARTIAL / OPEN: architecture directions approved, detailed contracts and evidence remain.
+- AUDIT-03.5 BLOCKED / NOT PASSED; AUDIT-04 PASS WITH OPEN FINDINGS; AUDIT-05 PRELIMINARY / BLOCKED; AUDIT-06 BLOCKED / NOT PASSED.
+- Stage 01 IN_PROGRESS / NOT COMPLETE; Stage 02 BLOCKED.
+- Do not ask the user to approve the same package again. Continue autonomous evidence work, independent matrix review, detailed technical verification and audit remediation. Request user input only for a genuinely new decision.
+- Do not mark Stage 01 complete until all gates pass and the user separately gives final Stage 01 acceptance.
