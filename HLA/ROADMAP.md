@@ -163,7 +163,7 @@ Every package follows the same short cycle:
 ---
 ## Packages 1–6 — prepared independent work queues (2026-12-19)
 
-**Preparation status:** READY FOR POST–PACKAGE 0 LAUNCH. This is an operational queue, not authorization to bypass Package 0. No package branches or implementation work are started by this preparation. Package 0 remains pending final-head CI/review/acceptance of HLA PR #8.
+**Status:** LAUNCHED 2026-12-19 after owner-authorized merge of HLA PR #8. Package 0 baseline is merged to canonical main at `2699d609f1de2bdc0a4d25e7aec5e76bb798f36c`. Six isolated work branches were created from this exact baseline: `stage-03/package-01-content`, `stage-03/package-02-identity-auth`, `stage-03/package-03-lifecycle-events`, `stage-03/package-04-database-integrity`, `stage-03/package-05-workload-search-acl`, `stage-03/package-06-privacy-retention`. Packages 1, 2, 4 and 6 are active independent queues; Package 3 is limited to inventory/reconciliation pending Packages 2 and 6 decisions; Package 5 is limited to generator/oracle preparation pending Package 2 contracts and approved workload/engine inputs. Branch creation is not evidence completion; each package must follow the shared Definition of Done.
 
 ### Launch control
 - **Launch condition:** PR #8 is no longer Draft, all required checks on its final head have completed successfully, review/owner acceptance is recorded, and the accepted change is merged to canonical HLA main.
@@ -318,4 +318,4 @@ Every package follows the same short cycle:
 - Integrate through reviewable PRs; resolve cross-package conflicts before merge. Package 7 consumes only read-back-verified artifacts.
 - Do not start Package 7 audit until all six queues have either complete evidence or explicit, owner-reviewed blocker dispositions.
 
-**Current disposition:** all six queues are prepared; none is launched. Package 0 / PR #8 remains the launch gate.
+**Current disposition (superseded by launch record above):** Package 0 is merged; six isolated queues are launched with the dependency limits stated above.
