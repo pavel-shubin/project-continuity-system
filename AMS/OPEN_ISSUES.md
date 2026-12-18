@@ -101,3 +101,13 @@ Remaining Academy-specific gap: independent UI-language and learning-content-lan
 - Academy source proposal mapped; independent UI/content language remains unverified. Platform stack ambiguity is resolved in favor of approved Package 3 React + Next.js + TypeScript; Vanilla MVP migration is later delivery work.
 - Link audit: 18 architecture Markdown files, zero broken relative links.
 - No Stage 01 gap is closed by these results. AUDIT-03.5 blocked, AUDIT-04–06 preliminary/blocked; Stage 02 remains blocked.
+
+
+## Latest browser acceptance and integration checkpoint — 2026-12-19
+
+- Playwright push + PR runs 50406759970 and 50406766757 passed on ababdc14; includes A/B/AB/BA, reader/fullscreen, TOC, navigation, local reading-position storage, templates, theme, mobile, callout and SVG flowchart.
+- API smoke gate passed in same runs.
+- Latest branch HEAD 4cfb2a5295ba86511575f861ffb1c739218f29d5; push 50406970083 and PR 50406977601 in progress/queued.
+- PR #1 open/mergeable but unstable until current checks complete. PR #2 open/dirty and must be re-evaluated after PR #1.
+- Main HEAD 77f8d992616d9f8d934f91046b1236eba67becce has two commits not in PR #1's base. If integrating PR #1, use normal merge to preserve all history.
+- AUDIT-05 AC-08/09/12 revised to PARTIAL because missing future-stage implementation is not automatically a Stage 01 architecture failure; specifications and verification plans still need approval.
