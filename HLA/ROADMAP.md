@@ -403,3 +403,11 @@ No P-07 gate closed. Stage 3 remains In Progress; physical audit remains NOT PAS
 - Main-head workflows triggered on this exact SHA: Mermaid rendering, deploy and P-07.5 evidence probes. At the first post-merge read all three were QUEUED; this is not a pass. Recheck their final conclusions before claiming integrated-main CI complete.
 - These merges integrate bounded evidence only. No P-07 gate is closed by this action; Stage 3 remains In Progress, physical model remains Draft, physical audit remains NOT PASSED. ADR-005/009/010 and LDM-OPEN-011 remain Open/Deferred as recorded. No production SQL/DDL/ORM schema/migrations/provisioning, no engine or content-format selection, no complete IAM matrix, no approved privacy policy.
 - Next: monitor the three main-head checks; then reconcile the canonical HLA P07 evidence gate register and continue independent package work / explicit blocker resolution. Package 7 integrated audit remains gated on evidence or explicit owner-approved blocker dispositions across Packages 1–6.
+
+
+## 2026-12-19 — P-07 register synchronized after PR #15–#18 merge
+
+- Canonical HLA `docs/data-model/P07_EVIDENCE_GATE_REGISTER.md` updated to version 0.6.7 and read back from main (blob SHA `c9e7242149701d3a89fc5c1eeb275523e7f76c3b`). The register now records the bounded Package 1, 2, 4 and 6 evidence, updates the relevant gate rows and explicitly preserves Open/Deferred dispositions.
+- HLA main remains `d9fee028e9942fc8c6748728664b3273e5960d81`; all PRs #15–#18 remain verified merged.
+- Latest main-head CI read-back: P-07.5 evidence probes SUCCESS; deploy SUCCESS; Mermaid rendering IN_PROGRESS (run 50401921080). Main integration CI is therefore partially green, not complete. Recheck Mermaid before claiming full main CI success.
+- Stage 3 remains In Progress; physical model Draft; physical audit NOT PASSED; P07-G10 not Passed and P07-G11 not prepared. No production SQL/DDL/ORM schema/migrations/provisioning. Package 7 integrated audit remains gated.
