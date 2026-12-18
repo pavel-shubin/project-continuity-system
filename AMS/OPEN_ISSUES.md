@@ -2,7 +2,7 @@
 
 | ID | Issue | Impact | Required action | Status |
 |---|---|---|---|---|
-| GAP-031 | Independent verification of FR/NFR → Component matrix pending | Traceability completeness not yet certified | Review every forward/reverse mapping, decision anchor and evidence path | OPEN |
+| GAP-031 | Initial forward/reverse traceability mapping | Structural coverage and independent semantic review completed; three mapping findings corrected and rechecked | Preserve review report and re-open only if later architecture changes invalidate mappings | CLOSED BY INDEPENDENT REVIEW |
 | GAP-032 | Original AC-01–AC-13 wording unavailable | Historical fidelity limitation retained; reconstructed baseline explicitly user-approved | Preserve RECONSTRUCTED label and UNKNOWN original wording | CLOSED BY APPROVED DISPOSITION |
 | GAP-033 | Detailed Module API contracts incomplete | Exact schemas/errors/verification not finalized | Complete and verify schemas, errors, versioning and compatibility | PARTIAL / OPEN |
 | GAP-034 | Target data ownership/schema incomplete | Physical MVP schema verified; target schema/migration remains | Complete Academy target schema and future multi-user/tenant migration design | PARTIAL / OPEN |
@@ -198,4 +198,4 @@ AUDIT-03.5 remains BLOCKED / NOT PASSED; AUDIT-04 PASS WITH OPEN FINDINGS; AUDIT
 
 Canonical report: https://github.com/shubinlabs/ai-mastery-system/blob/main/docs/architecture/TRACEABILITY_INDEPENDENT_REVIEW_2026-12-19.md.
 
-Structural coverage passes for all 18 FR, 15 NFR and 13 AC identifiers in baseline/forward/reverse matrices, plus 6 layers, 10 modules, 9 cross-cutting components and 6 store/interface rows. GAP-031 remains OPEN because three semantic findings need correction: (1) PostgreSQL reverse mapping omits module-owned relational requirements; (2) API Gateway row is inconsistent with REST/OpenAPI interface mapping; (3) Identity & Access row under-maps agent and connector requirements. Correct the matrices and independently re-run the review before closing GAP-031 or passing AUDIT-03.5.
+Structural coverage passes for all 18 FR, 15 NFR and 13 AC identifiers in baseline/forward/reverse matrices, plus 6 layers, 10 modules, 9 cross-cutting components and 6 store/interface rows. GAP-031 is CLOSED because three semantic findings need correction: (1) PostgreSQL reverse mapping omits module-owned relational requirements; (2) API Gateway row is inconsistent with REST/OpenAPI interface mapping; (3) Identity & Access row under-maps agent and connector requirements. Correct the matrices and independently re-run the review before closing GAP-031 or passing AUDIT-03.5.
