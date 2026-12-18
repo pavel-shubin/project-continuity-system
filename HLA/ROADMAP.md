@@ -443,3 +443,15 @@ No P-07 gate closed. Stage 3 remains In Progress; physical audit remains NOT PAS
 
 - Rechecked PR #20 exact head `c2f1c21f21071820cd2a3dfcef713c43b2caa1ed`: Package 3 inventory guard run 50403638128 **SUCCESS** (8/8); Mermaid validation run 50403744149 **SUCCESS**. All required checks for the exact head are complete and successful; a duplicate Mermaid attempt was cancelled and superseded by the successful run.
 - PR #20 remains Open and unmerged, awaiting explicit owner acceptance. EVT-OPEN-001..008 remain Open; the static guard does not approve any event schema or edge.
+
+
+## 2026-12-19 — HLA Packages 1 and 3 evidence PRs merged
+
+- User explicitly approved merge of HLA PRs #19 and #20 after exact-head SHA, CI and current-main checks.
+- PR #19 merged: `58518728611546edc12744f3967599b1c74d504d` → merge commit `44151759899b2760c1e0c3b245de2b84e2b6ec48`.
+- PR #20 merged: `c2f1c21f21071820cd2a3dfcef713c43b2caa1ed` → merge commit `7381fa2ef45d175bff3d2f74e5cab5e5777c8788`.
+- Before PR #19 merge, main was `2420f21fcd008bb7135db53b7357fcdf050cca7c`; before PR #20 merge, main was `44151759899b2760c1e0c3b245de2b84e2b6ec48`. Exact-head CI passed for both PRs; PR #20's duplicate Mermaid run was cancelled but a separate exact-head Mermaid run succeeded.
+- Final HLA main read-back: `7381fa2ef45d175bff3d2f74e5cab5e5777c8788`. P-07 evidence register updated to **0.6.9**, commit `74894411a019d7436d09d774dccc005694c52144`.
+- Package 1: 962/962 bounded synthetic assertions; artifact `17273172002`; ADR-005/P07-G01 remain Open.
+- Package 3: 8/8 static consistency assertions; exact PR-head artifact `17273242337`; 31 event families, 141 candidate edges, 12 producer modules, 306 lifecycle rows; zero approved edges; EVT-OPEN-001..008 remain Open.
+- No P-07 gate closed by these merges. Stage 3 remains In Progress. Packages 2, 4, 5, 6 and integrated physical audit remain outstanding. Production SQL/DDL/ORM schema/migrations/provisioning and physical-model acceptance remain prohibited pending the established gates and explicit owner acceptance.
