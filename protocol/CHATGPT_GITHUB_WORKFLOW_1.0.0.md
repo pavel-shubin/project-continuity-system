@@ -54,7 +54,9 @@ During project work, ChatGPT should proactively identify and record materially u
 
 Do not indiscriminately store greetings, casual conversation, duplicated text, credentials, access tokens, passwords, recovery codes, private keys, or unrelated personal information.
 
-Capture durable project outcomes during the session when practical. At a meaningful checkpoint or session end, reconcile the project registers and handoff. Do not create commits for every conversational message; capture meaningful state changes.
+Capture durable project outcomes during the session when practical. In addition, after **every completed user request**, send a concise completion summary to the relevant PCS record. The summary should state what was completed, the affected artifacts and exact commit/PR references, verification performed and its result, decisions or approvals, remaining issues, and the next action when relevant. Update the project registers when the request changes durable project state. For a request with no durable project impact, do not manufacture a project-state change or unnecessary commit; use the appropriate session/chat continuity record if one exists. Always verify the PCS write and report accurately if it could not be completed.
+
+At a meaningful checkpoint or session end, reconcile the project registers and handoff. Do not create commits for every conversational message; capture meaningful state changes.
 
 **Capability boundary:** The standard ChatGPT conversation does not automatically stream every message to GitHub in the background. This workflow captures project-relevant results that ChatGPT explicitly sends through the available GitHub integration. It does not provide complete transcript archival, continuous background capture, or guaranteed capture of every relevant statement.
 
