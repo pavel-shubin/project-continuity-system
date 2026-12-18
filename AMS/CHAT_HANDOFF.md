@@ -262,3 +262,11 @@ Current dispositions:
 - Pages workflow 50414425203: build and artifact upload passed; deploy job queued.
 - Links: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50414425151 ; https://github.com/shubinlabs/ai-mastery-system/actions/runs/50414425203.
 - Next: refresh both run statuses, inspect failed/pending job steps if any, and update PCS with terminal evidence. Do not claim complete validation/deployment before then.
+
+
+## 2026-12-19 — PR #8 final observed verification state
+
+- PR #8 merged into `mvp/bootstrap` at `41d041237fca11fe0fbe9c36026a9820b5b3de9c`; merged state and target-branch homepage implementation read back.
+- Application CI 50414425151: Python unit tests, browser JS syntax, Compose validation and Playwright installation all SUCCESS. Docker build/start step remains IN_PROGRESS at last refresh; health/API/browser smoke tests are still pending. Run has no terminal conclusion yet: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50414425151.
+- Pages workflow 50414425203: build, upload and deploy jobs SUCCESS: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50414425203.
+- Do not claim full application CI or browser verification. Follow up by refreshing run 50414425151; if it eventually fails, inspect job logs and remediate. If it completes, record health/API/Playwright outcomes.
