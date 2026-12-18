@@ -166,3 +166,12 @@
 - Recorded three semantic findings in TRACEABILITY_INDEPENDENT_REVIEW_2026-12-19.md: incomplete PostgreSQL reverse mapping; API Gateway vs REST/OpenAPI mapping inconsistency; Identity & Access reverse mapping under-represents agent/connector requirements.
 - GAP-031 remains OPEN pending corrections and re-review. GAP-032 remains CLOSED BY APPROVED DISPOSITION. GAP-033–039 remain PARTIAL / OPEN.
 - AUDIT-03.5 remains BLOCKED / NOT PASSED; Stage 01 remains IN_PROGRESS / NOT COMPLETE; Stage 02 BLOCKED.
+
+
+## 2026-12-19 — GAP-031 closed; AUDIT-03.5 passed with limitations
+
+- Corrected reverse PostgreSQL, API Gateway and Identity & Access mappings after independent review.
+- Re-ran structural coverage: 18 FR, 15 NFR and 13 AC IDs in baseline/forward/reverse matrices; 6 layer, 10 module, 9 cross-cutting and 6 store/interface rows.
+- GAP-031 CLOSED BY INDEPENDENT REVIEW. GAP-032 CLOSED BY USER-APPROVED RECONSTRUCTION DISPOSITION.
+- AUDIT-03.5 upgraded to PASS WITH LIMITATIONS. AUDIT-04 remains PASS WITH OPEN FINDINGS; AUDIT-05 remains PRELIMINARY / BLOCKED; AUDIT-06 remains BLOCKED / NOT PASSED.
+- GAP-033–039 remain PARTIAL / OPEN. Stage 01 IN_PROGRESS / NOT COMPLETE; Stage 02 BLOCKED.
