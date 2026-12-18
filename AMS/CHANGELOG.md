@@ -199,3 +199,13 @@
 - Planned modules remain informational until their destinations exist.
 - Added Playwright browser smoke assertions for both entry points.
 - Submitted as AMS PR #8 to `mvp/bootstrap`: https://github.com/shubinlabs/ai-mastery-system/pull/8. Awaiting merge and post-merge CI; no runtime verification claimed.
+
+
+## 2026-12-19 — Package B/C detailed architecture specification
+
+- Added AMS PACKAGE_BC_DETAILED_SPECIFICATIONS.md to mvp/bootstrap, elaborating the approved API/data/reliability and security/infrastructure directions.
+- Specified API envelope/error/version/idempotency/concurrency; data ownership/classification/migration; storage access/integrity/lifecycle/failure; job/event retry/dead-letter/outbox/inbox/recovery; agent identity/sandbox/allowlist/approval/audit; secrets custody/delivery/rotation/revocation/redaction; infrastructure profiles and backup/restore procedure.
+- Updated AUDIT-05 to criterion-level AC-03–AC-12 PASS WITH LIMITATIONS, with AC-13 pending; report remains preliminary pending integrated review.
+- Updated Stage 01 dashboard and acceptance package; final Stage 01 acceptance remains outstanding.
+- Updated PCS Project State, Handoff, Open Issues, Artifacts and Requirements Traceability.
+- CI run 50412705311 passed all steps on the detailed-spec commit. Later documentation-only commits require latest-head CI refresh.
