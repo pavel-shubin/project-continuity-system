@@ -173,3 +173,22 @@ A consolidated Stage 01 approval packet has been created at docs/architecture/ST
 - Latest main CI on acceptance-package HEAD a8b89c629e8a6c51d83f8fdf9f36caa20a0035ab completed SUCCESS: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50408744899.
 - mvp/bootstrap is synchronized at the same HEAD; branch-triggered runs 50408894491 and 50408895345 were still in progress at last inspection. Main is green on current HEAD.
 - No open PRs. PR #1 and #2 remain merged. Stage 01 remains IN_PROGRESS / NOT COMPLETE; the acceptance package is draft-only.
+
+
+## 2026-12-19 — Post-approval disposition of GAP-031–039
+
+The user approved the Stage 01 acceptance package A–E. This authorizes the stated architecture directions but does not waive missing technical evidence.
+
+| ID | Updated status | Evidence / remaining action |
+|---|---|---|
+| GAP-031 | OPEN | Forward and reverse matrices exist; independently review every row, ownership mapping, decision anchor and evidence path. |
+| GAP-032 | CLOSED BY APPROVED DISPOSITION | User accepted reconstructed FR/NFR/AC baselines, explicitly not verbatim originals. Preserve provenance and UNKNOWN historical fields. |
+| GAP-033 | PARTIAL / OPEN | Ten-module API catalogue and direction approved; complete exact schemas, error contracts, versioning/compatibility rules and verification. |
+| GAP-034 | PARTIAL / OPEN | Physical MVP SQLAlchemy schema and constraints verified; ownership principles approved; complete target Academy schema, migration and future multi-user/tenant model. |
+| GAP-035 | PARTIAL / OPEN | Storage boundary/protocol direction approved; specify adapter, metadata/access/lifecycle/failure semantics and tests. |
+| GAP-036 | PARTIAL / OPEN | Reliability principles approved; specify queue/worker, delivery/retry/idempotency semantics, observability and fault/recovery evidence. |
+| GAP-037 | PARTIAL / OPEN | Target security principles approved; specify workload identity, sandbox, tool allowlists, approval and audit contracts plus verification plan. |
+| GAP-038 | PARTIAL / OPEN | Secret lifecycle principles approved; specify production manager, injection, rotation, revocation, redaction and tests. |
+| GAP-039 | PARTIAL / OPEN | Light/Standard/Extended planning profiles approved; measure/validate quantitative resource envelopes and portability. |
+
+AUDIT-03.5 remains BLOCKED / NOT PASSED; AUDIT-04 PASS WITH OPEN FINDINGS; AUDIT-05 PRELIMINARY / BLOCKED; AUDIT-06 BLOCKED / NOT PASSED. Stage 01 remains IN_PROGRESS / NOT COMPLETE; Stage 02 remains BLOCKED. No final Stage 01 acceptance has been given.
