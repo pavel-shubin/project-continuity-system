@@ -20,7 +20,7 @@
 
 | GitHub issue | Package | Scope | Dependency | Status |
 |---|---|---|---|---|
-| [#3](https://github.com/shubinlabs/ai-mastery-system/issues/3) | Stage 01 Package A | Source requirements, ADR verification, AUDIT-03.5, GAP-031–032 | None | OPEN / parallel |
+| [#3](https://github.com/shubinlabs/ai-mastery-system/issues/3) | Stage 01 Package A | Reconstructed baseline/provenance disposition; independent traceability review; AUDIT-03.5 | None | CLOSED — evidence and user-approved disposition |
 | [#4](https://github.com/shubinlabs/ai-mastery-system/issues/4) | Stage 01 Package B | API/data ownership/storage/reliability, GAP-033–036 | None | OPEN / parallel |
 | [#5](https://github.com/shubinlabs/ai-mastery-system/issues/5) | Stage 01 Package C | Agent security/secrets/infrastructure, GAP-037–039 | None | OPEN / parallel |
 | [#6](https://github.com/shubinlabs/ai-mastery-system/issues/6) | Stage 01 Package D | AUDIT-04–06, integrated acceptance | Depends on #3–#5 | OPEN / gated |
@@ -210,3 +210,8 @@ This section supersedes older historical status snapshots above. Current AMS can
 - GAP-033–039: PARTIAL / OPEN pending detailed contracts, target schema, storage/job semantics, security/secret specifics, resource measurements and verification evidence.
 - AUDIT-03.5: PASS WITH LIMITATIONS. AUDIT-04: PASS WITH OPEN FINDINGS. AUDIT-05: PRELIMINARY / BLOCKED / NOT PASSED. AUDIT-06: BLOCKED / NOT PASSED.
 - Stage 01 remains IN_PROGRESS / NOT COMPLETE. Stage 02 remains BLOCKED until all gates pass and the user separately gives final Stage 01 acceptance.
+
+
+## Package A issue closure — 2026-12-19
+
+AMS GitHub Issue #3 was closed after the user-approved provenance disposition, independent correction/re-review of the forward/reverse traceability matrices, closure of GAP-031/032, and AUDIT-03.5 PASS WITH LIMITATIONS. See https://github.com/shubinlabs/ai-mastery-system/issues/3. This does not close Packages B/C/D or Stage 01.
