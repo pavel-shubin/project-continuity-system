@@ -92,3 +92,6 @@ Record exact version, status, source, and verification evidence. Never infer a f
 
 
 | Homepage Service Navigation | 0.1.0 | IMPLEMENTED IN PR; MERGE / RUNTIME CHECK PENDING | ai-mastery-system:PR-8 (`app/static/index.html`) | AI Academy and Prompt Lab homepage cards route to their existing views; planned modules remain informational. PR #8 adds Playwright checks in `tests/browser_smoke.mjs`; awaiting merge and push-triggered CI on `mvp/bootstrap`. |
+
+
+| Homepage Service Navigation | 0.1.0 | MERGED; POST-MERGE CI PARTIAL | ai-mastery-system:main/mvp-bootstrap (`app/static/index.html`) | PR #8 merged at 41d041237fca11fe0fbe9c36026a9820b5b3de9c. Python, JS syntax and Compose checks passed; Playwright installation/application smoke and Pages deploy were pending at checkpoint. CI: runs 50414425151 and 50414425203. |
