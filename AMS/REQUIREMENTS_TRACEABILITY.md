@@ -68,3 +68,8 @@ The same proposal recommends preserving Vanilla HTML/CSS/JavaScript. This recomm
 Playwright browser push/PR runs 50406759970 and 50406766757 passed on commit ababdc14. Evidence now covers the A2 modes, reader/fullscreen, TOC/navigation, reading-position storage, templates, theme, mobile layout, callout and SVG diagram rendering. API smoke coverage includes RU/EN content retrieval and independent progress by version.
 
 Still not verified: independent UI-language vs content-language selection, full reload-and-restore after a fresh page load, entire content corpus, and full WCAG 2.2 AA accessibility. These remain explicit acceptance gaps; do not claim full Academy 1.0 delivery.
+
+
+## Audit status update — 2026-12-19
+
+AUDIT-04 cross-document consistency now PASS WITH OPEN FINDINGS. All 18 architecture Markdown files have zero broken relative links; all approved layers/modules and FR/NFR/AC/ADR identifiers are represented; module API/data ownership maps cover all ten modules. AUDIT-03.5 source provenance remains blocked; AUDIT-05/06 remain open. No requirement or gap is closed solely by the consistency pass.
