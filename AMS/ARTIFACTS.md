@@ -70,3 +70,10 @@ Record exact version, status, source, and verification evidence. Never infer a f
 
 
 | Stage 01 Acceptance Package | 0.1.0-draft | FOR USER REVIEW — NOT APPROVED | ai-mastery-system:main/docs/architecture/STAGE_01_ACCEPTANCE_PACKAGE.md | Consolidates reconstructed requirements/ADR provenance, API/data/reliability, security/infrastructure, Platform stack, Academy scope and final acceptance gates. |
+
+## 2026-12-19 — User-approved Stage 01 decision record
+
+| Artifact | Version | Status | Canonical location | Notes |
+|---|---|---|---|---|
+| Stage 01 User Decision Record | 1.0.0 | USER APPROVED — PACKAGE DISPOSITIONS ONLY | ai-mastery-system:main/docs/architecture/STAGE_01_USER_DECISION_2026-12-19.md | Explicit approval of package A–E; not final Stage 01 acceptance. GAP-032 dispositioned; GAP-031 and GAP-033–039 remain open/partial. |
+| Stage 01 Acceptance Package | 0.1.0 | USER APPROVED — ARCHITECTURE PACKAGE DISPOSITIONS; FINAL ACCEPTANCE NOT GRANTED | ai-mastery-system:main/docs/architecture/STAGE_01_ACCEPTANCE_PACKAGE.md | All five sections accepted with caveats; technical evidence gates remain. |
