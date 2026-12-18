@@ -95,3 +95,6 @@ Record exact version, status, source, and verification evidence. Never infer a f
 
 
 | Homepage Service Navigation | 0.1.0 | MERGED; POST-MERGE CI PARTIAL | ai-mastery-system:main/mvp-bootstrap (`app/static/index.html`) | PR #8 merged at 41d041237fca11fe0fbe9c36026a9820b5b3de9c. Python, JS syntax and Compose checks passed; Playwright installation/application smoke and Pages deploy were pending at checkpoint. CI: runs 50414425151 and 50414425203. |
+
+
+| Homepage Service Navigation | 0.1.0 | MERGED; PAGES DEPLOYED; APPLICATION CI PARTIAL | ai-mastery-system:mvp/bootstrap (`app/static/index.html`) | PR #8 merged at 41d041237fca11fe0fbe9c36026a9820b5b3de9c. Python, JS syntax, Compose and Playwright installation passed; Docker build/start still in progress, API/browser smoke pending. Pages deployment workflow 50414425203 succeeded. |
