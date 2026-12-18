@@ -88,3 +88,17 @@ AUDIT-04 cross-document consistency now PASS WITH OPEN FINDINGS. All 18 architec
 The user explicitly approved Stage 01 Acceptance Package section A. FR-001–FR-018, NFR-001–NFR-015 and AC-01–AC-13 are accepted as reconstructed working baselines, not verbatim historical texts. ADR-001–ADR-010 are accepted as reconstructed records. ADR-011–ADR-027 are accepted only to the extent of supported recovered titles/anchors; unavailable original text, rationale, alternatives, dates and statuses remain UNKNOWN. This is an approved provenance disposition, not source recovery.
 
 GAP-032 is CLOSED BY APPROVED DISPOSITION. GAP-031 remains OPEN pending independent review of the forward and reverse matrices. AUDIT-03.5 remains BLOCKED / NOT PASSED until independent mapping verification and all remaining evidence checks pass. Canonical decision record: ai-mastery-system:main/docs/architecture/STAGE_01_USER_DECISION_2026-12-19.md.
+
+
+## 2026-12-19 — Package B/C architecture evidence mapping
+
+Canonical detailed specification: ai-mastery-system:mvp/bootstrap/docs/architecture/PACKAGE_BC_DETAILED_SPECIFICATIONS.md.
+
+- AC-03: module boundaries, dependency/owner matrix and single-writer rules — PASS WITH LIMITATIONS.
+- AC-04: API success/error envelope, validation, idempotency, versioning and compatibility rules — PASS WITH LIMITATIONS; operation-level OpenAPI schemas remain delivery work.
+- AC-05: domain owner/consumer/classification/lifecycle and physical MVP schema evidence — PASS WITH LIMITATIONS; full target Academy and multi-user migration remain later-stage work.
+- AC-06/07: storage and job/event protocols define normal/failure/retry/recovery behavior — PASS WITH LIMITATIONS; adapters/workers and fault tests remain implementation gates.
+- AC-08/09: identity/RBAC/workload/sandbox/approval/audit requirements and adversarial tests defined — PASS WITH LIMITATIONS; runtime security remains unimplemented.
+- AC-10: secret custody/delivery/rotation/revocation/redaction and local rules defined — PASS WITH LIMITATIONS; managed secret service and drills remain later gates.
+- AC-11/12: infrastructure profile semantics, topology, observability and backup/restore procedure defined — PASS WITH LIMITATIONS; measurements and restore drill remain operational gates.
+- AC-13 remains pending final integrated audits and separate user acceptance. Stage 01 remains incomplete; Stage 02 blocked.
