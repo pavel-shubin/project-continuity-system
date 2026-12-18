@@ -89,3 +89,6 @@ Record exact version, status, source, and verification evidence. Never infer a f
 | Package B/C Detailed Architecture Specifications | 0.1.0 | ARCHITECTURE SPEC COMPLETE — INDEPENDENT REVIEW PENDING | ai-mastery-system:mvp/bootstrap/docs/architecture/PACKAGE_BC_DETAILED_SPECIFICATIONS.md | Defines GAP-033–039 and AC-03–AC-12 architecture contracts; implementation/operational gates remain open. |
 | AUDIT-05 Acceptance Criteria | 0.2.0 | PRELIMINARY — EVIDENCE REVIEW COMPLETE; FINAL INTEGRATED REVIEW PENDING | ai-mastery-system:mvp/bootstrap/docs/architecture/AUDIT_05_ACCEPTANCE_CRITERIA.md | AC-01 PASS; AC-02–AC-12 PASS WITH LIMITATIONS; AC-13 pending final gates. |
 | Stage 01 Acceptance Package | 0.2.0 | USER APPROVED — PACKAGE DISPOSITIONS ONLY | ai-mastery-system:mvp/bootstrap/docs/architecture/STAGE_01_ACCEPTANCE_PACKAGE.md | A–E accepted; no final Stage 01 acceptance. |
+
+
+| Homepage Service Navigation | 0.1.0 | IMPLEMENTED IN PR; MERGE / RUNTIME CHECK PENDING | ai-mastery-system:PR-8 (`app/static/index.html`) | AI Academy and Prompt Lab homepage cards route to their existing views; planned modules remain informational. PR #8 adds Playwright checks in `tests/browser_smoke.mjs`; awaiting merge and push-triggered CI on `mvp/bootstrap`. |
