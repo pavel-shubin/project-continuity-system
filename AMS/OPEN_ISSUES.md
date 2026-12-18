@@ -17,3 +17,6 @@
 
 ## Rule
 Do not close an issue merely because a correction was proposed. Record verification evidence and approval where required.
+
+
+| AMS-LOCAL-SYNC | Local `mvp/bootstrap` is clean but 83 commits behind canonical remote | Current local checkout cannot yet run the latest implementation | Execute `git pull --ff-only origin mvp/bootstrap`; verify HEAD and clean status; then run tests and runtime acceptance package | OPEN |
