@@ -14,3 +14,19 @@
 
 ## Governance rule
 Proposals are not decisions. Only explicit user approval changes a decision to APPROVED.
+
+
+
+## 2026-12-19 — Reconstructed ADR registry (not new approvals)
+
+The user explicitly authorized reconstruction of ADR-001–ADR-010 from confirmed AMS decisions on 2026-12-16, with reconstructed text clearly labelled and original history preserved. The reconstructed registry is stored at ai-mastery-system:mvp/bootstrap/docs/architecture/ADR_REGISTRY.md. It does not invent original rationale, alternatives, dates or exact text.
+
+Known ADR-001–ADR-010 directions:
+- 001 Modular Monolith; 002 Cloud-First/Portable (SUPERSEDED by 015); 003 Python + TypeScript; 004 PostgreSQL; 005 Model Gateway; 006 AI Evaluation; 007 Human Approval; 008 Markdown/Git Documentation; 009 Gradual RAG/Knowledge Graph (PROPOSED/OPEN); 010 n8n Automation (PROPOSED/OPTIONAL).
+
+Recovered ADR-011–ADR-027 titles from prior continuity:
+- 011 Target Usage Model; 012 Network Access Model; 013 Authentication Model; 014 Data Storage Architecture; 015 Infrastructure Strategy; 016 Local Network Access; 017 AI Model Execution; 018 Managed Data Disclosure; 019 Data Classification; 020 Backup & DR; 021 Secrets Management; 022 Observability; 023 Agent Autonomy; 024 Plugin Architecture; 025 Update & Versioning; 026 Application Architecture; 027 Inter-Module Communication.
+
+Approval anchors exist for ADR-011/012 and the later local-first/network constraints; related directions are reflected in the approved five architecture packages. However, original individual ADR source files and complete status transitions are absent from the current AMS branch tree. Do not treat a recovered title as proof of approval. Unknown statuses remain UNKNOWN until source evidence or explicit user disposition is obtained.
+
+No new architecture decision was approved by creating the reconstructed registry or candidate architecture.
