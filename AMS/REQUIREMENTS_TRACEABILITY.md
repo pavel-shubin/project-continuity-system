@@ -45,3 +45,10 @@ Canonical detailed matrix: ai-mastery-system:mvp/bootstrap/docs/architecture/COM
 - ADR-011–ADR-027: titles and known decision anchors recovered from prior continuity; original source files and full decision/status history remain unverified.
 
 AUDIT-03.5 is documented as BLOCKED / NOT PASSED. GAP-031/032 remain OPEN pending independent review and explicit disposition. The matrix is not proof that all ten modules are implemented; the MVP implements only a subset.
+
+
+## Academy source and Platform stack provenance update — 2026-12-19
+
+The user's Library contains a 25-page AI Academy 1.0 Architecture Proposal. It requires independent UI-language and learning-content-language selection, twelve directions, exercises/assessments, personal learning path, skills/competency profile, six AI Mentor modes, Academy-specific APIs/data entities and security/reliability controls. Canonical working mapping: ai-mastery-system:mvp/bootstrap/docs/architecture/AI_ACADEMY_ARCHITECTURE_TRACEABILITY.md.
+
+The same proposal recommends preserving Vanilla HTML/CSS/JavaScript. This recommendation is superseded for the target platform by the user's explicit approval of Platform Architecture Package 3 on 2026-12-16, including React + Next.js + TypeScript. The current Vanilla MVP is a legacy baseline; migration belongs to Stage 05 / implementation planning. The exact ADR identifier for Package 3 is not present in the retrieved approval record.
