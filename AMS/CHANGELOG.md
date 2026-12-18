@@ -43,3 +43,14 @@
 - Inspected PR state: PR #1 is open and mergeable/clean; PR #2 is open and currently dirty/not mergeable, and explicitly depends on PR #1.
 - GitHub Pages workflow checks at feature-branch HEAD passed, but they are not application unit tests. Python unittest execution remains unverified.
 - No architecture gap was closed, no PR was merged, and Stage 01 remains IN_PROGRESS / NOT COMPLETE.
+
+
+## 2026-12-19 — Parallel Stage 01 execution and first CI gate
+
+- Created large parallel execution issues #3–#7 in the canonical AMS repository, with Package D explicitly gated on Packages A–C and the MVP quality/release workstream independent.
+- Confirmed from prior project context that the user had explicitly authorized reconstruction of missing FR/NFR, AC-01–AC-13, and ADR-001–ADR-010 from approved architecture decisions, with clear labels and historical fidelity.
+- Added docs/architecture/README.md, REQUIREMENTS_BASELINE.md, API_DATA_RELIABILITY.md, and SECURITY_INFRASTRUCTURE.md to mvp/bootstrap. The requirements/acceptance baseline is RECONSTRUCTED; API/data/reliability and security/infrastructure artifacts are DERIVED / PROPOSED. None is approved and no gap is closed.
+- Added .github/workflows/application-tests.yml. Initial test execution ran 18 tests and exposed two stale assertions expecting old static reader identifiers/functions. Updated tests to assert the actual dynamic TOC and locale/lesson/version-scoped readingStorageKey behavior.
+- Python unittest suite passed on the updated test commit and again on the latest branch head via push-triggered CI. A separate PR-triggered run remained in progress at the last inspection.
+- User confirmed browser app works; recorded only as basic smoke evidence.
+- PR #1 remains open/unmerged and PR #2 remains dirty/not mergeable pending PR #1. No merge or Stage 01 acceptance was performed.
