@@ -148,3 +148,13 @@
 
 - Added STAGE_01_ACCEPTANCE_PACKAGE.md and linked it from the architecture index/dashboard.
 - The packet consolidates all remaining human review/approval items; it is explicitly DRAFT / NOT APPROVED and does not close any gap.
+
+## 2026-12-19 — Stage 01 acceptance package A–E approved
+
+- User explicitly approved all recommended dispositions in Stage 01 Acceptance Package sections A–E, with all caveats, provenance labels, implementation boundaries and deferred technical details retained.
+- Added canonical decision record: `docs/architecture/STAGE_01_USER_DECISION_2026-12-19.md`.
+- Updated the acceptance package, Stage 01 dashboard, AUDIT-03.5, AUDIT-05 and AUDIT-06 with the approval and its limits.
+- GAP-032 is closed by explicit approval to use reconstructed requirements/acceptance baselines without claiming verbatim historical fidelity.
+- GAP-031 remains open for independent row-by-row traceability review. GAP-033–039 are partial/open because detailed schemas, adapters, policies, resource sizing and verification evidence remain.
+- AUDIT-03.5 remains blocked; AUDIT-04 remains pass with open findings; AUDIT-05 remains preliminary/blocked; AUDIT-06 remains blocked/not passed.
+- Stage 01 remains IN_PROGRESS / NOT COMPLETE; Stage 02 remains BLOCKED. No final Stage 01 acceptance has been given.
