@@ -160,3 +160,9 @@ PR #1 and PR #2 are merged. GitHub Pages deploy passed; post-merge main app CI p
 ## Acceptance package status — 2026-12-19
 
 A consolidated Stage 01 approval packet has been created at docs/architecture/STAGE_01_ACCEPTANCE_PACKAGE.md. It is a draft only; no acceptance or gap closure is implied. User review remains the final human gate after AUDIT-03.5/05/06.
+
+## Latest branch synchronization — 2026-12-19
+
+- AMS main and mvp/bootstrap are now synchronized at a8b89c629e8a6c51d83f8fdf9f36caa20a0035ab after adding the Stage 01 acceptance package and index links. The update was a fast-forward; no history rewrite.
+- Latest main docs-only runs 50408744899 and 50408740318 were in progress at last inspection; mvp/bootstrap push run for the same head may be queued. Earlier main/branch runs on 8633fa1 passed.
+- Acceptance package is present and linked; it remains DRAFT / NOT APPROVED.
