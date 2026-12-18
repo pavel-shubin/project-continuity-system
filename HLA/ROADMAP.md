@@ -541,3 +541,23 @@ No P-07 gate closed. Stage 3 remains In Progress; physical audit remains NOT PAS
 - Merged with expected_head_sha. GitHub returned merged=true; merge commit `4ed9dbd82ab4088b51957b40f1f1746543e9ac1a`. Post-merge read-back confirms PR #26 closed/merged and main points to this commit.
 - Evidence remains technical inventory trace only: 12 data domains × 9 processing locations = 108 unassessed pairs; no legal owner mapping, legal conclusion, retention policy or compliance decision inferred. LDM-OPEN-011/PM-AUD-010/EVT-OPEN-007 remain open/deferred as applicable; no P-07 gate closed.
 - All three owner-authorized PRs #24/#25/#26 are now merged. Continue Stage 3 with evidence gaps and dependency constraints; no production DDL/migrations or automatic gate closure.
+
+
+## 2026-12-19 — HLA Stage 3: owner merges #24–#26 and Package 4 FK-030 follow-up
+
+### Authorized merges completed
+- PR #24 merged with exact expected head `2d8f72fb717ce85810415f2b5e8dbc534da70ee1`; merge commit `0ebe027f7fc337d8893b849dae3a157d5b16cfad`. Pre-merge PR/push Mermaid CI SUCCESS; post-merge PR closed/merged and main read-back matched.
+- PR #25 merged with exact expected head `7dbe12e552180476634ed74262659bc9f7afeefa`; merge commit `b5fc11e0d2f987e9b4137154369856596affa077`. Pre-merge Package 5, push Mermaid and PR Mermaid CI SUCCESS; transient initial mergeability=false refreshed to true, then rechecked before merge; post-merge read-back matched.
+- PR #26 merged with exact expected head `d4b9d2e99a9d992ba108e9dbc238f8a4449ae960`; merge commit `4ed9dbd82ab4088b51957b40f1f1746543e9ac1a`. Pre-merge Package 6, push Mermaid and PR Mermaid CI SUCCESS; transient initial mergeability=false refreshed to true, then rechecked before merge; post-merge read-back matched.
+- Each merge used GitHub `expected_head_sha`; each PR/main result was checked after merge. PCS was updated and read-back verified after each merge.
+
+### Package 4 — FK-030 composite ownership follow-up / PR #28
+- Branch: `stage-03/pkg04-fk030-composite-probe-001`; PR #28: https://github.com/shubinlabs/human-life-architecture/pull/28; exact head `a729337a296fec3c313fee93542ccdda2700297c`; Open, mergeable=true, unmerged. No merge authorization requested or inferred for PR #28.
+- Added matching disposable SQLite/PostgreSQL tests for FK-030: same-Evidence component accepted; cross-Evidence and missing component rejected; whole-Evidence NULL component accepted; referenced component delete restricted.
+- Exact-head CI run `50408831860` SUCCESS: SQLite 18/18 assertions (SQLite 3.46.1, Python 3.13.18); PostgreSQL 19/19 assertions (PostgreSQL 16.6, psycopg 3.2.6). Artifacts: SQLite `17276960151`, PostgreSQL `17276850505`. PR body updated with the exact CI evidence and read-back verified.
+- Package 4 explicit FK behavior coverage is now 3/60 candidate constraints (FK-018, FK-021, FK-030), including 3/3 composite constraints; 57/60 remain without explicit behavior assertions. This is synthetic candidate evidence only, not full-schema/production evidence.
+
+### Current disposition
+- Main after all three merges: `4ed9dbd82ab4088b51957b40f1f1746543e9ac1a`.
+- Stage 3 remains In Progress. ADR-009 remains Open; no engine selected. No production SQL/DDL/ORM schema/migrations/provisioning. No P-07 gate closed. Physical audit remains NOT PASSED; production implementation remains blocked by the previously recorded audit and owner-decision gates.
+- Next bounded Package 4 work: exact-ID assertions for remaining FK constraints, starting with the highest-value simple FK candidates after source-to-probe reconciliation. Package 5 real workload/benchmark and Package 6 legal-owner/jurisdiction work remain blocked on their explicit assumptions/owner/legal inputs.
