@@ -479,3 +479,16 @@ The branch updates current audit/report references and summary counts only. Bran
 - Package 5 benchmark blocked on owner-approved workload assumptions and pinned environment/engine. Package 6 policy blocked on accountable owners, jurisdictional facts, qualified legal review and explicit owner approval.
 - Stage 3 In Progress; ADR-009 Open; physical audit NOT PASSED; no P-07 gate closed; no production SQL/DDL/ORM schema/migrations/provisioning.
 - Next bounded Package 4 work: reconcile FK-028 and FK-029 against canonical source and add probes only where source supports them.
+
+
+## 2026-12-19 — HLA handoff: all 60 candidate local FK probes validated
+
+- HLA PR #29: https://github.com/shubinlabs/human-life-architecture/pull/29; branch `stage-03/pkg04-fk019-020-simple-probes-001`; exact head `82fc3ec2ddd6b169e56ab6ba251dce46d5f71497`; Open/unmerged. Do not merge.
+- Remaining 46 simple FK IDs reconciled and covered in isolated SQLite/PostgreSQL probes: FK-001–FK-014, FK-028–FK-029, FK-031–FK-060. Each has valid-reference, missing-parent, nullability and RESTRICT-delete assertions. FK-050/FK-052 accept NULL; other 44 reject NULL.
+- Coverage v0.8.0: 60/60 candidate local FK constraints behavior-tested in both engines (57 simple, 3 composite); 0 remaining without explicit assertions.
+- Exact-head package push `50413855851` and PR `50413858525` SUCCESS: each SQLite 237/237 and PostgreSQL 238/238, zero failures. Artifacts push SQLite `17276864784`, push PostgreSQL `17279065058`; PR SQLite `17278127331`, PR PostgreSQL `17276864863`.
+- Exact-head Mermaid push `50413855853` SUCCESS (artifact `17278896507`); PR `50413858490` SUCCESS (artifact `17277468775`). All four exact-head workflows green.
+- PR description/title updated and read-back verified; state Open, merged=false. No merge authorization.
+- Probe limitation: the 46 new constraints use isolated per-FK parent/child schemas, not complete owning-module tables or full HLA schema. No live catalog, production DDL/migrations, ORM, RLS, backup/restore or workload validation. ADR-009 Open; no engine selected; no P-07 gate closed.
+- Package 5 benchmark remains blocked on owner-approved workload assumptions and pinned environment/engine. Package 6 privacy/legal/retention policy remains blocked on accountable owners, jurisdictional facts, qualified legal review and explicit owner approval.
+- Stage 3 remains In Progress; physical audit NOT PASSED; no production SQL/DDL/ORM schema/migrations/provisioning. Continue with next independent Stage 3 workstream; do not merge PR #29 absent explicit owner authorization.
