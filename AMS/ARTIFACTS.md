@@ -51,3 +51,8 @@ Record exact version, status, source, and verification evidence. Never infer a f
 | AUDIT-05 Acceptance Criteria | 0.1.0 | PRELIMINARY / BLOCKED | ai-mastery-system:mvp/bootstrap/docs/architecture/AUDIT_05_ACCEPTANCE_CRITERIA.md | AC-01 passes; remaining criteria partial/not met. |
 | AUDIT-06 Final Architecture Review | 0.1.0 | BLOCKED / NOT PASSED | ai-mastery-system:mvp/bootstrap/docs/architecture/AUDIT_06_FINAL_ARCHITECTURE_REVIEW.md | No Stage 01 completion; source/approval/evidence gates remain. |
 | Stage 01 Execution Dashboard | 0.1.0 | IN_PROGRESS / NOT COMPLETE | ai-mastery-system:mvp/bootstrap/docs/architecture/STAGE_01_STATUS.md | Single status entry point for packages, gates, evidence and release status. |
+
+
+
+| Latest Playwright Browser Gate | 0.1.1 | IMPLEMENTED; PUSH + PR PASS | ai-mastery-system:mvp/bootstrap/tests/browser_smoke.mjs | A/B/AB/BA, reader/fullscreen, TOC/navigation, reading-position storage, templates, theme, mobile, callout and SVG diagram. |
+| Latest API Smoke Gate | 0.1.1 | IMPLEMENTED; PUSH + PR PASS | ai-mastery-system:mvp/bootstrap/tests/smoke_api.py | 5 courses/44 lessons, RU/EN, A2, Stack A/B, independent progress, Prompt Lab CRUD and 404. |
