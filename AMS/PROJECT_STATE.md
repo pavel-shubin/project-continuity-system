@@ -126,3 +126,47 @@ This is a user-authorized AI Academy content slice. It does not change the appro
 - PR #1 is OPEN, mergeable=true, mergeable_state=clean, head 2ae3eb3639d03374e2f647c7957a960630bcf6d5. It remains unmerged because full functional/API acceptance is not yet complete.
 - PR #2 remains OPEN and dirty/not mergeable; it follows PR #1.
 - Stage 01 remains IN_PROGRESS / NOT COMPLETE; all gaps remain open pending review, approval, and evidence.
+
+
+## 2026-12-19 — Stage 01 parallel execution checkpoint (current)
+
+**Canonical AMS branch state**
+- Branch: mvp/bootstrap
+- Current inspected branch HEAD: 6d70386004acda0f8c577a8b7a995abc250086fa.
+- main HEAD: 993605185bec7c24b6d2171cc8c728fe655c9cb8.
+- PR #1 remains OPEN, head 6d70386004acda0f8c577a8b7a995abc250086fa, GitHub mergeable=true but mergeable_state=unstable while current checks run. Do not merge yet.
+- PR #2 remains OPEN, head 90fe2c9dde72f51e975b66c00734c9cd707c4930, mergeable=false / dirty; it follows PR #1.
+
+**Architecture artifacts added to mvp/bootstrap**
+- ADR_REGISTRY.md — reconstructed ADR-001–010; reconstructed titles/known decision anchors for ADR-011–027; original source text/status explicitly unverified where unavailable.
+- COMPONENT_TRACEABILITY.md — initial FR/NFR/AC → component/layer/decision/evidence matrix.
+- AUDIT_03_5_FINAL_TRACEABILITY.md — result BLOCKED / NOT PASSED; no gap closed.
+- MODULE_API_CONTRACTS.md — proposed route/resource catalogue and common contract rules for ten modules.
+- DATA_OWNERSHIP_MATRIX.md — proposed entity ownership, write authority, consumers, storage class and lifecycle.
+- SECURITY_CONTROL_MATRIX.md — target security controls and current MVP implementation gaps.
+- INFRASTRUCTURE_PROFILES.md — proposed Light/Standard/Extended resource/service envelopes; not measured or approved.
+- ARCHITECTURE_1.0.0_CANDIDATE.md — consolidated candidate version 0.9.0; not approved.
+- MVP_ACCEPTANCE_MATRIX.md — evidence-based functional acceptance status.
+- tests/smoke_api.py — Docker-backed API/curriculum smoke suite.
+- tests/browser_smoke.mjs — Playwright browser interaction suite.
+- .github/workflows/application-tests.yml — Python, JS syntax, Compose validation, Docker startup/health, API and browser acceptance.
+
+**Automated verification**
+- Run 50404711297 passed all 18 Python tests, JS syntax checks, Docker Compose config validation, Docker build/start, health check, API/curriculum smoke tests and non-destructive cleanup.
+- PR-triggered companion run 50404716884 also passed the same steps.
+- API smoke test verifies 5 courses / 44 lessons, RU/EN retrieval, A2 ten lessons and dual-track metadata, Stack A/B retrieval, independent progress, Prompt Lab CRUD and 404 handling.
+- Expanded Playwright tests exercise A/B/AB/BA UI modes, lesson reader/fullscreen, templates, theme and mobile layout. First attempt failed at the immediate A-mode lesson-count assertion; investigation showed the browser script did not wait for UI rendering. Explicit visibility/list waits were added. Current run 50405321950 / latest HEAD checks were still processing at last inspection; do not claim Playwright passed until completed.
+- One earlier CI failure at 50405101108 was caused by the workflow referencing tests/browser_smoke.mjs before that file was committed. A subsequent commit added the file. Another browser run exposed the A-mode timing assertion; fixed by adding waits.
+
+**Architecture audit**
+- AUDIT-03.5 report exists and is BLOCKED / NOT PASSED. Original ADR source files are absent from current AMS branch tree; reconstructed FR/NFR/AC and ADR content is explicitly labelled; independent review and approvals remain.
+- ADR titles for 011–027 were recovered from prior project continuity. ADR-011 Target Usage Model, ADR-012 Network Access Model, ADR-013 Authentication Model, ADR-014 Data Storage Architecture, ADR-015 Infrastructure Strategy, ADR-016 Local Network Access, ADR-017 AI Model Execution, ADR-018 Managed Data Disclosure, ADR-019 Data Classification, ADR-020 Backup & DR, ADR-021 Secrets Management, ADR-022 Observability, ADR-023 Agent Autonomy, ADR-024 Plugin Architecture, ADR-025 Update & Versioning, ADR-026 Application Architecture, ADR-027 Inter-Module Communication. Full original wording/statuses remain to be verified.
+- Five approved architecture package decisions remain the authority; proposals in the new documents are not automatically approved.
+- Stage 01 remains IN_PROGRESS / NOT COMPLETE. GAP-031–039 remain OPEN. Stage 02 remains blocked.
+
+**Next**
+1. Observe Playwright-enabled CI on the latest head and fix only evidence-backed failures.
+2. Complete manual/browser acceptance gaps where automation cannot prove the behavior.
+3. Package A–C evidence review; then independent AUDIT-04–06.
+4. Re-evaluate PR #1; integrate only after all release gates pass. Rebase/reconcile PR #2 only after PR #1; preserve history.
+5. Keep PCS synchronized with exact commits and completed checks.
