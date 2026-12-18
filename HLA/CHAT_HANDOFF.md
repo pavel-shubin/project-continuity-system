@@ -61,3 +61,23 @@ This is the first HLA continuity entry found/created in PCS. The other seven req
 HLA is at **Stage 3 — Data Model**. Stage 1 (Project Audit) and Stage 2 (Architecture Specification) were accepted on 2026-12-17. Do not describe the AMS Stage 01 GAP-031..039 items as HLA architecture gaps, and do not imply HLA must return to Stage 2 absent a specific verified defect.
 
 The currently open P-07 items are Stage 3 data-model evidence gates and unresolved decisions (ADR-005, ADR-009/010/011, event contracts, privacy/legal, typed-reference resolver, physical constraints and audit/acceptance). These are not, by themselves, evidence that the accepted Stage 2 architecture is incomplete. If a Stage 3 finding requires changing an accepted architectural decision, document the exact conflict/evidence and obtain owner approval under HLA governance.
+
+
+## Package 0 — baseline synchronization result (2026-12-19)
+
+**Status: implementation committed to the HLA work branch; draft PR #8 opened; final-head CI is pending. Package 0 is not yet accepted/merged.**
+
+- HLA canonical main baseline: `76c91eef9d35b29b22f0160300bebe0817e818c7`.
+- Active work branch: `stage-03/p07-next-evidence-gates`, ahead of main and not behind it. Draft PR: https://github.com/shubinlabs/human-life-architecture/pull/8.
+- Read-back verified on the work branch:
+  - P-07 evidence register 0.6.5.
+  - P-07.5 unified execution package 0.1.8.
+  - Physical model audit 1.11.7 — NOT PASSED.
+  - Physical model review report 1.2.31 — NOT PASSED.
+  - PROJECT_STATE 1.1.65; HANDOFF 1.3.46.
+- Reconciled current version/source references and clarified P07-G08 / PM-AUD-012 as Passed only at bounded documentation/render scope. The evidence is 9/9 Mermaid blocks rendered, 63/63 ER entities mapped to the 104-table registry, and 56 relationship lines reconciled. This is not database or production relationship validation.
+- Existing independent gates remain Open/Deferred as applicable. Stage 3 remains In Progress; physical model remains Draft; no production SQL/DDL/ORM schema/migrations or physical acceptance.
+- Environment baseline: Python 3.13.5 and Node.js 22.16.0 available in the prior execution environment; GitHub Actions uses hosted Ubuntu with Node.js 22 / Python 3.13 and pinned Mermaid CLI 11.4.2. PostgreSQL server/client/drivers and Docker/Podman remain unavailable. Qualified legal review and owner-approved representative workload assumptions remain external prerequisites.
+- CI for the final PR head is queued/pending at the time of this handoff; earlier runs were cancelled by subsequent pushes. Recheck PR #8 checks before accepting Package 0.
+- Branch-protection/ruleset could not be read with the current GitHub integration permissions; do not claim it is configured. Prior repository notes say protection was unconfigured.
+- Packages 1–6 have not yet been launched as independent work branches. Start them after Package 0 CI and PR review/merge, preserving their dependency boundaries and continuing any preparatory work that does not require the synchronized baseline.
