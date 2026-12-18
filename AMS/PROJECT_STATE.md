@@ -6,9 +6,9 @@
 ## Repository location
 
 - Canonical source repository: `https://github.com/shubinlabs/ai-mastery-system`.
-- Default branch: `main`; latest inspected commit: `f3757f6d7acd767a1ee0c711f23f32a3ca491460`.
+- Default branch: `main`; latest inspected commit after the README correction: `993605185bec7c24b6d2171cc8c728fe655c9cb8`.
 - The repository is public and hosted under the `shubinlabs` organization.
-- PR #1, `Restore the complete AMS MVP history on main`, remains OPEN; its source branch is `mvp/bootstrap`. The current `main` tree contains only `README.md`; implementation files remain in the PR branch and are not yet part of `main`.
+- PR #1, `Restore the complete AMS MVP history on main`, remains OPEN; its source branch is `mvp/bootstrap`. GitHub currently reports the PR as mergeable but `mergeable_state=unstable` while checks are pending. The current `main` tree contains only `README.md`; implementation files remain in the PR branch and are not yet part of `main`.
 - Latest inspected `mvp/bootstrap` head after the repository-link correction: `3eec778bdbbba2a62f3e85bd8c0ce8e408784bbd`.
 - The Pages workflow on the prior PR head completed successfully, but its jobs were Jekyll build/deploy only. On the latest head, the Pages `build` job passed; `report-build-status` and `deploy` were queued at the last check. These jobs do not run application unit tests; no application unit-test check is configured or evidenced.
 
