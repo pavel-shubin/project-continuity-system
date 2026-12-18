@@ -143,3 +143,10 @@ PR #1 and PR #2 have both been merged:
 - mvp/bootstrap fast-forwarded to main at 99227f8e4b5c5861be698a548a6a4acf8e20cda5. Latest docs-only head checks were in progress (50407801835 / 50407816700 / 50407815483).
 
 No open PR remains. Stage 01 is still IN_PROGRESS / NOT COMPLETE: audits 03.5/04/05/06 and GAP-031–039 require final evidence/approval; Stage 02 remains blocked.
+
+
+## AUDIT-04 status — 2026-12-19
+
+AUDIT-04 now PASS WITH OPEN FINDINGS. Cross-document review found no contradictions; 18 architecture Markdown files have zero broken relative links; all approved layer/module and requirement/ADR identifiers are covered. Source provenance gaps remain in AUDIT-03.5, and acceptance/proposal approval remains in AUDIT-05/06.
+
+PR #1 and PR #2 are both merged; Pages deployment and post-merge main application tests passed. Stage 01 is still incomplete; Stage 02 remains blocked.
