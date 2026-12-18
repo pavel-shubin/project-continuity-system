@@ -367,3 +367,12 @@ Every package follows the same short cycle:
 - Package-specific CI evidence is green: P1 278/278; P2 registry 31/31 (8 historical test-double-covered, 23 blocked); P3 31 candidate families / 141 rows, all deferred; P4 13/13 SQLite candidate checks; P5 821/821; P6 12 domains / 9 locations.
 - Main-branch evidence, Mermaid and Pages deployment workflows were triggered on the integrated head; their final statuses must be read back before reporting full integration validation.
 - No P-07 gate closed. Stage 3 remains In Progress; physical audit NOT PASSED; no production SQL/DDL/migrations or physical-model acceptance.
+
+
+## 2026-12-19 — Main integration CI read-back
+
+- HLA main HEAD: e7fad8dfb38ec9496a94aecfbe01c07de264095d.
+- Main-branch HLA evidence workflow 50400120893: SUCCESS.
+- Main-branch GitHub Pages deployment 50400120865: SUCCESS.
+- Main-branch Mermaid rendering workflow 50400120877: still IN_PROGRESS at last read-back; do not claim final Mermaid integration check passed yet.
+- All six package-specific workflows passed on their package branch heads. Package 1's latest stress run on the final PR head also passed (50399931071); the successful Mermaid validation on that same head is 50399931159.
