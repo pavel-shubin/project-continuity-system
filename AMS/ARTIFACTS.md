@@ -44,3 +44,10 @@ Record exact version, status, source, and verification evidence. Never infer a f
 
 
 | AI Academy Architecture Traceability | 0.1.0 | SOURCE-BASED REFERENCE / PROPOSAL | ai-mastery-system:mvp/bootstrap/docs/architecture/AI_ACADEMY_ARCHITECTURE_TRACEABILITY.md | Maps the 25-page Library AI Academy 1.0 proposal to M1 API/data/localization/Mentor/acceptance. Platform stack note in source is superseded by approved Package 3. |
+
+
+| AI Academy Architecture Traceability | 0.1.0 | SOURCE-BASED REFERENCE / PROPOSAL | ai-mastery-system:mvp/bootstrap/docs/architecture/AI_ACADEMY_ARCHITECTURE_TRACEABILITY.md | 25-page Library proposal mapped to M1 scope, API/data/localization/Mentor/acceptance; Vanilla stack note superseded by approved Platform Package 3. |
+| AUDIT-04 Cross-Document Consistency | 0.1.0 | PRELIMINARY / BLOCKED | ai-mastery-system:mvp/bootstrap/docs/architecture/AUDIT_04_CROSS_DOCUMENT_CONSISTENCY.md | 18 architecture Markdown files checked; zero broken relative links; semantic/approval review incomplete. |
+| AUDIT-05 Acceptance Criteria | 0.1.0 | PRELIMINARY / BLOCKED | ai-mastery-system:mvp/bootstrap/docs/architecture/AUDIT_05_ACCEPTANCE_CRITERIA.md | AC-01 passes; remaining criteria partial/not met. |
+| AUDIT-06 Final Architecture Review | 0.1.0 | BLOCKED / NOT PASSED | ai-mastery-system:mvp/bootstrap/docs/architecture/AUDIT_06_FINAL_ARCHITECTURE_REVIEW.md | No Stage 01 completion; source/approval/evidence gates remain. |
+| Stage 01 Execution Dashboard | 0.1.0 | IN_PROGRESS / NOT COMPLETE | ai-mastery-system:mvp/bootstrap/docs/architecture/STAGE_01_STATUS.md | Single status entry point for packages, gates, evidence and release status. |
