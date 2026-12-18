@@ -561,3 +561,9 @@ No P-07 gate closed. Stage 3 remains In Progress; physical audit remains NOT PAS
 - Main after all three merges: `4ed9dbd82ab4088b51957b40f1f1746543e9ac1a`.
 - Stage 3 remains In Progress. ADR-009 remains Open; no engine selected. No production SQL/DDL/ORM schema/migrations/provisioning. No P-07 gate closed. Physical audit remains NOT PASSED; production implementation remains blocked by the previously recorded audit and owner-decision gates.
 - Next bounded Package 4 work: exact-ID assertions for remaining FK constraints, starting with the highest-value simple FK candidates after source-to-probe reconciliation. Package 5 real workload/benchmark and Package 6 legal-owner/jurisdiction work remain blocked on their explicit assumptions/owner/legal inputs.
+
+
+## 2026-12-19 — HLA main advanced after Stage 3 merge batch
+- A subsequent independent HLA change was merged as PR #27 (homepage article discovery/book-cover navigation), producing current main commit `0a8748725416ed819b402e1bde4787c9febff082`. This is nine commits ahead of the previously verified Stage 3 merge commit `4ed9dbd82ab4088b51957b40f1f1746543e9ac1a`; the commit message identifies PR #27, not a Stage 3 gate transition.
+- PR #28 remains Open/unmerged at exact head `a729337a296fec3c313fee93542ccdda2700297c`; GitHub reports mergeable=true against its recorded base. Exact-head CI: Package 4 FK-030 run `50408831860` SUCCESS (SQLite 18/18, PostgreSQL 19/19), PR Mermaid run `50408903714` SUCCESS, push Mermaid run `50408831748` SUCCESS. No owner authorization to merge PR #28 has been given.
+- Stage 3 remains In Progress; no P-07 gate closed, no physical audit passed, no engine selected, and no production DDL/migrations authorized.
