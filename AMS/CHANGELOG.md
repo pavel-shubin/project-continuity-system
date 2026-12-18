@@ -96,3 +96,12 @@
 - Expanded link audit to 18 architecture Markdown files; zero broken relative links.
 - API + Playwright push/PR runs passed on c91bf7e; latest documentation-only head checks on 0fc57f8 pending.
 - PR #1 remains open/unmerged pending latest-head checks; PR #2 remains dirty and dependent on PR #1.
+
+
+## 2026-12-19 — Full browser smoke gate expanded and passed
+
+- Added Playwright coverage for real callout and interactive SVG diagram rendering through AMSContent.
+- Confirmed both push and PR browser gates passed on ababdc14 (50406759970 and 50406766757).
+- API, Docker Compose, Python and JS checks also passed in those runs.
+- Updated MVP acceptance matrix and Stage 01 dashboard. Independent UI/content locale selection, full content corpus, full reload-and-restore, and WCAG 2.2 AA remain open.
+- Latest docs-only head 4cfb2a5 checks still pending at last inspection. PR #1 remains open; PR #2 remains dirty.
