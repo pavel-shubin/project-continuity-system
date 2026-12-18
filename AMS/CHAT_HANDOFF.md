@@ -1,9 +1,11 @@
 # AMS — Chat Handoff
 
-**Updated:** 2026-12-18
+**Updated:** 2026-12-19
 
 ## Current state
 Stage 01 Architecture 1.0.0 remains IN_PROGRESS and NOT COMPLETE. Five architecture packages are approved; final audits and GAP-031–039 remain open.
+
+Canonical AMS repository: `https://github.com/shubinlabs/ai-mastery-system`. PR #1 (`Restore the complete AMS MVP history on main`) is OPEN; do not treat the MVP implementation as merged. Current `main` contains only the README; the implementation remains on `mvp/bootstrap`.
 
 ## Next action
 Recover and verify canonical AMS source requirements and documents; then complete AUDIT-03.5 and resolve GAP-031–039.
@@ -30,7 +32,7 @@ This handoff is a navigation aid. The project registers and canonical source art
 
 ## Latest work — A2 Prompt Engineering
 
-A2 has been added to the AMS AI Academy in feature branch `mvp/bootstrap` of `pavel-shubin/ai-mastery-system`.
+A2 has been added to the AMS AI Academy in feature branch `mvp/bootstrap` of `shubinlabs/ai-mastery-system`.
 
 - Ten bilingual lessons.
 - Stack A (practical) and Stack B (deep).
@@ -44,7 +46,7 @@ A2 has been added to the AMS AI Academy in feature branch `mvp/bootstrap` of `pa
 Verify the A2 feature branch locally before acceptance:
 
 1. Inspect local working-tree changes before switching branches.
-2. Fetch and update `mvp/bootstrap` without merging into `main`.
+2. Fetch `mvp/bootstrap` from `shubinlabs/ai-mastery-system`; inspect the existing PR #1 and its diff. Do not merge until required checks and acceptance review are complete.
 3. Run `python -m unittest discover -s tests`.
 4. Rebuild and start the local stack with Docker Compose.
 5. Verify A2 appears in AI Academy in Russian and English.
