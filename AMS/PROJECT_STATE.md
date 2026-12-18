@@ -209,3 +209,23 @@ AUDIT-04 finding AUD-04-05 is now LOW / RESOLVED BY APPROVED PACKAGE PRECEDENCE.
 - Main HEAD 77f8d992616d9f8d934f91046b1236eba67becce includes the user/org commit "Create static.yml" plus the earlier canonical PCS location update. PR #1 base ref metadata still reports older f3757f6; compare shows current main has two commits not in the PR branch. A normal merge commit (not rebase/squash/force) will preserve both main commits and the feature history if/when release gates pass.
 - Academy source mapping, target Platform stack approval and architecture-vs-implementation distinction are documented. Platform Package 3 React + Next.js + TypeScript is explicitly approved; Academy Vanilla stack note is superseded for target platform. Independent UI/content language selection remains not verified in the MVP.
 - Stage 01 remains IN_PROGRESS / NOT COMPLETE. AUDIT-03.5 blocked; AUDIT-04/05/06 preliminary/blocked; GAP-031–039 open; Stage 02 blocked.
+
+
+## 2026-12-19 — MVP restoration and public site integrated
+
+**Canonical repository**
+- main HEAD: 99227f8e4b5c5861be698a548a6a4acf8e20cda5.
+- mvp/bootstrap was fast-forwarded to the same HEAD; no force push/rebase/history rewrite.
+- PR #1 merged with normal merge commit 43b4e18c1fc4af0d3f60761c0735125edf7b1ae6 after all checks passed.
+- PR #2 merged with normal merge commit b76c9e08b1921de3440db79fc72782c528afb41a after PR #1.
+- Pages deployment workflow succeeded: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50407471338. Intended site URL: https://shubinlabs.github.io/ai-mastery-system/.
+- Post-merge main application quality workflow passed on b76c9e08: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50407471335.
+- Latest docs-only main/mvp/bootstrap HEAD 99227f8e has fresh application/Pages checks running (application main run 50407801835; application branch run 50407816700; Pages dynamic run 50407815483) at last inspection. Earlier full API/browser gates passed on the release head.
+- PR #1 and PR #2 are CLOSED / MERGED. No open PR remains at this checkpoint.
+
+**Current Stage 01**
+- Stage 01 remains IN_PROGRESS / NOT COMPLETE; merge of the MVP and public site does not complete architecture acceptance.
+- AUDIT-03.5 remains BLOCKED / NOT PASSED due original ADR source gaps and independent traceability review.
+- AUDIT-04/05/06 remain preliminary/blocked pending final audit dispositions.
+- GAP-031–039 remain OPEN pending evidence and required approvals.
+- Stage 02 remains blocked until Stage 01 passes and user explicitly accepts it.
