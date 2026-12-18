@@ -181,3 +181,17 @@ The 25-page Library document "AI Academy 1.0 — Детальная архите
 Added ai-mastery-system:mvp/bootstrap/docs/architecture/AI_ACADEMY_ARCHITECTURE_TRACEABILITY.md and aligned MODULE_API_CONTRACTS.md and DATA_OWNERSHIP_MATRIX.md. The Academy source's requirements include independent UI-language and learning-content-language selection, twelve learning directions, exercises/assessments, skills/recommendations and six AI Mentor modes. The current MVP only implements a subset; independent locale selection remains NOT VERIFIED.
 
 AUDIT-04 finding AUD-04-05 is now LOW / RESOLVED BY APPROVED PACKAGE PRECEDENCE. AUDIT-06 no longer treats the target frontend stack as an unresolved decision. The current Vanilla implementation-to-target React/Next.js/TypeScript migration remains a later delivery gap, not a Stage 01 decision ambiguity.
+
+
+## 2026-12-19 — Latest repository and CI checkpoint
+
+- Current AMS branch mvp/bootstrap HEAD: 0fc57f805336fc3ad78473becba3d2e23ec02a37.
+- Current main HEAD: 77f8d992616d9f8d934f91046b1236eba67becce (new user/org commit "Create static.yml"; preserve it).
+- PR #1 is OPEN, head 0fc57f805336fc3ad78473becba3d2e23ec02a37, mergeable=true, mergeable_state=unstable while latest checks run. Do not merge until checks on this head pass and final release gate is reviewed.
+- PR #2 is OPEN, head 728acdc9a1fdc17cc2e94201dde00a51a53f50f8, base main at older f3757f6, mergeable=false / dirty. It must be re-evaluated after PR #1 is integrated; do not force-push or rewrite history.
+- Successful full API + Playwright push and PR runs on c91bf7eee2bad6dc32faed01cfb180486f91fcd4: 50405643347 and 50405652399. All workflow steps passed, including A/B/AB/BA, reader/fullscreen, TOC, previous/next, reading-position storage, templates, theme and mobile layout.
+- The latest documentation changes (Academy source mapping, audits and dashboard) are on 0fc57f8. Push run 50406534333 is in progress and PR run 50406544877 is queued at the time of this checkpoint.
+- Relative-link audit after the Academy source addition checked 18 architecture Markdown files; zero broken relative links.
+- Found the 25-page Library AI Academy 1.0 Architecture Proposal and mapped it in AI_ACADEMY_ARCHITECTURE_TRACEABILITY.md. Its independent UI/content language requirement is not yet verified in the current MVP; full curriculum/AI Mentor/exercises/assessment are later-stage target capabilities.
+- Platform stack is resolved by explicit user approval on 2026-12-16 of Package 3: React + Next.js + TypeScript. The Academy proposal's Vanilla stack recommendation is superseded for target platform architecture. Current Vanilla MVP is a legacy baseline; migration belongs to Stage 05/implementation planning. Exact ADR ID for Package 3 was not in retrieved approval record.
+- AUDIT-04 finding AUD-04-05 is LOW / RESOLVED BY APPROVED PACKAGE PRECEDENCE. AUDIT-04/05/06 remain preliminary/blocked for other reasons; Stage 01 remains IN_PROGRESS / NOT COMPLETE; GAP-031–039 remain open; Stage 02 blocked.
