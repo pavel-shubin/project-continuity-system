@@ -75,3 +75,13 @@
 - Added Playwright browser acceptance tests. Initial browser run found an asynchronous UI timing issue in the test assertion, not yet confirmed as an application defect; explicit waits were added. Latest browser-enabled runs are still pending.
 - Added MVP_ACCEPTANCE_MATRIX.md to distinguish CI evidence, user-confirmed smoke testing, and unverified UI behavior.
 - PR #1 remains open/unmerged pending the expanded browser gate and final functional review. PR #2 remains dirty/not mergeable until PR #1 integration and re-evaluation.
+
+
+
+## 2026-12-19 — Academy source recovery and Platform decision precedence
+
+- Found and read the user's 25-page Library document "AI Academy 1.0 — Детальная архитектура и план реализации" (version 1.0.0, Architecture Proposal).
+- Added AI_ACADEMY_ARCHITECTURE_TRACEABILITY.md; aligned M1 API and data ownership contracts with Academy's detailed API groups and entity model.
+- Confirmed via prior conversation retrieval that the user explicitly approved Platform Architecture Package 3 on 2026-12-16, including React + Next.js + TypeScript. No ADR ID was present. No later Vanilla approval/superseding decision was found.
+- The Academy proposal's Vanilla stack note is superseded for the target platform. Current Vanilla MVP is a legacy implementation baseline; migration planning belongs to Stage 05/implementation.
+- Updated AUDIT-04/06 and candidate architecture; platform stack ambiguity is resolved. Independent UI/content language selection remains unverified in MVP.
