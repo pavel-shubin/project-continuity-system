@@ -437,3 +437,9 @@ No P-07 gate closed. Stage 3 remains In Progress; physical audit remains NOT PAS
 - An initial probe attempt failed due to a test-harness path-resolution defect; the fix and correction history are recorded in the Package 3 execution tracker and event-gate reconciliation document. Corrected exact-head run passed.
 - Scope is static consistency only. EVT-OPEN-001..008 remain Open; no event schema/edge/transport/outbox/inbox/runtime behavior approved. Package 2 IAM and Package 6 privacy/retention dependencies remain.
 - Mermaid validation for PR #20 exact head was still in progress at this checkpoint. P07-G05 remains Open; no gate closed.
+
+
+## 2026-12-19 — HLA PR #20 exact-head CI confirmation
+
+- Rechecked PR #20 exact head `c2f1c21f21071820cd2a3dfcef713c43b2caa1ed`: Package 3 inventory guard run 50403638128 **SUCCESS** (8/8); Mermaid validation run 50403744149 **SUCCESS**. All required checks for the exact head are complete and successful; a duplicate Mermaid attempt was cancelled and superseded by the successful run.
+- PR #20 remains Open and unmerged, awaiting explicit owner acceptance. EVT-OPEN-001..008 remain Open; the static guard does not approve any event schema or edge.
