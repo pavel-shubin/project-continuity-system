@@ -215,3 +215,20 @@ This section supersedes older historical status snapshots above. Current AMS can
 ## Package A issue closure — 2026-12-19
 
 AMS GitHub Issue #3 was closed after the user-approved provenance disposition, independent correction/re-review of the forward/reverse traceability matrices, closure of GAP-031/032, and AUDIT-03.5 PASS WITH LIMITATIONS. See https://github.com/shubinlabs/ai-mastery-system/issues/3. This does not close Packages B/C/D or Stage 01.
+
+
+## 2026-12-19 — Package B/C detailed architecture disposition
+
+The canonical AMS working branch contains PACKAGE_BC_DETAILED_SPECIFICATIONS.md, elaborating architecture-level contracts for GAP-033–039. AC-03–AC-12 are provisionally PASS WITH LIMITATIONS at architecture level; this does not close implementation/operational gates.
+
+| GAP | Architecture disposition | Remaining implementation/operational gate |
+|---|---|---|
+| GAP-033 | API contract envelope, validation, idempotency, concurrency, versioning and ownership requirements specified | Per-operation OpenAPI schemas, auth enforcement and compatibility CI |
+| GAP-034 | Domain ownership, classification, physical MVP schema and migration prerequisites specified | Full target Academy schema and reversible user/tenant migration |
+| GAP-035 | Provider-neutral object protocol, metadata, scoped access, integrity/lifecycle/failure states specified | Select adapter and test access, checksum, interruption, lifecycle and restore |
+| GAP-036 | Job/event lifecycle, at-least-once, idempotency, retry, dead-letter, outbox/inbox and recovery specified | Queue/worker implementation and fault-injection |
+| GAP-037 | Agent manifest, workload identity, sandbox, allowlist, approval, audit and threat tests specified | Sandbox/runtime implementation and adversarial tests |
+| GAP-038 | Secret inventory, custody, scoped delivery, rotation, revocation, redaction and local rules specified | Managed secret delivery and rotation/revocation/redaction drills |
+| GAP-039 | Light/Standard/Extended topology and operations/backup/restore baseline specified | Host measurements, approved limits, restore drill and measured RTO/RPO |
+
+AUDIT-05: criterion evidence review complete, final integrated review pending; AC-13 pending. AUDIT-06 not passed. Stage 01 remains IN_PROGRESS / NOT COMPLETE; Stage 02 remains BLOCKED.
