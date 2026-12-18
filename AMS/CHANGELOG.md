@@ -105,3 +105,13 @@
 - API, Docker Compose, Python and JS checks also passed in those runs.
 - Updated MVP acceptance matrix and Stage 01 dashboard. Independent UI/content locale selection, full content corpus, full reload-and-restore, and WCAG 2.2 AA remain open.
 - Latest docs-only head 4cfb2a5 checks still pending at last inspection. PR #1 remains open; PR #2 remains dirty.
+
+
+
+## 2026-12-19 — MVP and public site integrated
+
+- PR #1 merged normally into main at 43b4e18c1fc4af0d3f60761c0735125edf7b1ae6 after all application, API, browser and Pages checks passed.
+- PR #2 merged normally into main at b76c9e08b1921de3440db79fc72782c528afb41a, adding the bilingual public website and Pages deployment workflow.
+- GitHub Pages deployment succeeded (run 50407471338); post-merge main application test workflow passed (run 50407471335).
+- mvp/bootstrap was fast-forwarded to main at 99227f8e; no history rewrite or force push.
+- Stage 01 remains IN_PROGRESS / NOT COMPLETE; merge integration is complete but architecture audits/gaps and explicit user acceptance remain open.
