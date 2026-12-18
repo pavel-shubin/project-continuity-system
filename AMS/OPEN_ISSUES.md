@@ -111,3 +111,13 @@ Remaining Academy-specific gap: independent UI-language and learning-content-lan
 - PR #1 open/mergeable but unstable until current checks complete. PR #2 open/dirty and must be re-evaluated after PR #1.
 - Main HEAD 77f8d992616d9f8d934f91046b1236eba67becce has two commits not in PR #1's base. If integrating PR #1, use normal merge to preserve all history.
 - AUDIT-05 AC-08/09/12 revised to PARTIAL because missing future-stage implementation is not automatically a Stage 01 architecture failure; specifications and verification plans still need approval.
+
+
+
+## Release integration correction — 2026-12-19
+
+- PR #1 is CLOSED / MERGED at 43b4e18c1fc4af0d3f60761c0735125edf7b1ae6.
+- PR #2 is CLOSED / MERGED at b76c9e08b1921de3440db79fc72782c528afb41a.
+- GitHub Pages deploy succeeded (50407471338); post-merge app quality run passed (50407471335).
+- mvp/bootstrap fast-forwarded to main at 99227f8e4b5c5861be698a548a6a4acf8e20cda5. Latest docs-only checks pending at last inspection.
+- No open PR remains. Architecture Stage 01 is still incomplete: AUDIT-03.5/04/05/06 and GAP-031–039 remain open or blocked; Stage 02 remains blocked.
