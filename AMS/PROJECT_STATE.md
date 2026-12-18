@@ -238,3 +238,15 @@ AUDIT-04 finding AUD-04-05 is now LOW / RESOLVED BY APPROVED PACKAGE PRECEDENCE.
 - Historical source gaps remain in AUDIT-03.5; proposal approval and acceptance evidence remain in AUDIT-05/06. These do not invalidate AUDIT-04 consistency pass.
 - PR #1 merged at 43b4e18c; PR #2 merged at b76c9e08; Pages deploy passed (50407471338); post-merge main application tests passed on b76c9e08 (50407471335).
 - Stage 01 remains IN_PROGRESS / NOT COMPLETE; AUDIT-03.5 blocked, AUDIT-05 preliminary/blocked, AUDIT-06 blocked; GAP-031–039 open; Stage 02 blocked.
+
+
+## 2026-12-19 — Bidirectional traceability and physical schema evidence
+
+- Added COMPONENT_REQUIREMENT_TRACEABILITY.md: reverse mapping from all six layers, ten modules, cross-cutting services, stores and interfaces to FR/NFR/AC evidence. Forward and reverse matrices are linked.
+- Updated AUDIT-03.5 to recognize both traceability directions. GAP-031 is draft-complete but remains OPEN pending independent row-by-row review and source/decision provenance disposition.
+- DATA_OWNERSHIP_MATRIX.md now includes verified physical SQLAlchemy tables from app/models.py/database.py: prompts, academy_courses, academy_lessons, academy_lesson_progress, academy_lesson_translations, academy_lesson_variants, academy_lesson_variant_progress; exact FK, uniqueness and cascade behavior recorded. Single-user/no user_id limitations and multi-user migration needs explicit.
+- Relative-link audit after these additions: 19 architecture Markdown files, zero broken relative links.
+- AUDIT-04 remains PASS WITH OPEN FINDINGS; AUDIT-03.5 remains BLOCKED; AUDIT-05 partial/preliminary; AUDIT-06 blocked. GAP-031–039 remain open pending approvals/evidence.
+- PR #1 and PR #2 are merged; Pages deploy and post-merge main app tests passed.
+- Current AMS main HEAD: d41a91074b663300a48acdf5ceef79438236004d. Working mvp/bootstrap HEAD: 1583abf41023f16db9b00237bf9ad25c27844d86 (behind main by the latest docs-only commits; no divergent commits).
+- Latest main docs-only application CI run 50408342700 was queued at last inspection; earlier main docs-only runs 50408200991 and 50408219090 passed. Several intermediate runs were still in progress. Use the latest-head run as authoritative; no code changes are pending.
