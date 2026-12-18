@@ -121,3 +121,10 @@ Remaining Academy-specific gap: independent UI-language and learning-content-lan
 - GitHub Pages deploy succeeded (50407471338); post-merge app quality run passed (50407471335).
 - mvp/bootstrap fast-forwarded to main at 99227f8e4b5c5861be698a548a6a4acf8e20cda5. Latest docs-only checks pending at last inspection.
 - No open PR remains. Architecture Stage 01 is still incomplete: AUDIT-03.5/04/05/06 and GAP-031–039 remain open or blocked; Stage 02 remains blocked.
+
+
+## AUDIT-04 result correction — 2026-12-19
+
+AUDIT-04 is now PASS WITH OPEN FINDINGS. Cross-document consistency is verified; remaining ADR/requirements provenance, proposal approvals and acceptance criteria are tracked separately under AUDIT-03.5, AUDIT-05 and AUDIT-06. No GAP is closed by this pass.
+
+PR #1 and PR #2 are merged. GitHub Pages deploy passed; post-merge main app CI passed. Stage 01 remains IN_PROGRESS; Stage 02 blocked.
