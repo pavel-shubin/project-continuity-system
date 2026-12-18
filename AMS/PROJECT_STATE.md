@@ -363,3 +363,13 @@ AMS canonical working branch mvp/bootstrap now contains PACKAGE_BC_DETAILED_SPEC
 - AUDIT-05 evidence review is complete, but the integrated audit is still pending; AUDIT-06 remains not passed.
 - CI run 50412705311 completed SUCCESS on the detailed-spec commit; all Python, JS, Compose, Playwright install, Docker build/start, health, API/curriculum and browser interaction steps passed. Latest subsequent docs-only commits require their own run observation.
 - Stage 01 remains IN_PROGRESS / NOT COMPLETE; Stage 02 remains BLOCKED. No final Stage 01 acceptance has been given.
+
+
+## 2026-12-19 — Homepage service navigation (AMS PR #8)
+
+- Implemented full-card, keyboard-accessible navigation for the two currently available homepage services: AI Academy → Academy view; Prompt Lab → Prompt Lab view.
+- Planned modules remain informational and non-clickable because their service views are not implemented.
+- Added Playwright browser smoke coverage for both homepage entry points.
+- Canonical code change: https://github.com/shubinlabs/ai-mastery-system/pull/8; branch `fix/homepage-service-navigation`; head `2395535834471b403ec8ff569bd22cee47f90999`.
+- PR is OPEN and mergeable into `mvp/bootstrap`; not merged. The Application tests workflow currently triggers PR checks only for `main`, so no PR workflow run was created for this correct implementation-branch target. Merge/push to `mvp/bootstrap` should trigger the branch push workflow; verify Python, JS, Compose, Docker/API and Playwright gates after merge.
+- Status: AWAITING ACCEPTANCE / MERGE. Do not mark the change released or runtime-verified yet.
