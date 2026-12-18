@@ -231,3 +231,13 @@ Current dispositions:
 - Do not request the user to repeat Package A approval. Continue Packages B/C evidence and Package D AUDIT-05/06 remediation autonomously.
 - Current AMS main and mvp/bootstrap are synchronized at ba0063122f43ad15315b1ea3815b604aef4e98cc. Latest CI run 50412688756 queued at last check.
 - GAP-033–039 remain PARTIAL / OPEN. AUDIT-04 PASS WITH OPEN FINDINGS; AUDIT-05 PRELIMINARY / BLOCKED; AUDIT-06 BLOCKED / NOT PASSED. Stage 01 remains IN_PROGRESS / NOT COMPLETE; Stage 02 BLOCKED pending all gates and separate final user acceptance.
+
+
+## 2026-12-19 — Package B/C detailed specification handoff
+
+- User already approved package A–E; do not ask for the same approval again.
+- Added AMS docs/architecture/PACKAGE_BC_DETAILED_SPECIFICATIONS.md: API envelope/version/idempotency; data ownership/classification/migration; storage protocol; job/event state/retry/outbox/inbox/recovery; agent manifest/sandbox/approval/audit; secrets lifecycle; infrastructure profiles and backup/restore procedure.
+- AC-03–AC-12 are provisionally PASS WITH LIMITATIONS at architecture-specification level only. Runtime/operational gates remain deferred; no claim of implemented services.
+- AUDIT-05 has been rewritten to show criterion-level evidence and findings; it is not yet final integrated pass. AUDIT-06 remains pending re-review.
+- Run 50412705311 passed all workflow steps on the detailed-spec commit. Latest docs-only commits need fresh CI observation.
+- Next: reconcile contradictory audit/package/PCS snapshots; perform link/consistency review; refresh latest CI; then final AUDIT-05/06. Keep Stage 01 IN_PROGRESS and Stage 02 BLOCKED until separate explicit final acceptance.
