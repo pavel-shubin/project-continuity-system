@@ -191,3 +191,11 @@
 - Package A is complete with historical source limitations explicitly retained. No original ADR text/status is invented.
 - main and mvp/bootstrap synchronized at ba0063122f43ad15315b1ea3815b604aef4e98cc; latest CI run 50412688756 queued at last check.
 - Stage 01 remains incomplete; Packages B/C and AUDIT-05/06 remain open; Stage 02 blocked.
+
+
+## 2026-12-19 — Homepage service cards made navigable (PR pending)
+
+- Implemented clickable, keyboard-accessible homepage cards for the two available services: AI Academy and Prompt Lab; each opens its existing application view.
+- Planned modules remain informational until their destinations exist.
+- Added Playwright browser smoke assertions for both entry points.
+- Submitted as AMS PR #8 to `mvp/bootstrap`: https://github.com/shubinlabs/ai-mastery-system/pull/8. Awaiting merge and post-merge CI; no runtime verification claimed.
