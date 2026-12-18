@@ -101,3 +101,20 @@ The current Academy persistence model has Course and Lesson entities but no sepa
 ### Governance
 
 This is a user-authorized AI Academy content slice. It does not change the approved architecture baseline, the eight-stage AMS roadmap, or the current Stage 01 status. Stage 01 remains IN_PROGRESS and NOT COMPLETE; no later stage is declared complete by this work.
+
+
+## 2026-12-19 — Parallel architecture drafts and CI execution
+
+- User confirmed the Docker-launched app opens and works in the browser; this is recorded as a basic smoke test, not full acceptance.
+- The user had explicitly authorized reconstruction of missing FR/NFR, AC-01–AC-13, and ADR-001–ADR-010 from approved decisions, with clear reconstruction labels and historical fidelity. Package A was corrected to proceed under that authorization.
+- Added architecture working artifacts on AMS branch mvp/bootstrap:
+  - docs/architecture/README.md — 84efc65eb35dae3f1fa114f28ef850271e0b039f
+  - docs/architecture/REQUIREMENTS_BASELINE.md — ad1a6715f27056b268e3da4edb61e0282d65daeb
+  - docs/architecture/API_DATA_RELIABILITY.md — 4a3ae795b48345489f860a9a51268ab699017f56
+  - docs/architecture/SECURITY_INFRASTRUCTURE.md — 2ae3eb3639d03374e2f647c7957a960630bcf6d5
+- The requirements baseline is explicitly RECONSTRUCTED, not verbatim; API/data/reliability and security/infrastructure are DERIVED / PROPOSED. None is approved and no GAP is closed.
+- Added CI workflow .github/workflows/application-tests.yml in commit b6cafa5dcec8759af2dd3ce20d28d306f45a05ab.
+- First CI run exposed two stale assertions in tests/test_content_presentation.py. Updated those assertions to match the actual dynamic TOC and locale/lesson/version-scoped readingStorageKey implementation in commit fc1270f57f9ca994bc1fe687379accbe75d813d3.
+- Python unit tests passed on commit fc1270f57f9ca994bc1fe687379accbe75d813d3 (18 tests). The push-triggered test run on latest branch head 2ae3eb3639d03374e2f647c7957a960630bcf6d5 also completed successfully. A separate PR-triggered run was still in progress at the last inspection.
+- PR #1 remains OPEN and unmerged; current head 2ae3eb3639d03374e2f647c7957a960630bcf6d5, mergeable=true but mergeable_state=unstable while checks continue. PR #2 remains OPEN and dirty/not mergeable, dependent on PR #1.
+- Stage 01 remains IN_PROGRESS / NOT COMPLETE. AUDIT-03.5, AUDIT-04–06, and GAP-031–039 remain open pending review, approval, and evidence.
