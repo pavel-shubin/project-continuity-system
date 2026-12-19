@@ -626,3 +626,15 @@ Stage 01 remains IN_PROGRESS / NOT COMPLETE; Stage 02 remains BLOCKED until all 
 - PR #12 is OPEN / UNMERGED, targeting `mvp/bootstrap`: https://github.com/shubinlabs/ai-mastery-system/pull/12. Head commit: `0362cbf4d40081bcb8435fc5c251c365e13c655a`.
 - Application Tests run #242 is IN PROGRESS at checkpoint: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50423773555. Dependency installation completed; final unit/browser/static Academy results are not yet confirmed.
 - No merge or Pages deployment has been performed for PR #12. `main` and Stage 01 status are unchanged. Await CI completion and user acceptance before merge/deployment.
+
+
+## 2026-12-19 — PR #12 merged and Pages deployment confirmed
+
+- PR #12 successfully merged into `mvp/bootstrap` after the exact PR-head CI run #242 completed SUCCESS. PR: https://github.com/shubinlabs/ai-mastery-system/pull/12.
+- Merge commit: `f32947f0e1c9bc93a5ca0f79971f06f4d526fce7`; GitHub confirms PR state CLOSED / merged=true.
+- The change increases the inline right-hand AI Academy lesson reader max-height by 50% using `calc((100vh - 230px) * 1.5)`; mobile override unchanged.
+- PR-head CI #242 SUCCESS, including the new static Academy Playwright assertion for the 1.5x panel height: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50423773555.
+- Post-merge Pages deployment workflow #8 completed SUCCESS; build and deploy jobs succeeded on merge commit: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50424156532. Published URL: https://shubinlabs.github.io/ai-mastery-system/.
+- Post-merge Application Tests run #243 was still IN PROGRESS at this checkpoint; unit tests, JS syntax, Compose and Playwright setup passed, Docker build/start was in progress. Do not claim the post-merge run complete until its final conclusion is confirmed: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50424156574.
+- Direct live URL/browser fetch is inaccessible from this environment. Reader behavior has automated Playwright verification against the static Pages artifact in pre-merge CI #242; no manual live-site browser check is claimed.
+- `main` and Stage 01 status unchanged. No roadmap/stage work performed.
