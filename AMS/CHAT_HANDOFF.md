@@ -320,7 +320,7 @@ Current dispositions:
 
 ## 2026-12-19 — Handoff: static AI Academy publication PR #9
 
-- Current change: https://github.com/shubinlabs/ai-mastery-system/pull/9 (`feat/static-academy-github-pages` → `mvp/bootstrap`), latest observed head `6aad3b77f54aa47a71ebe217c5dea24432bc644f`.
+- Current change: https://github.com/shubinlabs/ai-mastery-system/pull/9 (`feat/static-academy-github-pages` → `mvp/bootstrap`), latest observed head `92828806a66d66aaaf0dd530b07308e6374fdbad`.
 - Goal: make the already-implemented Academy curriculum work on GitHub Pages, not rewrite the lessons.
 - The existing app source has five courses / 44 foundation lessons, bilingual EN/RU content, advanced lesson variants, and A2 Stack A/B with A/B/AB/BA modes.
 - Root cause addressed in PR: Pages had only static files but the UI called FastAPI `/api/v1`. The PR builds a static JSON curriculum export from the canonical seed functions/API serializers and adds a Pages-only browser adapter. Progress is browser-local; Docker local mode remains on the API.
