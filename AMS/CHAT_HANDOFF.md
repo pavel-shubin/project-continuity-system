@@ -316,3 +316,15 @@ Current dispositions:
 - AC-01 PASS; AC-02–AC-12 PASS WITH LIMITATIONS; AC-13 PENDING explicit user acceptance.
 - Application suite 50414859842 SUCCESS on unchanged code tree; homepage navigation 50414617166 SUCCESS; Pages deploy 50414425203 SUCCESS. Docs-only run 50415350679 on cef7 was still in progress at checkpoint.
 - Stage 01 remains IN_PROGRESS / NOT COMPLETE; Stage 02 BLOCKED. Do not ask the user to re-approve A–E; only the separate final Stage 01 acceptance remains.
+
+
+## 2026-12-19 — Handoff: static AI Academy publication PR #9
+
+- Current change: https://github.com/shubinlabs/ai-mastery-system/pull/9 (`feat/static-academy-github-pages` → `mvp/bootstrap`), latest observed head `6aad3b77f54aa47a71ebe217c5dea24432bc644f`.
+- Goal: make the already-implemented Academy curriculum work on GitHub Pages, not rewrite the lessons.
+- The existing app source has five courses / 44 foundation lessons, bilingual EN/RU content, advanced lesson variants, and A2 Stack A/B with A/B/AB/BA modes.
+- Root cause addressed in PR: Pages had only static files but the UI called FastAPI `/api/v1`. The PR builds a static JSON curriculum export from the canonical seed functions/API serializers and adds a Pages-only browser adapter. Progress is browser-local; Docker local mode remains on the API.
+- Prompt Lab is intentionally local-only in the static Pages version; homepage card is labelled accordingly and is not advertised as a Pages service.
+- New verification: `tests/test_static_academy_export.py` and `tests/static_academy_smoke.mjs`; CI builds a static artifact and runs Playwright against it. No PR CI run/result observed yet; GitHub Actions push checks should run after merge to `mvp/bootstrap`.
+- PR is open and mergeable; wait for explicit user merge authorization. After merge, inspect application CI and Pages deployment, verify deployed Academy course/lesson loading and browser progress, then update/read back PCS.
+- Do not change AMS `main` or claim deployment success before the actual merge and Pages workflow evidence.
