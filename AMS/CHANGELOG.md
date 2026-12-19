@@ -456,3 +456,15 @@
 - Application Tests run #244 completed SUCCESS on PR #13 head `b89c981be134e5df5c767b142554863718df4722`: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50425844140.
 - All 18 job steps passed, including the static Academy Playwright browser smoke verifying actual rendered panel geometry (`getBoundingClientRect().height`) and computed CSS height against the 1.5x expected value.
 - PR #13 remains open and unmerged by request; no Pages deployment. Await explicit user acceptance/merge authorization.
+
+## 2026-12-19 — Unified AI Academy curriculum (PR #14)
+
+- Replaced separate A/B and foundation/advanced learner-facing paths with one integrated lesson per topic across five bilingual courses / 44 lessons.
+- A2 Prompt Engineering: merged ten practical lessons with separately authored conceptual enrichment, labs, deliverables and advanced mastery criteria; removed repeated generic mistakes/knowledge-check sections and duplicate diagrams.
+- Other courses: removed repeated auto-generated advanced practice boilerplate while retaining authored bilingual lesson additions and expanded lessons.
+- Updated API serialization, static Pages schema v2, course/lesson reader UI, README, content documentation and regression tests.
+- Preserved lesson/course IDs and existing progress; legacy completion in either version maps into unified completion. Static browser progress and reading positions read legacy keys.
+- Draft PR #14: https://github.com/shubinlabs/ai-mastery-system/pull/14; branch `feat/unified-academy-curriculum`; head `3a44596d9afa571a6bb0c47b03954d93ca049caf`; base `mvp/bootstrap`.
+- Application Tests run #247 SUCCESS on exact PR head: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50427840116. Full Python/API/browser/static Academy Playwright pipeline passed.
+- PR #14 remains open/draft/unmerged; no Pages deployment. PR #13 remains open/unmerged and unchanged. Await user acceptance and explicit merge authorization.
+
