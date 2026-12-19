@@ -860,3 +860,12 @@ No P-07 gate closed. Stage 3 remains In Progress; physical audit remains NOT PAS
 - Package 2 latest completed/success run 50426710594 on exact HLA head e4414c1a1aa3911f7b46f8e2e44d80e91777107d: 136/136 assertions, 0 failures; 11 owner-policy rows remain blocked; production adapters 0. Latest follow-up run 50426809035 was in progress on docs-only state update head.
 - Mermaid successful run 50426314195 on exact code head 86ce3a5afeb058e503b1e1603fe23565a36f48a8; later documentation-only runs cancelled during rapid commits.
 - No DB/search performance benchmark, concurrency, EXPLAIN, latency/throughput or SLO. P07-G04 remains Open; P07-G09 Open; P07-G06 Deferred/Open; P07-G10 NOT PASSED; Stage 3 In Progress. No DDL/physical acceptance/main merge/deployment.
+
+
+### HLA Package 2 owner approval and synthetic conformance implementation — 2026-12-19
+
+- Product owner approved all 11 recommended Package 2 defaults as preliminary policy expectations for synthetic conformance tests only. This does not approve module-owner APIs/contracts, a production permission matrix or production adapters.
+- HLA PR #42 branch received `package02_owner_policy_defaults_probe.py` plus a Package 2 workflow step and artifact output. The probe encodes all 11 defaults and explicit fail-closed cases; synthetic allowlists/registries are fixtures, not authoritative HLA registries.
+- Approval and scope boundary recorded in `P07_OWNER_DECISION_BATCH_002.md`, `P07_EVIDENCE_GATE_REGISTER.md` and `docs/project/PROJECT_STATE.md`.
+- Current HLA PR #42 head: `b388bf273757fe89e304c826321ceea3890d4f20`; Draft/Open/unmerged; mergeable=false. Package 2 run 50427288195 and Mermaid run 50427288149 are queued on this exact head; results not yet verified.
+- Production owner adapters verified: 0; module-owner contracts verified: 0. P07-G09 remains Open. Package 5 P07-G04 remains Open; Package 6 P07-G06 Deferred/Open; P07-G10 NOT PASSED; Stage 3 In Progress. No main merge, deployment, SQL/DDL/migrations or physical-model acceptance.
