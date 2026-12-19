@@ -718,5 +718,5 @@ Stage 01 remains IN_PROGRESS / NOT COMPLETE; Stage 02 remains BLOCKED until all 
 - PR #16 merged to `mvp/bootstrap`: https://github.com/shubinlabs/ai-mastery-system/pull/16
 - Merge commit: `fc3e00eefde753cb1fd5670e3253b444ad701fbd`.
 - PR CI run #253 SUCCESS (Python unit tests, JS syntax, Compose, app/API/browser/static Academy smoke tests): https://github.com/shubinlabs/ai-mastery-system/actions/runs/50431255066
-- Post-merge Application Tests run #256 was still IN_PROGRESS at this update; recheck before claiming full post-merge CI completion: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50431426728
+- Post-merge Application Tests run #256 SUCCESS: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50431426728
 - GitHub Pages deploy run #11 SUCCESS; published URL reported by deployment: https://shubinlabs.github.io/ai-mastery-system/ (run https://github.com/shubinlabs/ai-mastery-system/actions/runs/50431426657).
