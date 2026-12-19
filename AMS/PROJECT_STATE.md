@@ -582,3 +582,15 @@ Stage 01 remains IN_PROGRESS / NOT COMPLETE; Stage 02 remains BLOCKED until all 
 - Scoped both Next and Previous lesson clicks to `#lesson-modal` and its first matching control. New commit/head: `59b0a9d99fef879e0a5eddf391705d1b305c2955`.
 - Corrected-head Application CI run `50420320035` (run #240) is QUEUED. Merge remains prohibited until full SUCCESS, including app browser and static Academy browser smoke.
 - PR #11 OPEN / UNMERGED; user authorized merge into `mvp/bootstrap` only after successful CI. No deployment yet. `main` unchanged; Stage 01 COMPLETE at architecture scope; Stage 02 BLOCKED pending separate authorization.
+
+
+## 2026-12-19 — PR #11 merged; post-merge verification in progress
+
+- Stage 01 is COMPLETE. This record does not reopen Stage 01 review or acceptance.
+- Current chat/task scope: concrete fixes to AI Academy and related AMS components only; do not restart roadmap or stage planning unless the user asks.
+- PR #11 (https://github.com/shubinlabs/ai-mastery-system/pull/11) was merged into mvp/bootstrap after PR-head Application CI run #240 succeeded on 59b0a9d99fef879e0a5eddf391705d1b305c2955.
+- Merge commit: b23f7c4ca5e0e2caf781198fa10cf44b9facb6c5; GitHub read-back confirms PR closed, merged=true, merged_at 2026-12-19T00:51:10Z, base mvp/bootstrap.
+- Post-merge Application Tests run #241: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50421103218 — IN PROGRESS at this checkpoint. Python unit tests, JS syntax and Docker Compose validation succeeded; Playwright browser installation was running. Later Docker/API/browser/static Pages smoke steps had not yet been evidenced as complete.
+- Post-merge Pages workflow run #7: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50421103267 — build job SUCCESS (Pages configuration, Academy data export and artifact upload); deploy job QUEUED at this checkpoint. Do not label deployment complete until deploy job succeeds.
+- Published URL: https://shubinlabs.github.io/ai-mastery-system/. Direct live-page fetch from the current environment was inaccessible; no manual live-reader verification is claimed.
+- PR #11 changes: progress indicator returned to normal document flow; page/modal scroll tracking and saved positions separated; article typography 18.5px desktop / 17px mobile; localized top/bottom Next lesson controls in embedded and fullscreen reader; regression coverage expanded for overlap, typography and navigation.
