@@ -402,3 +402,10 @@
 - Pages run #7 build succeeded and uploaded artifact; deployment job queued at checkpoint. Await deploy conclusion.
 - Direct live URL fetch unavailable in current environment; no manual live-reader verification claimed.
 - Reader changes: non-overlapping normal-flow progress bar, mode-specific scroll/progress persistence, 18.5px desktop / 17px mobile typography, localized top/bottom next-lesson controls in embedded/fullscreen modes; browser regression tests added.
+
+
+## 2026-12-19 — Pages deployment confirmed for PR #11
+
+- GitHub Pages workflow #7 completed SUCCESS on merge commit b23f7c4ca5e0e2caf781198fa10cf44b9facb6c5; both build and deploy jobs succeeded. URL: https://shubinlabs.github.io/ai-mastery-system/.
+- Post-merge Application CI #241 is still in progress; Python unit tests, JS syntax, Compose validation and Playwright installation passed; Docker build/start is running. Await API and browser smoke results.
+- Direct live URL fetch remains inaccessible from the current environment; no manual live-reader verification claimed.
