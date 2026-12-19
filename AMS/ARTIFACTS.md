@@ -347,3 +347,16 @@ Pre-merge Application CI run `50418037524` completed SUCCESS on PR head `e461d73
 | PR #13 | OPEN / UNMERGED | https://github.com/shubinlabs/ai-mastery-system/pull/13 | `fix/academy-reader-panel-actual-height` → `mvp/bootstrap`; head `b89c981be134e5df5c767b142554863718df4722`. |
 | Application Tests run #244 | IN PROGRESS | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50425844140 | Python, JS syntax and Compose passed; Playwright install in progress at last check. |
 | PR #13 Pages deployment | NOT RUN | — | No merge; no deployment, awaiting CI and user acceptance. |
+
+## 2026-12-19 — Unified AI Academy curriculum (PR #14)
+
+| Artifact | Status | Canonical location / evidence | Notes |
+|---|---|---|---|
+| Unified bilingual curriculum | IMPLEMENTED IN DRAFT PR | ai-mastery-system: `app/main.py`, `app/prompt_engineering_content.py`, `app/static/index.html` | One integrated lesson per topic across 5 courses / 44 lessons; A2 combines practical and unique enrichment content without repeated boilerplate. |
+| Unified API + static Pages payload | IMPLEMENTED IN DRAFT PR | ai-mastery-system: `app/main.py`, `scripts/export_academy_static.py` | API serves `unified`; static payload schema v2. Course/lesson IDs unchanged; legacy progress/reading state handled. |
+| Regression tests | CI SUCCESS | ai-mastery-system: `tests/test_prompt_engineering_curriculum.py`, `tests/test_static_academy_export.py`, `tests/test_content_presentation.py`, `tests/browser_smoke.mjs`, `tests/static_academy_smoke.mjs`, `tests/smoke_api.py` | Covers merged EN/RU content, deduplication, one reader path, API/progress and static browser. |
+| PR #14 | AWAITING USER ACCEPTANCE | https://github.com/shubinlabs/ai-mastery-system/pull/14 | Draft, OPEN / UNMERGED; branch `feat/unified-academy-curriculum`, head `3a44596d9afa571a6bb0c47b03954d93ca049caf`, base `mvp/bootstrap`. |
+| Application Tests run #247 | SUCCESS | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50427840116 | All 18 steps passed, including API, browser interaction, static export and static Academy Playwright smoke. |
+| Pages deployment | NOT RUN | — | Draft PR; no merge or deployment. |
+| PR #13 reader-height correction | OPEN / UNMERGED; UNCHANGED | https://github.com/shubinlabs/ai-mastery-system/pull/13 | Kept separate; no implicit inclusion or merge. |
+
