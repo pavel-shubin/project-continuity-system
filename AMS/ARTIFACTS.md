@@ -297,3 +297,19 @@ Pre-merge Application CI run `50418037524` completed SUCCESS on PR head `e461d73
 | Application CI run #239 | FAILED | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50420126536 | Strict-mode violation: global Next lesson selector matched four controls; all earlier checks and API smoke passed. |
 | Application CI run #240 | QUEUED | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50420320035 | Await complete application + static Pages browser smoke. |
 | PR #11 | OPEN / UNMERGED | https://github.com/shubinlabs/ai-mastery-system/pull/11 | Merge authorized only after successful CI. |
+
+
+## 2026-12-19 — Reader PR #11 merge evidence
+
+| Artifact | Status | Canonical location / evidence |
+|---|---|---|
+| Reader progress layout and scroll persistence | MERGED | ai-mastery-system:mvp/bootstrap/app/static/content-presentation.css; app/static/index.html |
+| Reader typography | MERGED | 18.5px desktop / 17px mobile; app/static/content-presentation.css |
+| Next-lesson navigation | MERGED | Embedded and fullscreen reader, top and bottom, EN/RU; app/static/index.html |
+| Regression coverage | MERGED | tests/static_academy_smoke.mjs; tests/test_content_presentation.py; tests/browser_smoke.mjs |
+| PR #11 | MERGED | https://github.com/shubinlabs/ai-mastery-system/pull/11; merge commit b23f7c4ca5e0e2caf781198fa10cf44b9facb6c5 |
+| Pre-merge Application CI | SUCCESS | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50420320035 (run #240, exact PR head) |
+| Post-merge Application CI | IN PROGRESS at checkpoint | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50421103218 (run #241) |
+| Pages build/artifact | SUCCESS | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50421103267 (run #7 build job) |
+| Pages deployment job | QUEUED at checkpoint | Same run #7; do not claim deploy success until final job conclusion |
+| Live reader check | NOT VERIFIED | https://shubinlabs.github.io/ai-mastery-system/ inaccessible from current environment |
