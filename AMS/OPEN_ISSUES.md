@@ -293,3 +293,12 @@ These are architecture-scope closures only. Delivery/operational follow-ups rema
 - AUDIT-03.5 PASS WITH LIMITATIONS; AUDIT-04 PASS WITH OPEN FINDINGS; AUDIT-05 PASS WITH LIMITATIONS; AUDIT-06 PASS WITH LIMITATIONS.
 - GAP-031–039 closed at Stage 01 architecture scope; implementation/operational follow-ups remain explicit.
 - AC-01 PASS; AC-02–AC-12 PASS WITH LIMITATIONS; AC-13 PENDING explicit user acceptance. Stage 01 remains IN_PROGRESS / NOT COMPLETE; Stage 02 remains BLOCKED.
+
+
+## 2026-12-19 — Stage 01 acceptance gate closed
+
+- AC-13 is ACCEPTED; separate final user acceptance recorded in AMS canonical decision record.
+- Stage 01 is COMPLETE at architecture scope. No Stage 01 acceptance blocker remains.
+- Deferred implementation/operational work remains mandatory before enabling the associated capabilities: per-operation OpenAPI/auth/compatibility CI; target Academy schema and reversible user/tenant migration; storage adapter and integrity/recovery tests; queue/worker and fault tests; agent sandbox/workload identity; managed secrets and rotation/revocation/redaction drills; measured resource limits and backup/restore/RTO/RPO; UI/content locale separation, reload/restore, full corpus and WCAG 2.2 AA.
+- Stage 02 remains BLOCKED pending separate explicit authorization. No runtime gates are waived by Stage 01 acceptance.
+- PR #9 state is MERGED on `mvp/bootstrap` before this acceptance task; this task did not merge it. Do not conflate PR #9 publication work with Stage 01 acceptance.
