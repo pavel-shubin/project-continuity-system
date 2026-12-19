@@ -795,3 +795,11 @@ No P-07 gate closed. Stage 3 remains In Progress; physical audit remains NOT PAS
 - Package 2 run 50426057068 passed on the same commit: 136/136 synthetic resolver assertions plus bounded IAM test-double vectors. No production owner adapters verified.
 - HLA PR #42 includes updated owner-decision batch v0.2.1, workload protocol v0.2.0, Evidence Gate Register, PROJECT_STATE and PR description. Latest head `574f0cbafb665dde429c794689b6f3806862e166`, draft/Open/unmerged.
 - Package 5 result is corpus generation only; engine-backed concurrency, EXPLAIN, p50/p95/p99, throughput and SLO remain unexecuted. P07-G04 Open. Package 2 11 owner contracts and Package 6 legal/data-owner inputs remain blocked. Stage 3 In Progress; physical audit NOT PASSED.
+
+
+### HLA current branch and CI checkpoint — 2026-12-19
+
+- Current PR #42 branch head: `5b9e0c8ef534f0148dcba1b0c1ccfdefd1c7c72c`; draft/open/unmerged. Six commits behind current main (`76d56f6f48a0bfeb47b3cab0f0df44108bf8bdc2)); mergeability false. No automatic update/merge performed.
+- Latest-head CI at checkpoint: Mermaid run 50426086591 in progress; Package 2 run 50426086545 queued. Earlier Package 2 50426057068 and Package 5 corpus run 50426057069 passed on their exact commit.
+- Package 5 corpus artifact was read back and verified; 1,460,000 rows, SHA-256 `ec74df05b47bf1f2f3b68412dfcfeb32ca857f69ba2786d2247ec3afd7c72461`.
+- P07-G04 remains open; Package 2 11 owner contracts and Package 6 legal/data-owner inputs remain outstanding; physical audit NOT PASSED.
