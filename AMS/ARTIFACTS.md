@@ -340,3 +340,10 @@ Pre-merge Application CI run `50418037524` completed SUCCESS on PR head `e461d73
 | PR #12 GitHub Pages deployment | SUCCESS | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50424156532 | Build and deploy jobs succeeded; published URL https://shubinlabs.github.io/ai-mastery-system/. |
 | Post-merge Application Tests #243 | IN PROGRESS at last check | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50424156574 | Unit tests, JS syntax, Compose and Playwright setup passed; Docker build/start underway. |
 | Live-site reader browser check | NOT VERIFIED | https://shubinlabs.github.io/ai-mastery-system/ | External live URL fetch unavailable. Automated static Pages-artifact Playwright smoke passed in PR-head CI #242. |
+
+
+| Corrective reader-height implementation (PR #13) | IMPLEMENTED / CI IN PROGRESS | `app/static/content-presentation.css` | Desktop reader has explicit actual height `calc((100vh - 230px) * 1.5)`; mobile resets to auto. |
+| Corrective reader-height regression test | IMPLEMENTED / CI IN PROGRESS | `tests/static_academy_smoke.mjs` | Playwright asserts rendered bounding-box and computed height, not merely max-height. |
+| PR #13 | OPEN / UNMERGED | https://github.com/shubinlabs/ai-mastery-system/pull/13 | `fix/academy-reader-panel-actual-height` → `mvp/bootstrap`; head `b89c981be134e5df5c767b142554863718df4722`. |
+| Application Tests run #244 | IN PROGRESS | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50425844140 | Python, JS syntax and Compose passed; Playwright install in progress at last check. |
+| PR #13 Pages deployment | NOT RUN | — | No merge; no deployment, awaiting CI and user acceptance. |
