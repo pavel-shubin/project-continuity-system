@@ -282,3 +282,14 @@ Current dispositions:
 - AUDIT-06 preliminary/not passed pending current-head CI and final integrated review.
 - PR #8 merged into mvp/bootstrap at 41d041237fca11fe0fbe9c36026a9820b5b3de9c. App workflow 50414425151 in progress: Python, JS syntax, Compose config and Playwright install passed; Docker build/start in progress; API/browser smoke pending. Pages workflow 50414425203 build/upload passed; deploy pending.
 - Next: observe both workflows; if green, fast-forward mvp/bootstrap to main without rewriting history; update/read back AMS dashboard/audits and PCS; finish AUDIT-05/06 with Stage 01 still IN_PROGRESS until separate user acceptance.
+
+
+## 2026-12-19 — Stage 01 gaps dispositioned; final audit remains
+
+- Canonical Stage 01 GAP register: ai-mastery-system:mvp/bootstrap/docs/architecture/GAP_DISPOSITION_REGISTER.md.
+- GAP-031–039 now have evidence-backed closures at Stage 01 architecture scope. GAP-033–039 runtime/operational follow-ups remain explicit and mandatory before enabling those capabilities.
+- Packages B/C complete with limitations; AMS Issues #4/#5 closed. Package D Issue #6 remains open.
+- AUDIT-04 PASS WITH OPEN FINDINGS; refresh link count to include GAP_DISPOSITION_REGISTER.md (23 links were checked before it was added).
+- AUDIT-05 evidence review complete, AC-13 pending final integration; AUDIT-06 preliminary/not passed.
+- PR #8 merged at 41d041; test selector fix at 9d76a5419543192b4fa4820e52aff4f08952e392. Run 50414617166 pending full app/API/Playwright result. Pages deploy run 50414425203 success.
+- Stage 01 remains IN_PROGRESS / NOT COMPLETE; Stage 02 BLOCKED until final audits and separate explicit user acceptance.
