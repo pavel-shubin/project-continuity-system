@@ -540,3 +540,16 @@ Current dispositions:
 - PR #13 remains OPEN / UNMERGED and unchanged. No Pages deployment was triggered.
 - Unified Academy curriculum task is DONE; do not merge PR #13 or deploy without separate explicit authorization.
 
+
+
+## 2026-12-19 — Handoff: AI Academy reader height reduced by 20% (PR #15)
+
+- User requested a 20% reduction in the lesson-content reader panel height.
+- Current implementation is on `fix/academy-reader-panel-height-20-percent` → `mvp/bootstrap`.
+- Desktop CSS: `height: calc((100vh - 230px) * 1.2)`; the previous 1.5x target is reduced by exactly 20%. It is an explicit actual height, not merely max-height.
+- Mobile CSS explicitly uses `height:auto`; no forced fixed viewport-derived height on mobile.
+- Regression test in `tests/static_academy_smoke.mjs` now checks rendered bounding-box height and computed height against 1.2x (1px tolerance).
+- PR #15: https://github.com/shubinlabs/ai-mastery-system/pull/15 — OPEN / DRAFT / UNMERGED; latest head `c44d5ee2abadcbf95cdb742c1c883a3c7f7a51ad`; base `mvp/bootstrap`.
+- Latest-head Application Tests run #250 is queued/pending: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50430166669. Do not claim CI passed until this exact-head run completes successfully.
+- PR #13 is still OPEN / UNMERGED and has not been modified. PR #15 is the current corrected implementation based on the merged unified Academy branch; do not merge or deploy without explicit user authorization.
+- Stage 01 remains COMPLETE; task scope is only the requested AI Academy reader height adjustment.
