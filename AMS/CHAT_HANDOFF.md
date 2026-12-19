@@ -500,3 +500,13 @@ Current dispositions:
 - Post-merge Application Tests run #243 was still IN PROGRESS at last check; unit tests, JS syntax, Compose and Playwright installation passed, Docker build/start was underway: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50424156574. Check final conclusion if continuing.
 - Live external site fetch/browser check unavailable from current environment. Automated reader behavior is verified by PR-head CI #242 against the generated static Pages artifact; don't claim manual live-site browser verification.
 - Keep scope to requested AI Academy UI fixes. Stage 01 remains COMPLETE; no roadmap/stage activity; `main` unchanged.
+
+
+## 2026-12-19 — Follow-up correction: actual reader panel height (PR #13)
+
+- User reported no visible difference after PR #12. Re-inspection identified the flaw: #12 only increased `max-height`; it did not force the reader panel to occupy the larger height. The old test asserted computed max-height, not rendered dimensions.
+- Created PR #13: https://github.com/shubinlabs/ai-mastery-system/pull/13 — branch `fix/academy-reader-panel-actual-height` → `mvp/bootstrap`, head `b89c981be134e5df5c767b142554863718df4722`.
+- Desktop CSS now assigns actual `height: calc((100vh - 230px) * 1.5)` and removes the max-height ceiling; mobile resets to `height:auto`.
+- Playwright now checks `getBoundingClientRect().height` and computed height against the expected 1.5x value.
+- CI run #244: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50425844140 — IN PROGRESS at last check. Python tests, JS syntax, Compose validation passed; Playwright browser install was running. Recheck before claiming pass/fail.
+- PR #13 remains OPEN / UNMERGED by user instruction. Do not merge. `main` unchanged.
