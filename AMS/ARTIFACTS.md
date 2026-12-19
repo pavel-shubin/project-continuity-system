@@ -145,3 +145,14 @@ Record exact version, status, source, and verification evidence. Never infer a f
 
 
 Canonical AMS synchronization checkpoint: main = mvp/bootstrap = cef7bc88a04bc3042fb410619ddadc9a2b5677f6 (fast-forward only; verified identical).
+
+
+## 2026-12-19 — Static AI Academy publication package
+
+| Artifact | Version | Status | Canonical location | Notes |
+|---|---|---|---|---|
+| Static Academy exporter | 0.1.0 | ADDED IN PR #9 | ai-mastery-system:feat/static-academy-github-pages/scripts/export_academy_static.py | Exports seeded EN/RU courses and foundation/advanced lesson content to academy-data.json for Pages. |
+| Static Academy runtime adapter | 0.1.0 | ADDED IN PR #9 | ai-mastery-system:feat/static-academy-github-pages/app/static/index.html | Pages-only data adapter and localStorage progress; local Docker remains API-backed. |
+| Static Academy export test | 0.1.0 | ADDED IN PR #9 | ai-mastery-system:feat/static-academy-github-pages/tests/test_static_academy_export.py | Asserts five courses, 44 foundation lessons, translations and A2 deep track. |
+| Static Academy browser smoke | 0.1.0 | ADDED IN PR #9 | ai-mastery-system:feat/static-academy-github-pages/tests/static_academy_smoke.mjs | Exercises Pages navigation, curriculum modes, lesson reading, assets and browser-local progress. |
+| GitHub Pages publication | PR #9 | AWAITING MERGE AND DEPLOYMENT | https://github.com/shubinlabs/ai-mastery-system/pull/9 | No deployment claim until Pages workflow succeeds. |
