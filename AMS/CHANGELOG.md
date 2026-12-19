@@ -423,3 +423,11 @@
 - Application CI run #241 completed SUCCESS on merge commit b23f7c4ca5e0e2caf781198fa10cf44b9facb6c5. All configured Python, JS, Compose, Docker, health, API, app browser and static Academy browser checks passed. https://github.com/shubinlabs/ai-mastery-system/actions/runs/50421103218.
 - Pages deployment workflow #7 completed SUCCESS for build and deploy. https://github.com/shubinlabs/ai-mastery-system/actions/runs/50421103267.
 - Automated reader verification is complete; direct live-site browser verification remains unavailable in this environment.
+
+
+## 2026-12-19 — AI Academy reader panel height increased
+
+- Updated `app/static/content-presentation.css`: inline right-hand `.lesson-panel-reader` max-height is now 1.5x the previous viewport-based value (`calc((100vh - 230px) * 1.5)`). Mobile override is unchanged.
+- Added a Playwright regression assertion in `tests/static_academy_smoke.mjs` to check the computed 1.5x height.
+- PR #12 opened against `mvp/bootstrap`: https://github.com/shubinlabs/ai-mastery-system/pull/12. Head commit `0362cbf4d40081bcb8435fc5c251c365e13c655a`.
+- Application Tests run #242 was IN PROGRESS at the last check: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50423773555. No merge or deployment performed; awaiting CI and user acceptance.
