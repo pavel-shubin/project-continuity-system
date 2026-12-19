@@ -553,3 +553,12 @@ Current dispositions:
 - Latest-head Application Tests run #250 is queued/pending: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50430166669. Do not claim CI passed until this exact-head run completes successfully.
 - PR #13 is still OPEN / UNMERGED and has not been modified. PR #15 is the current corrected implementation based on the merged unified Academy branch; do not merge or deploy without explicit user authorization.
 - Stage 01 remains COMPLETE; task scope is only the requested AI Academy reader height adjustment.
+
+
+### Merge confirmation — PR #15
+
+- User authorized immediate merge. PR #15 is CLOSED / MERGED into `mvp/bootstrap`.
+- Merge commit and verified branch head: `8ea3088812fae9c0cf3ea53bbaa0b947f0e7c16a`.
+- Product change: desktop lesson-content reader is explicitly 20% shorter (1.5x → 1.2x viewport-derived height); mobile keeps natural height. Playwright now verifies rendered and computed dimensions.
+- CI run #250 was still in progress when merged; Python unit tests, JavaScript syntax and Docker Compose validation had passed, while later steps were not yet complete. Post-merge run #251 and Pages workflow #10 were queued. Recheck before claiming test/deployment success.
+- PR #13 remains open and unmerged; not included by this merge.
