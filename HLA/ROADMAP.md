@@ -787,3 +787,11 @@ No P-07 gate closed. Stage 3 remains In Progress; physical audit remains NOT PAS
 - No workflow runs were returned for this docs-only head. Earlier exact-head Package 2 and Mermaid successes remain tied to their prior commit and are not overstated.
 - Owner-selected scale: growing public platform. Legal questions remain explicit blockers while independent technical work continues. Package 5's numeric profile is proposed only and awaits owner approval; Package 2 owner contracts and Package 6 source/legal inputs remain outstanding.
 - Stage 3 In Progress; P07-G10 NOT PASSED; no G11 acceptance, DDL, main merge or deployment.
+
+
+### HLA Package 5 first approved synthetic corpus — completed 2026-12-19
+
+- Owner-approved growing-public-platform profile generated in GitHub Actions run 50426057069: 1,460,000 rows (100k entities, 1m relations, 250k revisions, 100k search docs, 10k actors), seed 20261219, logical SHA-256 `ec74df05b47bf1f2f3b68412dfcfeb32ca857f69ba2786d2247ec3afd7c72461`. Artifact 17284425060 was downloaded and independently verified.
+- Package 2 run 50426057068 passed on the same commit: 136/136 synthetic resolver assertions plus bounded IAM test-double vectors. No production owner adapters verified.
+- HLA PR #42 includes updated owner-decision batch v0.2.1, workload protocol v0.2.0, Evidence Gate Register, PROJECT_STATE and PR description. Latest head `574f0cbafb665dde429c794689b6f3806862e166`, draft/Open/unmerged.
+- Package 5 result is corpus generation only; engine-backed concurrency, EXPLAIN, p50/p95/p99, throughput and SLO remain unexecuted. P07-G04 Open. Package 2 11 owner contracts and Package 6 legal/data-owner inputs remain blocked. Stage 3 In Progress; physical audit NOT PASSED.
