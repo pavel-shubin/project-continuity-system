@@ -855,3 +855,28 @@ The branch updates current audit/report references and summary counts only. Bran
 ### Open issues / next step
 - Improve connection-level comparability further if needed, including a clearly equivalent definition of established session versus TCP connection; preserve per-engine counters and exact raw artifacts.
 - Add representative relevance and Russian morphology, integrated growth corpus, production ACL/revocation correctness, host page-cache controls and owner-approved numeric acceptance thresholds before reconsidering G04.
+
+## P-07 — transport/protocol setup comparability revision 007 (in progress)
+
+### Done in code
+- Added a like-for-like standalone TCP endpoint probe for PostgreSQL and OpenSearch using the same `socket.create_connection` implementation. Probe sockets are closed before actual persistent client setup; the measurement is explicitly an endpoint baseline, not the query socket's own handshake.
+- Separated TCP probe latency from protocol-specific client readiness: PostgreSQL `psycopg.connect` includes PostgreSQL startup/authentication; OpenSearch readiness includes persistent HTTP connection plus successful `GET /`.
+- Query latency continues to exclude both setup layers.
+- Preserved existing counters: connection attempts, successful connections, reconnects, retries, timeouts, connection errors. Added separate transport probe attempt/success/timeout/error counters and transport latency distribution. Legacy setup-latency field remains an alias for client readiness.
+- Kept approved profile unchanged: 100k docs/engine; 5 cold restarts; 5 warm repeats / 500 requests; 100×10 sustained; 500×1 burst.
+- Exactly one script entry point remains.
+
+### Files / commits
+- HLA harness `docs/data-model/p07-workload/search_engine_benchmark.py`: `89c93829387672792aa67d5a85ab9f242243502e`, `90175ccc886bc619167a9a4ce2efc3033e0d72aa`, `772cd870cdf6ebf7e39528dce9410b4b5c0de928`.
+- HLA protocol `docs/data-model/P07_WORKLOAD_ACL_BENCHMARK_PROTOCOL.md`: `6c0629d5261927a069179dfb3c4621eab34845c4`.
+- Branch: `stage-03/p07-integrated-closure-2026-12-19-v2`.
+
+### Verification status
+- Exact code revision workflow [50519257528](https://github.com/shubinlabs/human-life-architecture/actions/runs/50519257528) was still in progress at last observation, with service-container initialization not yet complete.
+- Package 2 workflow `50519257555` completed SUCCESS; synthetic growth-profile workflow `50519257483` completed SUCCESS; Mermaid workflow `50519257511` was still in progress.
+- No run-007 measurements or artifact are claimed until exact-head benchmark success and JSON artifact validation.
+- PR #42 remains Draft/Open/unmerged. P07-G04 remains OPEN; P07-G10 NOT PASSED. No main sync, merge, deployment, production schema or migrations.
+
+### Next
+- Verify run 50519257528, its exact tested head, benchmark job steps and JSON artifact.
+- If successful, record TCP probe and protocol-readiness distributions separately, update PCS/PR with measured evidence and read back all files. If failed, diagnose and fix without changing the approved workload profile.
