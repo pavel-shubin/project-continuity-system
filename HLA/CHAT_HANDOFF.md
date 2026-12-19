@@ -788,3 +788,10 @@ The branch updates current audit/report references and summary counts only. Bran
 - Warm 100-request latency (ms): PostgreSQL FTS p50 1.159 / p95 1.313 / p99 1.490; OpenSearch p50 5.377 / p95 9.119 / p99 11.078. 20-worker / 100-request concurrency smoke elapsed: PostgreSQL 0.134 s; OpenSearch 0.213 s.
 - This is a small, environment-specific synthetic smoke only. It does not test the approved 100 sustained / 500 burst profile, five cold + five warm repeats, representative relevance, Russian morphology, EXPLAIN/resource behavior, production ACL adapters, write/revocation freshness or SLOs; it does not select an engine.
 - P07-G04 remains OPEN. The next benchmark increment must build on this corrected baseline and add the remaining approved dimensions; no production SQL/DDL/migrations, physical-model acceptance, merge or deployment is authorized.
+
+### Full-profile execution debugging — 2026-12-19
+
+- First extended workflow attempt [50434414671](https://github.com/shubinlabs/human-life-architecture/actions/runs/50434414671) failed at service initialization because PostgreSQL `initdb` does not accept `--max-connections`; OpenSearch itself became healthy. Removed the unsupported option.
+- Retry [50434557716](https://github.com/shubinlabs/human-life-architecture/actions/runs/50434557716) started both containers successfully, then failed because `ALTER SYSTEM` was issued inside a psycopg transaction. Updated the script to use autocommit for this command before restarting the disposable services.
+- Latest corrected attempt [50434689005](https://github.com/shubinlabs/human-life-architecture/actions/runs/50434689005) was queued on exact head `32af0b3966ace906744a9645ecaad9d88dc8b75e` at last read-back. No full-profile measurements or artifact are claimed yet.
+- The 500-connection target is provisioned by the script using `ALTER SYSTEM SET max_connections='600'` followed by a controlled service restart; this is disposable CI-only configuration.
