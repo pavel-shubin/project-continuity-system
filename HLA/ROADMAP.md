@@ -692,3 +692,8 @@ No P-07 gate closed. Stage 3 remains In Progress; physical audit remains NOT PAS
 ### CI status correction — HLA PR #34 exact head
 - Follow-up GitHub Actions lookup found Mermaid workflow run `50415640306` for exact head `42a9bad096a1bb0ebee52b32758f6f38535ea85a`, URL https://github.com/shubinlabs/human-life-architecture/actions/runs/50415640306.
 - At the latest check, run status remained `in_progress`; Mermaid installation and ER view coverage validation steps had succeeded, while rendering all fenced Mermaid blocks was still running. No terminal conclusion is claimed. The earlier “no runs returned” note reflects the initial lookup before the workflow appeared and is superseded by this correction.
+
+
+### CI terminal result — HLA PR #34 exact head
+- Mermaid workflow run `50415640306` completed with conclusion `success` on exact PR head `42a9bad096a1bb0ebee52b32758f6f38535ea85a`: https://github.com/shubinlabs/human-life-architecture/actions/runs/50415640306.
+- Check run `Render repository Mermaid diagrams` is `completed/success`; job steps including ER view coverage validation, rendering all fenced Mermaid blocks and SVG artifact upload all succeeded. This supersedes the prior in-progress checkpoint.
