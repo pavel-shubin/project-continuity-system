@@ -226,3 +226,16 @@ All four AMS acceptance files were read back after writes. Deferred implementati
 | Navigation regression test | CI PENDING | ai-mastery-system:tests/static_academy_smoke.mjs | Playwright verifies module content is in the viewport after Continue learning. |
 
 PR #10: https://github.com/shubinlabs/ai-mastery-system/pull/10. Branch head `e461d73c5a66089622a4a996923300a1ff791b1e`; base `mvp/bootstrap`. Application CI run: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50418037524. Await user acceptance; not merged/deployed.
+
+
+## 2026-12-19 — Continue learning navigation merged
+
+| Artifact | Status | Location | Notes |
+|---|---|---|---|
+| Continue learning scroll behavior | MERGED | ai-mastery-system:mvp/bootstrap/app/static/index.html | Smooth scroll to course module content after render; preserves lesson selection; no background-refresh scroll. |
+| Navigation regression test | PRE-MERGE CI SUCCESS | ai-mastery-system:mvp/bootstrap/tests/static_academy_smoke.mjs | Playwright asserts module content enters viewport after Continue learning. |
+| PR #10 merge | MERGED | https://github.com/shubinlabs/ai-mastery-system/pull/10 | Merge commit `bdbb85d90fc96b5222e834e18a7a96bf58ad53fd`. |
+| Post-merge Application CI | IN PROGRESS | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50418684459 | Runs on exact merge commit. |
+| GitHub Pages deployment | IN PROGRESS | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50418684472 | Runs on exact merge commit. |
+
+Pre-merge Application CI run `50418037524` completed SUCCESS on PR head `e461d73c5a66089622a4a996923300a1ff791b1e`.
