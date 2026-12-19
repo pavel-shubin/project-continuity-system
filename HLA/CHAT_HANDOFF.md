@@ -605,3 +605,13 @@ The branch updates current audit/report references and summary counts only. Bran
 - HLA PR #42 final head after decision-batch, evidence-register and project-state updates: `d0f9c4eaf5296a121d446d1795c88983f1f08d97`; draft/Open/unmerged. Read-back verified `P07_OWNER_DECISION_BATCH_002.md`, `P07_EVIDENCE_GATE_REGISTER.md` and `PROJECT_STATE.md` contain the new checkpoint.
 - New head has no returned workflow runs. Prior Package 2 run 50424476793 and Mermaid run 50424476659 succeeded on the preceding exact head `5f61863d4a424877173cfde83493d3272ddb2924`; they are not claimed as CI for this later documentation head.
 - PCS roadmap and handoff record owner scale choice (growing public platform), legal-blocker direction, the 11 Package 2 owner questions, proposed/unapproved Package 5 profile and Package 6 blockers. No gates closed; Stage 3 In Progress; audit NOT PASSED; no merge/deployment/DDL.
+
+
+### HLA Package 5 approved synthetic growth corpus — completed (2026-12-19)
+
+- Owner explicitly approved the first synthetic benchmark profile: 100k entities, 1m relations, 250k content revisions, 100k search documents, 10k synthetic actors; 100 sustained / 500 burst target for later engine runs; five cold + five warm repeats; p50/p95/p99 + throughput/error/resource reporting.
+- Added streaming generator `docs/data-model/p07-workload/growing_public_profile_generator.py` and workflow `.github/workflows/package-05-growth-corpus.yml` in HLA PR #42.
+- GitHub Actions run 50426057069 completed/success on commit `35258d4814940d5d8379fc71ce2ec734a6ea6e06`. Generated 1,460,000 synthetic JSONL records; seed 20261219; Python 3.13.18; logical SHA-256 `ec74df05b47bf1f2f3b68412dfcfeb32ca857f69ba2786d2247ec3afd7c72461`; compressed data 16,278,224 bytes. Artifact 17284425060 uploaded and downloaded; independently verified row count 1,460,000 and logical hash.
+- Package 2 run 50426057068 completed/success on the same commit; 136/136 synthetic resolver assertions and bounded IAM test-double checks passed. This is not production owner-adapter verification. Mermaid run 50426057009 cancelled; do not claim success.
+- Updated HLA decision batch to v0.2.1, workload protocol to v0.2.0, Evidence Gate Register, PROJECT_STATE and PR description with the approved baseline and execution evidence. Current PR #42 head after documentation synchronization: `574f0cbafb665dde429c794689b6f3806862e166`; draft/Open/unmerged. Read-back pending.
+- P07-G04 remains Open: no DB/search engine/environment, concurrency driver, EXPLAIN, latency/throughput measurement or numeric SLO. Package 2's 11 owner contracts and Package 6 legal/data-owner blockers remain open; P07-G10 NOT PASSED; Stage 3 In Progress.
