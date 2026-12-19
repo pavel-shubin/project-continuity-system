@@ -431,3 +431,12 @@
 - Added a Playwright regression assertion in `tests/static_academy_smoke.mjs` to check the computed 1.5x height.
 - PR #12 opened against `mvp/bootstrap`: https://github.com/shubinlabs/ai-mastery-system/pull/12. Head commit `0362cbf4d40081bcb8435fc5c251c365e13c655a`.
 - Application Tests run #242 was IN PROGRESS at the last check: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50423773555. No merge or deployment performed; awaiting CI and user acceptance.
+
+
+## 2026-12-19 — PR #12 merged and published
+
+- PR #12 merged into `mvp/bootstrap` at `f32947f0e1c9bc93a5ca0f79971f06f4d526fce7`: https://github.com/shubinlabs/ai-mastery-system/pull/12.
+- PR-head CI #242 completed SUCCESS, including the static Academy Playwright reader height assertion: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50423773555.
+- GitHub Pages deployment workflow #8 completed SUCCESS for build and deploy: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50424156532. Published URL: https://shubinlabs.github.io/ai-mastery-system/.
+- Post-merge Application Tests #243 still IN PROGRESS at last check; initial unit, JS, Compose and Playwright setup checks passed; Docker build/start underway: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50424156574.
+- Direct live-site browser fetch inaccessible from this environment; automated reader browser test passed against generated Pages artifact before merge. No manual live-site check claimed.
