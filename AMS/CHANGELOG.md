@@ -449,3 +449,10 @@
 - PR #13: https://github.com/shubinlabs/ai-mastery-system/pull/13; branch `fix/academy-reader-panel-actual-height`; head `b89c981be134e5df5c767b142554863718df4722`; target `mvp/bootstrap`.
 - CI run #244 IN PROGRESS at last check: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50425844140. Initial Python, JS syntax and Compose checks passed; Playwright install was in progress.
 - Not merged; no deployment. Await CI completion and user acceptance.
+
+
+## 2026-12-19 — PR #13 actual reader height CI passed
+
+- Application Tests run #244 completed SUCCESS on PR #13 head `b89c981be134e5df5c767b142554863718df4722`: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50425844140.
+- All 18 job steps passed, including the static Academy Playwright browser smoke verifying actual rendered panel geometry (`getBoundingClientRect().height`) and computed CSS height against the 1.5x expected value.
+- PR #13 remains open and unmerged by request; no Pages deployment. Await explicit user acceptance/merge authorization.
