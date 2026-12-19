@@ -615,3 +615,11 @@ The branch updates current audit/report references and summary counts only. Bran
 - Package 2 run 50426057068 completed/success on the same commit; 136/136 synthetic resolver assertions and bounded IAM test-double checks passed. This is not production owner-adapter verification. Mermaid run 50426057009 cancelled; do not claim success.
 - Updated HLA decision batch to v0.2.1, workload protocol to v0.2.0, Evidence Gate Register, PROJECT_STATE and PR description with the approved baseline and execution evidence. Current PR #42 head after documentation synchronization: `574f0cbafb665dde429c794689b6f3806862e166`; draft/Open/unmerged. Read-back pending.
 - P07-G04 remains Open: no DB/search engine/environment, concurrency driver, EXPLAIN, latency/throughput measurement or numeric SLO. Package 2's 11 owner contracts and Package 6 legal/data-owner blockers remain open; P07-G10 NOT PASSED; Stage 3 In Progress.
+
+
+### HLA final read-back — Package 5 growth corpus evidence (2026-12-19)
+
+- HLA PR #42 branch head now `5b9e0c8ef534f0148dcba1b0c1ccfdefd1c7c72c`; Draft/Open/unmerged. PR remains non-mergeable because its base is stale: branch merge-base `cbe57fb556694f652f905472a3e4e63e7882ffa1`, current main `76d56f6f48a0bfeb47b3cab0f0df44108bf8bdc2`, six commits behind. No merge or main update performed.
+- HLA decision batch, workload protocol, Evidence Gate Register and PROJECT_STATE were read back; run 50426057069 PASS and artifact 17284425060 independently verified (1,460,000 rows, logical SHA-256 `ec74df05b47bf1f2f3b68412dfcfeb32ca857f69ba2786d2247ec3afd7c72461`).
+- Latest-head CI run 50426086591 Mermaid is in progress and Package 2 run 50426086545 is queued at time of this checkpoint; no final outcomes claimed yet.
+- Stage 3 remains In Progress; P07-G04 Open; P07-G10 NOT PASSED; Package 2 owner contracts and Package 6 legal/data-owner blockers remain. No DDL, physical acceptance, merge or deployment.
