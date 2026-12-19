@@ -574,3 +574,11 @@ Stage 01 remains IN_PROGRESS / NOT COMPLETE; Stage 02 remains BLOCKED until all 
 - Previous latest-head run `50419743972` FAILED only at browser interaction smoke because it waited for the obsolete `Next article` label; Python unit tests, JS syntax, Compose validation, Playwright install, Docker health and API smoke passed. Static Pages artifact/browser steps were skipped after the failure.
 - Corrected-head Application CI run `50420126536` (run #239) is IN PROGRESS. Python tests, JS syntax, Compose validation and Playwright installation have passed; Docker build/start is in progress. Do not merge until the complete workflow, including browser interaction and static Academy browser smoke, concludes SUCCESS.
 - User explicitly authorized merge into `mvp/bootstrap` only after successful CI. No merge or Pages deployment has yet occurred. `main` unchanged. Stage 01 remains COMPLETE at architecture scope; Stage 02 remains BLOCKED pending separate authorization.
+
+
+## 2026-12-19 — PR #11 browser test selector refinement
+
+- Corrected-head run `50420126536` (head `c928c22d...`) FAILED at browser interaction smoke after resolving the old label mismatch: the `Next lesson` selector matched four buttons because embedded and fullscreen reader controls coexist in the DOM. All earlier checks passed, including Python unit tests, JS syntax, Compose, Playwright install, Docker build/start/health and API smoke. Static Pages browser steps were skipped.
+- Scoped both Next and Previous lesson clicks to `#lesson-modal` and its first matching control. New commit/head: `59b0a9d99fef879e0a5eddf391705d1b305c2955`.
+- Corrected-head Application CI run `50420320035` (run #240) is QUEUED. Merge remains prohibited until full SUCCESS, including app browser and static Academy browser smoke.
+- PR #11 OPEN / UNMERGED; user authorized merge into `mvp/bootstrap` only after successful CI. No deployment yet. `main` unchanged; Stage 01 COMPLETE at architecture scope; Stage 02 BLOCKED pending separate authorization.
