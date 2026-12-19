@@ -484,3 +484,12 @@
 - Updated static Academy Playwright smoke to assert rendered bounding-box height and computed CSS height against the 1.2x target.
 - PR #15: https://github.com/shubinlabs/ai-mastery-system/pull/15; branch `fix/academy-reader-panel-height-20-percent`; latest head `c44d5ee2abadcbf95cdb742c1c883a3c7f7a51ad`; base `mvp/bootstrap`.
 - Latest-head Application Tests run #250 is pending: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50430166669. No merge or Pages deployment; awaiting CI and user acceptance.
+
+
+### Merge — AI Academy reader height correction (PR #15)
+
+- PR #15 merged into `mvp/bootstrap` at `8ea3088812fae9c0cf3ea53bbaa0b947f0e7c16a` after explicit user authorization.
+- Desktop lesson reader actual height is now `calc((100vh - 230px) * 1.2)`, reducing the previous 1.5x target by 20%; mobile explicitly uses `height:auto`.
+- Static Academy Playwright test checks actual rendered and computed height against the 1.2x target.
+- CI was not complete at merge time: PR run #250 was still in progress (initial Python/JS/Compose checks passed); post-merge Application Tests #251 and Pages workflow #10 were queued. No deployment success claimed.
+- PR #13 remains open/unmerged and separate.
