@@ -679,3 +679,13 @@ The branch updates current audit/report references and summary counts only. Bran
 - Mermaid success run 50426314195 on exact code head 86ce3a5afeb058e503b1e1603fe23565a36f48a8; later changes are docs/evidence only. Latest docs-head Mermaid run 50426710611 was queued at checkpoint.
 - HLA report P07_WORKLOAD_GROWTH_PROFILE_001.md, P07 Evidence Gate Register, PROJECT_STATE and PR description updated. PCS handoff/roadmap updated and read-back to follow.
 - P07-G04 remains Open (no DB/search, concurrency, EXPLAIN, latency, throughput or SLO). P07-G09 remains Open; P07-G06 Deferred/Open; P07-G10 NOT PASSED; Stage 3 In Progress. No DDL/physical acceptance/main merge/deployment.
+
+
+### HLA owner-approved Package 5 execution — final PR #42 status (2026-12-19)
+
+- HLA PR #42 head e92e99891c93455dd4c61cf91c6ebf3327724343; Draft/Open/unmerged; 71 ahead / 6 behind main; mergeable=false. PR description and evidence register updated; no main sync, merge or deployment.
+- Package 5 streaming corpus run 50426057069 PASS: 1,460,000 deterministic records, artifact 17284425060, logical JSONL SHA-256 ec74df05b47bf1f2f3b68412dfcfeb32ca857f69ba2786d2247ec3afd7c72461. ACL/revision correctness run 50426314265 PASS: 22/22, artifact 17284315710, corpus SHA-256 c3288afe4eede9c5160a75350f0d02db7a5b7ff8f6728876722fb1c26e733aec.
+- Package 2 exact-head run 50426710594 PASS on HLA head e4414c1a1aa3911f7b46f8e2e44d80e91777107d: 136/136 assertions, 0 failures; 11 owner-policy rows remain blocked; 0 production owner adapters. A subsequent Package 2 run 50426809035 on docs/state update head was in progress at checkpoint.
+- Mermaid successful run 50426314195 on exact code head 86ce3a5afeb058e503b1e1603fe23565a36f48a8. Subsequent Mermaid runs cancelled while rapid docs commits were arriving; no diagram/source changes in the current update.
+- HLA P07_WORKLOAD_GROWTH_PROFILE_001.md, owner decision batch, workload protocol, evidence register and PROJECT_STATE updated/read back. Package 5 is synthetic only: no DB/search engine, concurrent requests, EXPLAIN, latency, throughput or SLO.
+- P07-G04 Open; P07-G09 Open; P07-G06 Deferred/Open; P07-G10 NOT PASSED; G11 not prepared; Stage 3 In Progress. No production DDL/SQL/migrations or physical acceptance.
