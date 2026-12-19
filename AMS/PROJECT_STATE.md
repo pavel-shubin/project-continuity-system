@@ -602,3 +602,11 @@ Stage 01 remains IN_PROGRESS / NOT COMPLETE; Stage 02 remains BLOCKED until all 
 - Deployment run: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50421103267. Published site: https://shubinlabs.github.io/ai-mastery-system/.
 - Post-merge Application CI run #241 remains IN PROGRESS. Python unit tests, JS syntax, Compose validation and Playwright installation passed; Docker build/start is now in progress. Health/API/browser/static Academy smoke are not yet confirmed.
 - Direct live URL fetch remains unavailable from this environment; deployment success is confirmed, but direct live-browser reader verification is not.
+
+
+## 2026-12-19 — Post-merge reader verification results
+
+- Application CI run #241 on merge commit b23f7c4ca5e0e2caf781198fa10cf44b9facb6c5: all substantive verification steps completed SUCCESS, including Python unit tests, JS syntax, Compose validation, Playwright install, Docker build/start, app health, API/curriculum smoke, application browser interaction smoke, static Pages artifact build, local Pages preview startup and static Academy browser smoke. Cleanup steps completed. At latest read, the workflow remained IN_PROGRESS only in post-job Node/Python/checkout cleanup; do not label the overall run SUCCESS until GitHub reports completed/success.
+- Run: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50421103218.
+- GitHub Pages deployment run #7 completed SUCCESS (build and deploy jobs): https://github.com/shubinlabs/ai-mastery-system/actions/runs/50421103267.
+- The corrected reader's browser regression suite passed in the CI local Pages preview. This is automated browser evidence; direct live-site browser verification remains unavailable because the external URL fetch is inaccessible from this environment.
