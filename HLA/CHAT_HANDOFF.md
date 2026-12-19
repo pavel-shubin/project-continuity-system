@@ -517,3 +517,8 @@ The branch updates current audit/report references and summary counts only. Bran
 
 ### CI follow-up — HLA PR #34
 - Exact-head Mermaid workflow run `50415640306` is present: https://github.com/shubinlabs/human-life-architecture/actions/runs/50415640306. Latest read: `in_progress`; setup/install and ER view coverage validation succeeded; Mermaid rendering still running. Do not report CI green until a terminal success is read back.
+
+
+### CI terminal result — HLA PR #34 exact head
+- Mermaid workflow run `50415640306` completed with conclusion `success` on exact PR head `42a9bad096a1bb0ebee52b32758f6f38535ea85a`: https://github.com/shubinlabs/human-life-architecture/actions/runs/50415640306.
+- Check run `Render repository Mermaid diagrams` is `completed/success`; job steps including ER view coverage validation, rendering all fenced Mermaid blocks and SVG artifact upload all succeeded. This supersedes the prior in-progress checkpoint.
