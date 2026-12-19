@@ -391,3 +391,12 @@ Current dispositions:
 - Playwright static Academy smoke now asserts that the module content is brought into the viewport.
 - Branch `fix/academy-continue-learning-scroll`, head `e461d73c5a66089622a4a996923300a1ff791b1e`.
 - CI run `50418037524` was in progress at handoff. No merge or deployment without user approval.
+
+
+## 2026-12-19 — Handoff after PR #10 merge
+
+- PR #10 is MERGED into `mvp/bootstrap`: https://github.com/shubinlabs/ai-mastery-system/pull/10. Merge commit `bdbb85d90fc96b5222e834e18a7a96bf58ad53fd`.
+- Pre-merge Application CI run `50418037524` is SUCCESS on PR head `e461d73c5a66089622a4a996923300a1ff791b1e`, including the Playwright assertion that `Continue learning` brings course module content into the viewport.
+- Post-merge Application CI run `50418684459` and Pages deployment run `50418684472` are IN_PROGRESS on the merge commit at this handoff. Poll both before claiming final completion.
+- After deployment succeeds, verify the Pages URL `https://shubinlabs.github.io/ai-mastery-system/` and the Continue learning behavior. If direct live-site inspection is blocked, report the limitation and rely only on the exact merge-commit artifact Playwright result plus deployment status.
+- `main` is not to be synchronized as part of this task. Stage 01 remains COMPLETE at architecture scope; Stage 02 remains BLOCKED pending separate authorization.
