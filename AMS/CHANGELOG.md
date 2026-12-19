@@ -440,3 +440,12 @@
 - GitHub Pages deployment workflow #8 completed SUCCESS for build and deploy: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50424156532. Published URL: https://shubinlabs.github.io/ai-mastery-system/.
 - Post-merge Application Tests #243 still IN PROGRESS at last check; initial unit, JS, Compose and Playwright setup checks passed; Docker build/start underway: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50424156574.
 - Direct live-site browser fetch inaccessible from this environment; automated reader browser test passed against generated Pages artifact before merge. No manual live-site check claimed.
+
+
+## 2026-12-19 — Corrected actual AI Academy reader panel height (PR #13)
+
+- Corrected the previous max-height-only implementation after the user reported no visible difference. The desktop reader panel now receives an explicit actual height of `calc((100vh - 230px) * 1.5)`; mobile uses `height:auto`.
+- Replaced the weak CSS max-height assertion with Playwright checks of the rendered bounding-box height and computed height, including diagnostic pixel values.
+- PR #13: https://github.com/shubinlabs/ai-mastery-system/pull/13; branch `fix/academy-reader-panel-actual-height`; head `b89c981be134e5df5c767b142554863718df4722`; target `mvp/bootstrap`.
+- CI run #244 IN PROGRESS at last check: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50425844140. Initial Python, JS syntax and Compose checks passed; Playwright install was in progress.
+- Not merged; no deployment. Await CI completion and user acceptance.
