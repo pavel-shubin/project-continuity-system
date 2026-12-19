@@ -696,3 +696,13 @@ Stage 01 remains IN_PROGRESS / NOT COMPLETE; Stage 02 remains BLOCKED until all 
 - Application Tests run #250 targets the latest PR head and was QUEUED at the last check: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50430166669. Earlier run #249 targeted the intermediate head and is not the final validation.
 - No merge or Pages deployment performed. Await CI completion and user acceptance.
 - PR #13 remains OPEN / UNMERGED; do not merge either PR or deploy without explicit user authorization.
+
+
+### Merge confirmation — PR #15 (2026-12-19)
+
+- User explicitly requested immediate merge. PR #15 was marked ready for review and merged into `mvp/bootstrap`.
+- Merge commit: `8ea3088812fae9c0cf3ea53bbaa0b947f0e7c16a`; GitHub confirms PR CLOSED / MERGED and `mvp/bootstrap` points to the same SHA.
+- Implemented product change: desktop lesson reader uses actual height `calc((100vh - 230px) * 1.2)` (20% below the former 1.5x target); mobile explicitly retains `height:auto`.
+- Playwright regression assertion checks rendered bounding-box and computed height against the 1.2x target.
+- CI caution: PR-head run #250 was still IN PROGRESS at merge time (Python tests, JS syntax and Compose validation had passed; later browser/application checks had not completed). Post-merge push runs #251 (Application Tests) and #10 (Pages workflow) were queued at verification. Do not claim CI or deployment success until those runs complete.
+- PR #13 remains separate and OPEN / UNMERGED. No claim that its distinct changes were included.
