@@ -638,3 +638,13 @@ Stage 01 remains IN_PROGRESS / NOT COMPLETE; Stage 02 remains BLOCKED until all 
 - Post-merge Application Tests run #243 was still IN PROGRESS at this checkpoint; unit tests, JS syntax, Compose and Playwright setup passed, Docker build/start was in progress. Do not claim the post-merge run complete until its final conclusion is confirmed: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50424156574.
 - Direct live URL/browser fetch is inaccessible from this environment. Reader behavior has automated Playwright verification against the static Pages artifact in pre-merge CI #242; no manual live-site browser check is claimed.
 - `main` and Stage 01 status unchanged. No roadmap/stage work performed.
+
+
+## 2026-12-19 — Corrective PR #13: actual AI Academy reader height
+
+- Follow-up diagnosis found PR #12 changed only `max-height`, not the rendered panel height; the earlier Playwright assertion checked the CSS ceiling rather than the actual geometry. This did not guarantee a visible 1.5x panel.
+- Corrected implementation is in PR #13: https://github.com/shubinlabs/ai-mastery-system/pull/13. Branch `fix/academy-reader-panel-actual-height` → `mvp/bootstrap`; head `b89c981be134e5df5c767b142554863718df4722`.
+- `app/static/content-presentation.css` now sets desktop `.lesson-panel-reader` actual `height: calc((100vh - 230px) * 1.5)` and `max-height:none`; narrow mobile rule resets `height:auto` to preserve natural document flow.
+- `tests/static_academy_smoke.mjs` now asserts both `getBoundingClientRect().height` and computed `height` against the expected 1.5x value and reports rendered/computed/expected pixels on failure.
+- PR #13 CI Application tests run #244 is IN PROGRESS: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50425844140. Python tests, JS syntax, Docker Compose validation passed; Playwright browser installation was in progress at last check. Await full suite result.
+- PR #13 is OPEN / UNMERGED. No merge or Pages deployment. `main` and Stage 01 remain unchanged; scope limited to the requested reader-height correction.
