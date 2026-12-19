@@ -113,3 +113,12 @@ Canonical detailed specification: ai-mastery-system:mvp/bootstrap/docs/architect
 - AUDIT-05 evidence review complete but final integrated pass pending; AUDIT-06 preliminary/not passed.
 - PR #8 merged into mvp/bootstrap at 41d041237fca11fe0fbe9c36026a9820b5b3de9c. App CI run 50414425151 still in progress at checkpoint.
 - Stage 01 remains IN_PROGRESS / NOT COMPLETE; Stage 02 BLOCKED until all gates and separate explicit user acceptance.
+
+
+## 2026-12-19 — GAP-031–039 Stage 01 architecture dispositions
+
+Canonical register: ai-mastery-system:mvp/bootstrap/docs/architecture/GAP_DISPOSITION_REGISTER.md.
+
+GAP-031/032 are closed by independent review and approved provenance disposition. GAP-033–039 are closed at Stage 01 architecture-specification scope by PACKAGE_BC_DETAILED_SPECIFICATIONS.md and the supporting API/data/security/operations artifacts. Their implementation follow-ups remain explicit: operation-level OpenAPI and auth/compatibility CI; target Academy schema and user/tenant migration; storage adapter; queue/worker and fault tests; agent sandbox/workload identity; managed secrets/rotation/redaction; resource measurement and restore drill. None of these future capabilities is claimed as delivered.
+
+AUDIT-05/06 and separate final Stage 01 acceptance remain required.
