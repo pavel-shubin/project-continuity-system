@@ -182,3 +182,16 @@ Canonical AMS synchronization checkpoint: main = mvp/bootstrap = cef7bc88a04bc30
 
 AMS PR #9: https://github.com/shubinlabs/ai-mastery-system/pull/9 — MERGED at `e28598489f49b5d9665f83877a0e2834a80878da`.
 Latest `mvp/bootstrap` head: `6f8aeb062eb46ea10bd7296333232266a337c314`. `main` remains at `cef7bc88a04bc3042fb410619ddadc9a2b5677f6` by design.
+
+
+## 2026-12-19 — AMS Stage 01 final acceptance artifacts
+
+| Artifact | Status | Canonical location / evidence |
+|---|---|---|
+| Explicit Stage 01 user acceptance | RECORDED / READ BACK | ai-mastery-system:main/docs/architecture/STAGE_01_USER_DECISION_2026-12-19.md |
+| AC-13 | ACCEPTED | ai-mastery-system:main/docs/architecture/AUDIT_05_ACCEPTANCE_CRITERIA.md |
+| Stage 01 dashboard | COMPLETE — architecture scope | ai-mastery-system:main/docs/architecture/STAGE_01_STATUS.md |
+| Acceptance package | ACCEPTED with limitations | ai-mastery-system:main/docs/architecture/STAGE_01_ACCEPTANCE_PACKAGE.md |
+| AMS acceptance commit | VERIFIED | `3d81778b9cceea4418a14b6bedf9546020ab11e0` |
+
+All four AMS acceptance files were read back after writes. Deferred implementation/operational gates remain mandatory; Stage 02 remains BLOCKED pending separate authorization.
