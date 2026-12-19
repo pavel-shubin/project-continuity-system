@@ -843,3 +843,11 @@ No P-07 gate closed. Stage 3 remains In Progress; physical audit remains NOT PAS
 - Package 5: streaming corpus generation 1.46m rows PASS + artifact read-back/hash verification; ACL/revision correctness 22/22 PASS.
 - Package 2 136/136 synthetic resolver assertions passed on prior exact head; current-head run 50426639694 queued. Mermaid 9/9 passed on earlier exact head; current-head run 50426639740 pending.
 - P07-G04 remains Open pending engine-backed performance test; Package 2's 11 owner contracts and Package 6 legal/data-owner inputs remain; physical audit NOT PASSED.
+
+
+### HLA integrated closure status — latest verified checkpoint (2026-12-19)
+
+- HLA PR #42 head e4414c1a1aa3911f7b46f8e2e44d80e91777107d; Draft/Open/unmerged; 69 ahead / 6 behind main; mergeable=false. No main sync, merge or deployment.
+- Package 5 approved synthetic profile: streaming corpus 1.46m rows PASS (run 50426057069, artifact 17284425060, logical SHA-256 ec74df05b47bf1f2f3b68412dfcfeb32ca857f69ba2786d2247ec3afd7c72461); ACL/revision correctness 22/22 PASS (run 50426314265, artifact 17284315710, corpus SHA-256 c3288afe4eede9c5160a75350f0d02db7a5b7ff8f6728876722fb1c26e733aec).
+- Package 2 run 50426639694 PASS on exact head d8a6eb2368c31acd4cdb921d32c40c048dafc89e: 136/136 assertions, 0 failures; 11 owner-policy rows remain blocked; production adapters 0. Mermaid prior success run 50426314195 on code head 86ce3a5afeb058e503b1e1603fe23565a36f48a8; docs-head run 50426710611 queued.
+- Legal/data-owner blockers remain Deferred/Open. P07-G04 and P07-G09 Open; P07-G10 NOT PASSED; G11 not prepared. Stage 3 In Progress. No production DDL/SQL/migrations, physical acceptance, merge or deployment.
