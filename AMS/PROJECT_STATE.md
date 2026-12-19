@@ -594,3 +594,11 @@ Stage 01 remains IN_PROGRESS / NOT COMPLETE; Stage 02 remains BLOCKED until all 
 - Post-merge Pages workflow run #7: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50421103267 — build job SUCCESS (Pages configuration, Academy data export and artifact upload); deploy job QUEUED at this checkpoint. Do not label deployment complete until deploy job succeeds.
 - Published URL: https://shubinlabs.github.io/ai-mastery-system/. Direct live-page fetch from the current environment was inaccessible; no manual live-reader verification is claimed.
 - PR #11 changes: progress indicator returned to normal document flow; page/modal scroll tracking and saved positions separated; article typography 18.5px desktop / 17px mobile; localized top/bottom Next lesson controls in embedded and fullscreen reader; regression coverage expanded for overlap, typography and navigation.
+
+
+## 2026-12-19 — PR #11 Pages deployment result
+
+- Correction/update to the preceding checkpoint: GitHub Pages workflow run #7 completed SUCCESS on merge commit b23f7c4ca5e0e2caf781198fa10cf44b9facb6c5. Both build and deploy jobs are confirmed SUCCESS.
+- Deployment run: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50421103267. Published site: https://shubinlabs.github.io/ai-mastery-system/.
+- Post-merge Application CI run #241 remains IN PROGRESS. Python unit tests, JS syntax, Compose validation and Playwright installation passed; Docker build/start is now in progress. Health/API/browser/static Academy smoke are not yet confirmed.
+- Direct live URL fetch remains unavailable from this environment; deployment success is confirmed, but direct live-browser reader verification is not.
