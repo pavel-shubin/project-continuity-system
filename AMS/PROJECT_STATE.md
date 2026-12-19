@@ -720,3 +720,16 @@ Stage 01 remains IN_PROGRESS / NOT COMPLETE; Stage 02 remains BLOCKED until all 
 - PR CI run #253 SUCCESS (Python unit tests, JS syntax, Compose, app/API/browser/static Academy smoke tests): https://github.com/shubinlabs/ai-mastery-system/actions/runs/50431255066
 - Post-merge Application Tests run #256 SUCCESS: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50431426728
 - GitHub Pages deploy run #11 SUCCESS; published URL reported by deployment: https://shubinlabs.github.io/ai-mastery-system/ (run https://github.com/shubinlabs/ai-mastery-system/actions/runs/50431426657).
+
+
+## 2026-12-19 — AI definition correction in the first Foundations lesson (AMS PR #17)
+
+| Artifact | Status | Evidence / notes |
+|---|---|---|
+| English first-lesson definition | MERGED | `ai-mastery-system:app/main.py`; defines AI as a computer-science field focused on methods for systems performing tasks involving intelligent information processing. |
+| Russian first-lesson definition | MERGED | `ai-mastery-system:app/academy_content.py`; aligned with English and includes recognition, interpretation, prediction, reasoning, planning and decision-making. |
+| Methodological clarification | MERGED | Explicitly allows predefined rules, learned models, other computational methods and combinations; does not imply every AI system must learn or imitate human cognition. |
+| PR #17 | MERGED | https://github.com/shubinlabs/ai-mastery-system/pull/17 |
+| Merge commit | VERIFIED | `1fc505a7ba3340b75a92807709cce9c92aa83fb1` on `mvp/bootstrap`. |
+| Post-merge Application Tests | IN PROGRESS at update | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50432156841 |
+| GitHub Pages deployment | QUEUED at update | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50432156907 |
