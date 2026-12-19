@@ -510,3 +510,11 @@ Stage 01 remains IN_PROGRESS / NOT COMPLETE; Stage 02 remains BLOCKED until all 
 - AMS `main` Stage 01 dashboard and acceptance package final commit: `36c2cf18201d699352afeeda48ca8c7389c4ba60`.
 - Dashboard header and AC-13 row now consistently show COMPLETE / ACCEPTED; no active pending-acceptance state remains.
 - Stage 01 is COMPLETE at architecture scope; Stage 02 remains BLOCKED pending separate explicit authorization. Deferred gates remain mandatory and unwaived.
+
+## 2026-12-19 — AI Academy Continue learning navigation improvement
+
+- Implemented in AMS PR #10: https://github.com/shubinlabs/ai-mastery-system/pull/10.
+- Clicking `Continue learning` now smoothly scrolls to the selected course's module content after the lesson list and current lesson are ready. Existing selection of the first incomplete lesson (or first lesson) is preserved. Background course refreshes do not trigger unsolicited scrolling.
+- Added a Playwright assertion in `tests/static_academy_smoke.mjs` verifying that the module content enters the viewport after clicking `Continue learning`.
+- Branch: `fix/academy-continue-learning-scroll`; latest head `e461d73c5a66089622a4a996923300a1ff791b1e`; base `mvp/bootstrap` at `6f8aeb062eb46ea10bd7296333232266a337c314`.
+- Application CI run `50418037524` is pending/in progress at this checkpoint. PR is open and unmerged; no Pages deployment has been initiated. Await user acceptance before merge.
