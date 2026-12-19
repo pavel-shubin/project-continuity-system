@@ -400,3 +400,13 @@ Current dispositions:
 - Post-merge Application CI run `50418684459` and Pages deployment run `50418684472` are IN_PROGRESS on the merge commit at this handoff. Poll both before claiming final completion.
 - After deployment succeeds, verify the Pages URL `https://shubinlabs.github.io/ai-mastery-system/` and the Continue learning behavior. If direct live-site inspection is blocked, report the limitation and rely only on the exact merge-commit artifact Playwright result plus deployment status.
 - `main` is not to be synchronized as part of this task. Stage 01 remains COMPLETE at architecture scope; Stage 02 remains BLOCKED pending separate authorization.
+
+
+## 2026-12-19 — Handoff after PR #10 Pages deployment
+
+- PR #10 merged into `mvp/bootstrap` at `bdbb85d90fc96b5222e834e18a7a96bf58ad53fd`.
+- Pages deployment run `50418684472` completed SUCCESS; both build and deploy jobs passed. Published URL: https://shubinlabs.github.io/ai-mastery-system/.
+- Direct live-site fetch was not available from this environment, so no direct human-browser inspection is claimed.
+- Pre-merge Application CI run `50418037524` passed, including the static Academy Playwright assertion for Continue learning scroll-to-module on the exact content tree later merged.
+- Post-merge Application CI run `50418684459` was still IN_PROGRESS at the last poll. Python tests, JS syntax, Compose validation and browser installation passed; Docker build/start and later smoke tests were still pending/in progress. Poll to completion before claiming full post-merge CI.
+- PCS four-file read-back was completed after recording merge/deployment evidence. `main` remains unchanged. Stage 01 remains COMPLETE at architecture scope; Stage 02 BLOCKED pending separate authorization.
