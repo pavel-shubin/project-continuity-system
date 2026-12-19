@@ -489,3 +489,14 @@ Current dispositions:
 - PR #12: https://github.com/shubinlabs/ai-mastery-system/pull/12; branch `fix/academy-reader-panel-height`; base `mvp/bootstrap`; head `0362cbf4d40081bcb8435fc5c251c365e13c655a`. PR remains OPEN / UNMERGED.
 - Application Tests run #242: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50423773555 — IN PROGRESS at last check; dependency installation completed, subsequent checks not yet evidenced.
 - Do not merge or deploy without explicit user acceptance. `main` unchanged; Stage 01 remains COMPLETE. Keep work limited to requested AI Academy UI fix.
+
+
+## 2026-12-19 — PR #12 merge and Pages deployment
+
+- User explicitly authorized merge after successful CI. PR #12 was merged into `mvp/bootstrap`: https://github.com/shubinlabs/ai-mastery-system/pull/12.
+- Merge commit `f32947f0e1c9bc93a5ca0f79971f06f4d526fce7`; GitHub confirms merged=true.
+- PR-head Application Tests run #242 completed SUCCESS, including the static Academy Playwright smoke with the new 1.5x reader height assertion: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50423773555.
+- Pages deployment workflow #8 completed SUCCESS (build + deploy): https://github.com/shubinlabs/ai-mastery-system/actions/runs/50424156532. Site: https://shubinlabs.github.io/ai-mastery-system/.
+- Post-merge Application Tests run #243 was still IN PROGRESS at last check; unit tests, JS syntax, Compose and Playwright installation passed, Docker build/start was underway: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50424156574. Check final conclusion if continuing.
+- Live external site fetch/browser check unavailable from current environment. Automated reader behavior is verified by PR-head CI #242 against the generated static Pages artifact; don't claim manual live-site browser verification.
+- Keep scope to requested AI Academy UI fixes. Stage 01 remains COMPLETE; no roadmap/stage activity; `main` unchanged.
