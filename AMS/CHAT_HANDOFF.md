@@ -350,3 +350,14 @@ Current dispositions:
 - Static browser smoke verified five courses, A2 Stack A/B and AB mode, lesson reader, bilingual switch, image assets and local progress persistence. Direct live-site fetch from this execution environment was blocked by DNS/network access; state this limitation if asked whether a human browser visit was performed.
 - Static site stores progress in browser localStorage; no cross-device sync. Prompt Lab is local-only; local Docker remains API-backed.
 - Task completion does not change overall Stage 01: it remains IN_PROGRESS / NOT COMPLETE pending explicit final user acceptance. Stage 02 remains BLOCKED.
+
+
+## 2026-12-19 — Handoff after explicit AMS Stage 01 acceptance
+
+- Stage 01 — Architecture 1.0.0: COMPLETE at architecture scope, with documented limitations/provenance caveats/deferred implementation gates retained.
+- AC-13: ACCEPTED by explicit user decision; canonical decision record and audit/status/package updates were committed to AMS `main` at `3d81778b9cceea4418a14b6bedf9546020ab11e0` and read back.
+- PCS state records updated and must be read back before claiming full continuity synchronization.
+- Stage 02 remains BLOCKED until separate explicit user authorization. Do not start it automatically.
+- No deferred implementation/operational gate is waived. Keep local-first/single-user/localhost-only restrictions; no external/LAN/cloud exposure, multi-user onboarding or agent execution.
+- Branches: AMS `main` = `3d81778b9cceea4418a14b6bedf9546020ab11e0`; `mvp/bootstrap` = `6f8aeb062eb46ea10bd7296333232266a337c314`. Do not fast-forward/synchronize these as part of this handoff because the working branch contains the separate PR #9 integration.
+- PR #9 is already MERGED into `mvp/bootstrap` (merge `e28598489f49b5d9665f83877a0e2834a80878da`) per GitHub state at acceptance time; no merge action was performed in this acceptance task.
