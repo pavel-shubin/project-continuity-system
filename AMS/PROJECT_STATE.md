@@ -478,3 +478,13 @@ Stage 01 remains IN_PROGRESS / NOT COMPLETE; Stage 02 remains BLOCKED until all 
 - Direct external HTTP inspection from this execution environment was unavailable (DNS resolution failure / web fetch inaccessible). Therefore live-site browser verification is not claimed from this session; the equivalent built artifact was verified by the passing Playwright static Pages smoke in CI, and GitHub reports the Pages deployment SUCCESS.
 - Static Pages behavior: Academy content is bundled as JSON and served without FastAPI; web progress is browser-local (localStorage), not cross-device sync. Prompt Lab remains local-only. Local Docker continues to use FastAPI/PostgreSQL.
 - This task's publication is DONE. Overall Stage 01 remains IN_PROGRESS / NOT COMPLETE pending separate explicit user acceptance; Stage 02 remains BLOCKED.
+
+
+## 2026-12-19 — AMS Stage 01 final acceptance recorded
+
+- User explicitly and finally accepted AMS Stage 01 — Architecture 1.0.0, including all documented limitations, reconstructed-provenance caveats, and deferred implementation/operational gates.
+- AC-13: ACCEPTED. AMS canonical acceptance records are on `main` at commit `3d81778b9cceea4418a14b6bedf9546020ab11e0`: `STAGE_01_STATUS.md`, `AUDIT_05_ACCEPTANCE_CRITERIA.md`, `STAGE_01_USER_DECISION_2026-12-19.md` and `STAGE_01_ACCEPTANCE_PACKAGE.md`.
+- All four GitHub records were fetched/read back after writes. Stage 01 is COMPLETE at architecture scope only; deferred runtime/operational gates remain mandatory and are not waived.
+- Stage 02 remains BLOCKED pending separate explicit user authorization. Current MVP remains single-user/local-first/localhost-only; no external/LAN/cloud exposure, multi-user onboarding or agent execution is authorized.
+- AMS `main` is at `3d81778b9cceea4418a14b6bedf9546020ab11e0`; `mvp/bootstrap` remains at `6f8aeb062eb46ea10bd7296333232266a337c314`. They were not synchronized in this action because doing so would bring the separate PR #9 branch work into `main`.
+- PR #9 was already merged into `mvp/bootstrap` at `e28598489f49b5d9665f83877a0e2834a80878da` when checked. This acceptance action did not merge PR #9 or alter its state.
