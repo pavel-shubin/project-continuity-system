@@ -961,3 +961,24 @@ No P-07 gate closed. Stage 3 remains In Progress; physical audit remains NOT PAS
 ### Package 5 refinement run 005 — verified
 
 Run [50435895365](https://github.com/shubinlabs/human-life-architecture/actions/runs/50435895365) passed on benchmark commit `96da374ec2ad86cb9a60b1196e73f885e2360907`; both disposable engines initialized and the benchmark JSON artifact was uploaded and verified: [artifact 17288616592](https://github.com/shubinlabs/human-life-architecture/actions/runs/50435895365/artifacts/17288616592), SHA-256 `3b4c7ec04a2695e0fac6d8425956bbedb71f87b1a5d1ccd0a8cdaed30c252f07`. The approved 5 cold / 5 warm, 100 sustained / 500 burst profile completed with 3,000/3,000 concurrency requests successful and zero recorded request errors. Results and methodological limits are in `P07_WORKLOAD_ACL_BENCHMARK_PROTOCOL.md`. Persistent OpenSearch HTTP connections with one stale-socket retry replaced the earlier urllib query path; per-worker PostgreSQL connections are reused. Driver/protocol differences and lack of host page-cache control remain limitations. P07-G04 remains OPEN; no engine selected, merge, main sync, production schema or deployment.
+
+## P-07 Package 5 — instrumented benchmark rerun (2026-12-19)
+
+**Done:** harness now establishes one eager persistent client connection per worker for both engines, separates connection setup from query execution, and records attempts/successes/reconnects/retries/timeouts/connection errors. Removed duplicate main() invocation. The approved 5 cold / 5 warm, 100 sustained / 500 burst profile was rerun successfully.
+
+**Evidence:** [GitHub Actions run 50518311629](https://github.com/shubinlabs/human-life-architecture/actions/runs/50518311629), SUCCESS, exact harness head `6d793e824d99977873deda9bd997490528268268`; artifact [17321039996](https://github.com/shubinlabs/human-life-architecture/actions/runs/50518311629/artifacts/17321039996), ZIP SHA-256 `0fdd529b09ee67697d2fa87884f633817968383471b874f9206b7db3ca6c6a60`, JSON SHA-256 `1b9dba4c6d46b1af56dbd6369941d09f0b45b346ebd3b262b7d276fa0e615fb6`.
+
+**Measured:**
+- 100k documents indexed in each engine; six en/ru/de cases returned 20 eligible hits per engine; 0 observed public/current/Published leaks; 3,000/3,000 concurrent requests succeeded.
+- Connection counters: PostgreSQL 607 attempts / 607 successful / 6 reconnects / 0 retries / 0 timeouts / 0 connection errors; OpenSearch 606 / 606 / 5 / 0 / 0 / 0.
+- Connection setup p50/p95/p99 ms: PostgreSQL 31.491/52.901/61.105; OpenSearch 0.326/1.107/1.887. Query timings exclude setup.
+- Cold p50/p95/p99 ms: PostgreSQL 1.818/2.968/3.026; OpenSearch 9.027/32.939/35.650.
+- Warm 500-request p50/p95/p99 ms: PostgreSQL 1.008/1.206/1.643; OpenSearch 4.081/6.675/8.100.
+- Sustained 100×10: PostgreSQL 1,474.07 req/s (35.530/79.982/99.052 ms); OpenSearch 891.34 req/s (88.756/184.696/242.476 ms).
+- Burst 500×1: PostgreSQL 294.59 req/s (312.677/491.434/517.317 ms); OpenSearch 719.52 req/s (319.821/408.948/436.735 ms).
+
+**Related checks:** Package 2 run 50518311643 SUCCESS; synthetic growth-profile run 50518311679 SUCCESS; Mermaid run 50518311678 SUCCESS.
+
+**Decision / boundary:** PostgreSQL FTS and OpenSearch remain benchmark candidates only; no engine selected. Driver/protocol differences remain, including PostgreSQL session authentication versus OpenSearch TCP connection setup. Host page cache not purged; corpus is 100k synthetic search-only documents; no relevance judgments, Russian morphology, production ACL/revocation, integrated full growth corpus or numeric SLO. P07-G04 remains OPEN; P07-G10 NOT PASSED; no production schema/migrations or physical-model acceptance. PR #42 remains Draft/Open/unmerged; no main sync, merge or deployment.
+
+**Next:** improve equivalence of connection/session setup semantics if needed; add relevance and Russian morphology, integrated growth corpus, production ACL/revocation correctness, page-cache controls and owner-approved numeric thresholds before reconsidering G04.
