@@ -770,3 +770,12 @@ No P-07 gate closed. Stage 3 remains In Progress; physical audit remains NOT PAS
 - HLA P-07 register 0.6.13; unified package 0.1.9; audit 1.11.11 NOT PASSED; review 1.2.35 NOT PASSED; project state 1.1.82. P07-G10 NOT PASSED; G11 not prepared.
 - Mermaid validation run 50424476659 completed/success on the same head; ER view coverage, fenced Mermaid rendering and SVG artifact upload passed.
 - PR #29 remains Open/unmerged. No main merge, external outreach, production DDL/ORM/migrations/provisioning, physical-model acceptance or deployment is authorized.
+
+
+### HLA integrated P-07 owner decision checkpoint — 2026-12-19
+
+- Scale selected by owner: growing public platform. Legal determinations are deferred as blockers; independent technical work continues.
+- HLA PR #42 now includes `P07_OWNER_DECISION_BATCH_002.md` v0.1.0: 11 typed-reference owner-contract questions with recommended defaults, a proposed (not approved) growth benchmark profile, and Package 6 legal/data-owner blocker register with safe independent technical work.
+- PR #42 head: `26d316c8bbac9d901ee323283473820c4add3e2e`; open draft, unmerged. File read-back verified. No CI runs were returned for this docs-only head; earlier CI remains evidence for the earlier exact head only.
+- Current disposition unchanged: Stage 3 In Progress; physical audit NOT PASSED; no physical-model acceptance or production DDL/SQL/migrations; no main merge/deployment. PR #29 stays open/unmerged.
+- Immediate owner decision pending: approve or amend proposed synthetic workload profile; module owners must still provide the 11 Package 2 contracts, and Package 6 remains blocked pending data-owner facts and qualified legal review.
