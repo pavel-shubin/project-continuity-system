@@ -921,3 +921,39 @@ The branch updates current audit/report references and summary counts only. Bran
 - The commit-specific workflow-run lookup returned no push run at the time of this update. Therefore the YAML correction is committed, but a new artifact with the corrected name has not yet been verified. The previously verified run 50519257528 and artifact 17322805513 remain the evidence for the benchmark metrics.
 - Next: trigger/observe the workflow for this commit and verify the uploaded artifact name is `p07-search-engine-benchmark-007`; no need to change benchmark profile or reinterpret prior metrics.
 - P07-G04 remains OPEN; P07-G10 NOT PASSED. No merge, deployment, engine selection, production DDL or migration.
+
+
+## P-07 — artifact 007 label fix verified; Integrated Closure Package approved
+
+### Done
+- Owner-approved workflow-only commit `860be755d8d4b588a2cd9e79c08e4d8f7de933d7` changed only the upload artifact name from `p07-search-engine-benchmark-005` to `p07-search-engine-benchmark-007`; approved workload profile and benchmark harness were not changed.
+- Run [50520131702](https://github.com/shubinlabs/human-life-architecture/actions/runs/50520131702) completed SUCCESS. Benchmark job, benchmark execution, artifact upload and container shutdown all passed.
+- Artifact [p07-search-engine-benchmark-007 / 17321914164](https://github.com/shubinlabs/human-life-architecture/actions/runs/50520131702/artifacts/17321914164) downloaded and inspected. ZIP SHA-256 `7a9c84bfa1780931722369166cd1f03d179474214c5d29671fa4bfb87d4a3739`; contained JSON `p07-search-benchmark-result.json`, run label `P07-SEARCH-ENGINE-BENCHMARK-007`, status PASS; JSON SHA-256 `148b7d0225b1ea2b09334a592ab78c1bdde7ee429fa7d57d9e321566af949c56`.
+- Profile read-back: 100k synthetic documents per engine; 5 cold repeats; 5 warm repeats / 500 requests per engine; sustained 100×10; burst 500×1; six en/ru/de query cases. Both engines indexed 100k; all six queries returned 20 hits per engine; zero observed returned-result ACL leakage; stable document counts; 3,000/3,000 concurrency requests succeeded with zero errors.
+- New independent repeat-run results are recorded in the HLA benchmark protocol. Do not merge/average the new run with the earlier run without a defined statistical method.
+
+### Current repeat-run metrics
+- Cold p50/p95/p99 ms: PostgreSQL 1.880/2.803/2.934; OpenSearch 9.417/35.394/38.200.
+- Warm 500-request p50/p95/p99 ms: PostgreSQL 1.013/1.549/1.632; OpenSearch 3.981/6.696/9.084.
+- Sustained 100×10: PostgreSQL 1,397.47 req/s (29.000/96.153/120.718 ms); OpenSearch 890.98 req/s (80.561/165.410/217.167 ms).
+- Burst 500×1: PostgreSQL 284.82 req/s (319.668/498.092/517.765 ms); OpenSearch 492.50 req/s (290.016/390.690/414.100 ms).
+- TCP p50/p95/p99 ms: PostgreSQL 0.631/9.064/13.621; OpenSearch 0.589/2.788/4.494. Protocol readiness p50/p95/p99 ms: PostgreSQL 38.237/65.417/73.013; OpenSearch 4.261/13.777/17.036. Readiness operations are protocol-specific and not directly equivalent.
+
+### Approved decision
+- Owner approved **P-07 Integrated Closure Package — hybrid-priority mode**. Compare three alternatives: PostgreSQL FTS as primary search; OpenSearch as primary search; hybrid with PostgreSQL as source of truth and OpenSearch as a derived search projection. Hybrid is the leading hypothesis, not a predetermined final engine decision.
+- Package work is authorized only after verification of run 50520131702 and artifact 007; that prerequisite is now satisfied.
+- Package scope: benchmark integrity; representative HLA workload; ACL and consistency correctness; three-way architecture comparison; integrated evidence/closure matrix and ADR.
+
+### Files / commits
+- HLA workflow commit: `860be755d8d4b588a2cd9e79c08e4d8f7de933d7`.
+- HLA benchmark protocol: `docs/data-model/P07_WORKLOAD_ACL_BENCHMARK_PROTOCOL.md` — append the run 50520131702 evidence and approved hybrid-priority package decision.
+- PCS branch: `chat-fixes/hla-mvp-first-internal-audit-2026-12-19`.
+
+### Open issues and boundaries
+- P07-G04 remains OPEN; P07-G10 remains NOT PASSED.
+- PR #42 remains Draft/Open/unmerged. No merge, main synchronization or deployment.
+- No final search-engine selection, production DDL/migrations or physical-model acceptance.
+- Synthetic search-only corpus, no production ACL adapter/revocation propagation, no Russian morphology/relevance judgments, no integrated entity/relation/revision/actor load, no numeric SLO.
+
+### Next step
+- Start Package P07-A (benchmark integrity) by reconciling both successful revision-007 executions as independent samples, validating protocol-specific connection readiness semantics, and documenting environment/variance limitations. Then define the representative integrated workload and ACL/consistency test design before running new measurements.
