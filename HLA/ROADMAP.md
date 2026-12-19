@@ -687,3 +687,8 @@ No P-07 gate closed. Stage 3 remains In Progress; physical audit remains NOT PAS
 - Added common response schema, APPROVE/AMEND/REJECT/DEFER/UNKNOWN dispositions, evidence requirements and explicit authority boundaries. The document is a consultation package only; no requests were sent and no owner/legal decisions were made.
 - No P-07 gate closed. Stage 3 remains In Progress; physical audit NOT PASSED; no production SQL/DDL/ORM/migrations/provisioning. PR #29 was not changed and remains separate.
 - Exact-head workflow lookup returned no PR-event runs; push-event lookup: no runs returned. Treat CI as not evidenced unless a matching run is later found.
+
+
+### CI status correction — HLA PR #34 exact head
+- Follow-up GitHub Actions lookup found Mermaid workflow run `50415640306` for exact head `42a9bad096a1bb0ebee52b32758f6f38535ea85a`, URL https://github.com/shubinlabs/human-life-architecture/actions/runs/50415640306.
+- At the latest check, run status remained `in_progress`; Mermaid installation and ER view coverage validation steps had succeeded, while rendering all fenced Mermaid blocks was still running. No terminal conclusion is claimed. The earlier “no runs returned” note reflects the initial lookup before the workflow appeared and is superseded by this correction.
