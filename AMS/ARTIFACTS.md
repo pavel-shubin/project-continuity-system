@@ -217,3 +217,12 @@ All four AMS acceptance files were read back after writes. Deferred implementati
 - AMS `main` Stage 01 dashboard and acceptance package final commit: `36c2cf18201d699352afeeda48ca8c7389c4ba60`.
 - Dashboard header and AC-13 row now consistently show COMPLETE / ACCEPTED; no active pending-acceptance state remains.
 - Stage 01 is COMPLETE at architecture scope; Stage 02 remains BLOCKED pending separate explicit authorization. Deferred gates remain mandatory and unwaived.
+
+## 2026-12-19 — Continue learning scroll change
+
+| Artifact | Status | Location | Notes |
+|---|---|---|---|
+| Continue learning scroll behavior | PR OPEN | ai-mastery-system:app/static/index.html | Smoothly scrolls to the course module content after rendering; does not auto-scroll on background refresh. |
+| Navigation regression test | CI PENDING | ai-mastery-system:tests/static_academy_smoke.mjs | Playwright verifies module content is in the viewport after Continue learning. |
+
+PR #10: https://github.com/shubinlabs/ai-mastery-system/pull/10. Branch head `e461d73c5a66089622a4a996923300a1ff791b1e`; base `mvp/bootstrap`. Application CI run: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50418037524. Await user acceptance; not merged/deployed.
