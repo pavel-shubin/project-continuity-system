@@ -313,3 +313,8 @@ Pre-merge Application CI run `50418037524` completed SUCCESS on PR head `e461d73
 | Pages build/artifact | SUCCESS | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50421103267 (run #7 build job) |
 | Pages deployment job | QUEUED at checkpoint | Same run #7; do not claim deploy success until final job conclusion |
 | Live reader check | NOT VERIFIED | https://shubinlabs.github.io/ai-mastery-system/ inaccessible from current environment |
+
+
+| GitHub Pages deployment | SUCCESS | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50421103267 | Both build and deploy jobs succeeded on merge commit b23f7c4ca5e0e2caf781198fa10cf44b9facb6c5. Published URL: https://shubinlabs.github.io/ai-mastery-system/ |
+| Post-merge Application CI | IN PROGRESS | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50421103218 | Python, JS syntax, Compose and Playwright setup passed; Docker build/start in progress. Health/API/browser/static Academy smoke not yet confirmed. |
+| Direct live reader verification | NOT VERIFIED | https://shubinlabs.github.io/ai-mastery-system/ | Live URL fetch inaccessible from current environment; deployment workflow success is confirmed separately. |
