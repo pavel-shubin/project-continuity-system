@@ -328,3 +328,14 @@ Current dispositions:
 - New verification: `tests/test_static_academy_export.py` and `tests/static_academy_smoke.mjs`; CI builds a static artifact and runs Playwright against it. No PR CI run/result observed yet; GitHub Actions push checks should run after merge to `mvp/bootstrap`.
 - PR is open and mergeable; wait for explicit user merge authorization. After merge, inspect application CI and Pages deployment, verify deployed Academy course/lesson loading and browser progress, then update/read back PCS.
 - Do not change AMS `main` or claim deployment success before the actual merge and Pages workflow evidence.
+
+
+## 2026-12-19 — Latest canonical-head CI completion
+
+- Application tests run 50415350679 completed SUCCESS on exact canonical AMS commit cef7bc88a04bc3042fb410619ddadc9a2b5677f6. All steps passed: Python unit tests, JS syntax, Docker Compose config, Playwright Chromium install, Docker build/start, app/DB health, API/curriculum smoke, browser interaction smoke and non-destructive cleanup.
+- GitHub Pages deployment run 50414425203 SUCCESS.
+- main and mvp/bootstrap remain identical at cef7bc88a04bc3042fb410619ddadc9a2b5677f6.
+- AMS Issues #3–#7 are CLOSED; no open PRs remain.
+- AUDIT-03.5 PASS WITH LIMITATIONS; AUDIT-04 PASS WITH OPEN FINDINGS; AUDIT-05 PASS WITH LIMITATIONS; AUDIT-06 PASS WITH LIMITATIONS.
+- GAP-031–039 closed at Stage 01 architecture scope; implementation/operational follow-ups remain explicit.
+- AC-01 PASS; AC-02–AC-12 PASS WITH LIMITATIONS; AC-13 PENDING explicit user acceptance. Stage 01 remains IN_PROGRESS / NOT COMPLETE; Stage 02 remains BLOCKED.
