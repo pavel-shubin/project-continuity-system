@@ -479,3 +479,13 @@ Current dispositions:
 - Post-merge Application CI run #241 is now fully completed SUCCESS: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50421103218. All app/API/browser/static Academy smoke steps and cleanup passed.
 - Pages workflow #7 also completed SUCCESS for build and deploy: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50421103267.
 - PR #11 is merged into mvp/bootstrap at b23f7c4ca5e0e2caf781198fa10cf44b9facb6c5. Automated static reader browser verification passed. Direct live-site browser check remains unavailable from this environment.
+
+
+## 2026-12-19 — Handoff: AI Academy reader panel height PR #12
+
+- Current scoped change: increase the inline right-hand lesson reader panel max-height by 50%; mobile layout override remains unchanged.
+- CSS: `app/static/content-presentation.css`, rule `.lesson-panel-reader` now calculates `max-height: calc((100vh - 230px) * 1.5)`.
+- Added browser regression assertion to `tests/static_academy_smoke.mjs` for the exact 1.5x viewport-based max-height.
+- PR #12: https://github.com/shubinlabs/ai-mastery-system/pull/12; branch `fix/academy-reader-panel-height`; base `mvp/bootstrap`; head `0362cbf4d40081bcb8435fc5c251c365e13c655a`. PR remains OPEN / UNMERGED.
+- Application Tests run #242: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50423773555 — IN PROGRESS at last check; dependency installation completed, subsequent checks not yet evidenced.
+- Do not merge or deploy without explicit user acceptance. `main` unchanged; Stage 01 remains COMPLETE. Keep work limited to requested AI Academy UI fix.
