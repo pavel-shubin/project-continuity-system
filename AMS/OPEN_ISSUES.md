@@ -242,3 +242,21 @@ AUDIT-05: criterion evidence review complete, final integrated review pending; A
 - AMS Issue #7 MVP quality remains OPEN until current-head CI and remaining UI acceptance limitations are reconciled.
 - AMS PR #8 merged into mvp/bootstrap at 41d041237fca11fe0fbe9c36026a9820b5b3de9c; homepage service navigation is implemented; run 50414425151 is still running.
 - Stage 01 remains IN_PROGRESS / NOT COMPLETE; Stage 02 remains BLOCKED pending all gates and separate explicit user acceptance.
+
+
+## 2026-12-19 — Superseding Stage 01 gap disposition register
+
+Canonical register: ai-mastery-system:mvp/bootstrap/docs/architecture/GAP_DISPOSITION_REGISTER.md.
+
+The following supersedes earlier entries that described GAP-033–039 as open architecture-definition work:
+- GAP-031 CLOSED — independent traceability review.
+- GAP-032 CLOSED — user-approved reconstructed provenance disposition.
+- GAP-033 CLOSED AT STAGE 01 ARCHITECTURE SCOPE — API contracts specified; per-operation schemas/auth tests deferred.
+- GAP-034 CLOSED AT STAGE 01 ARCHITECTURE SCOPE — ownership/classification/migration boundary specified; target physical schema and multi-user migration deferred.
+- GAP-035 CLOSED AT STAGE 01 ARCHITECTURE SCOPE — storage protocol specified; adapter and runtime tests deferred.
+- GAP-036 CLOSED AT STAGE 01 ARCHITECTURE SCOPE — job/event reliability protocol specified; worker and fault tests deferred.
+- GAP-037 CLOSED AT STAGE 01 ARCHITECTURE SCOPE — agent security specification and tests defined; sandbox runtime deferred.
+- GAP-038 CLOSED AT STAGE 01 ARCHITECTURE SCOPE — secrets lifecycle specified; managed secret service/drills deferred.
+- GAP-039 CLOSED AT STAGE 01 ARCHITECTURE SCOPE — profile/operations/backup-restore baseline specified; resource measurements and restore drill deferred.
+
+These are architecture-scope closures only. Delivery/operational follow-ups remain mandatory before enabling the respective capabilities. AUDIT-05/06 and final Stage 01 acceptance remain pending. Stage 02 remains blocked.
