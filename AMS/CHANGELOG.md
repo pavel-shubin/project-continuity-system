@@ -339,3 +339,12 @@
 - Added static Academy Playwright assertion for viewport positioning.
 - PR #10 opened against `mvp/bootstrap`: https://github.com/shubinlabs/ai-mastery-system/pull/10. Branch head `e461d73c5a66089622a4a996923300a1ff791b1e`.
 - CI run `50418037524` was pending/in progress at checkpoint; change not yet merged or deployed.
+
+
+## 2026-12-19 — Continue learning scroll-to-module merged
+
+- Merged PR #10 into `mvp/bootstrap`: https://github.com/shubinlabs/ai-mastery-system/pull/10.
+- Merge commit: `bdbb85d90fc96b5222e834e18a7a96bf58ad53fd`.
+- Pre-merge Application CI run `50418037524` SUCCESS, including the static Academy Playwright scroll-to-module regression assertion.
+- Post-merge Application CI `50418684459` and GitHub Pages deployment `50418684472` started on the merge commit and were still IN_PROGRESS at this checkpoint; final outcomes to be appended after verification.
+- The change preserves first-incomplete-lesson selection and suppresses unsolicited scroll on background course refresh.
