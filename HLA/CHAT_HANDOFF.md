@@ -623,3 +623,12 @@ The branch updates current audit/report references and summary counts only. Bran
 - HLA decision batch, workload protocol, Evidence Gate Register and PROJECT_STATE were read back; run 50426057069 PASS and artifact 17284425060 independently verified (1,460,000 rows, logical SHA-256 `ec74df05b47bf1f2f3b68412dfcfeb32ca857f69ba2786d2247ec3afd7c72461`).
 - Latest-head CI run 50426086591 Mermaid is in progress and Package 2 run 50426086545 is queued at time of this checkpoint; no final outcomes claimed yet.
 - Stage 3 remains In Progress; P07-G04 Open; P07-G10 NOT PASSED; Package 2 owner contracts and Package 6 legal/data-owner blockers remain. No DDL, physical acceptance, merge or deployment.
+
+
+### HLA Package 5 correctness run 002 — 2026-12-19
+
+- Additional growth-profile workflow [50426314265](https://github.com/shubinlabs/human-life-architecture/actions/runs/50426314265) completed/success on HLA commit `86ce3a5afeb058e503b1e1603fe23565a36f48a8`: 100k entities, 1m relations, 250k revisions, 100k docs, 10k users; 22/22 assertions passed. Checks include exact revision count, revision→entity reference validity, positive revision numbering/locales, public visibility/lifecycle predicate and protected-access fail-closed oracle. Corpus SHA-256 `c3288afe4eede9c5160a75350f0d02db7a5b7ff8f6728876722fb1c26e733aec`.
+- This in-memory correctness run is separate from the streaming corpus artifact (run 50426057069, artifact 17284425060), whose 1,460,000 rows and logical SHA-256 were independently read back and verified. Neither is an engine-backed performance benchmark.
+- Package 2 run 50426314239 also passed on the same HLA commit; latest Mermaid run 50426314195 is in progress at this note.
+- HLA PR #42 remains Draft/Open/unmerged; latest observed head `86ce3a5afeb058e503b1e1603fe23565a36f48a8`; six commits behind main and mergeable=false. No main update or merge.
+- P07-G04 remains Open; Package 2's 11 owner contracts and Package 6 legal/data-owner blockers remain. Physical audit NOT PASSED; Stage 3 In Progress.
