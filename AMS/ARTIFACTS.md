@@ -275,3 +275,14 @@ Pre-merge Application CI run `50418037524` completed SUCCESS on PR head `e461d73
 | Regression tests | UPDATED | ai-mastery-system:tests/static_academy_smoke.mjs; tests/test_content_presentation.py | Checks non-overlap, typography, navigation and non-sticky progress CSS. |
 | PR #11 | OPEN / UNMERGED | https://github.com/shubinlabs/ai-mastery-system/pull/11 | Latest head `6052135a977dfeff263269c5d52c5c7fc5a984e6`; base `mvp/bootstrap`. |
 | Latest-head Application CI | IN PROGRESS | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50419743972 | Older attempts failed on obsolete test expectations; corrections included in latest head. |
+
+
+## 2026-12-19 — PR #11 corrected browser regression test
+
+| Artifact | Status | Location | Notes |
+|---|---|---|---|
+| Browser reader navigation regression | UPDATED | ai-mastery-system:tests/browser_smoke.mjs | Uses `Next lesson` / `Previous lesson` accessible labels matching the current reader UI. |
+| Test correction commit | COMMITTED | `c928c22d4a5a657b5befb8b464c9e62605dd0f19` | Branch `fix/academy-reader-progress-navigation`. |
+| Previous Application CI | FAILED | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50419743972 | Browser smoke expected obsolete `Next article`; earlier checks and API smoke passed; static Pages browser steps skipped. |
+| Corrected-head Application CI | IN PROGRESS | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50420126536 | Python, JS syntax, Compose and Playwright install passed; Docker build/start in progress. Await full success before merge. |
+| PR #11 | OPEN / UNMERGED | https://github.com/shubinlabs/ai-mastery-system/pull/11 | User authorized merge into `mvp/bootstrap` only after successful CI. No deployment yet. |
