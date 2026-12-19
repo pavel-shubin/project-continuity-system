@@ -383,3 +383,18 @@ Pre-merge Application CI run `50418037524` completed SUCCESS on PR head `e461d73
 | PR #15 | OPEN / DRAFT / UNMERGED | https://github.com/shubinlabs/ai-mastery-system/pull/15 | Branch `fix/academy-reader-panel-height-20-percent`; latest head `c44d5ee2abadcbf95cdb742c1c883a3c7f7a51ad`. |
 | Application Tests run #250 | QUEUED / PENDING | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50430166669 | Targets latest PR head; await completion. |
 | Merge / Pages deployment | NOT PERFORMED | — | Await user acceptance and explicit authorization. |
+
+
+### PR #15 — merged reader-height correction
+
+| Artifact | Final status | Evidence |
+|---|---|---|
+| Desktop lesson reader height | MERGED | `app/static/content-presentation.css`: explicit `calc((100vh - 230px) * 1.2)`, 20% below 1.5x target. |
+| Mobile reader height | MERGED | Explicit `height:auto`. |
+| Rendered-height regression test | MERGED | `tests/static_academy_smoke.mjs`: bounding-box and computed height assertions. |
+| PR #15 | CLOSED / MERGED | https://github.com/shubinlabs/ai-mastery-system/pull/15 |
+| Merge commit / branch head | VERIFIED | `8ea3088812fae9c0cf3ea53bbaa0b947f0e7c16a`; `mvp/bootstrap` verified at same SHA. |
+| PR-head CI #250 | IN PROGRESS AT MERGE | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50430166669 — Python, JS syntax and Compose validation had passed; later steps incomplete. |
+| Post-merge Application Tests #251 | QUEUED AT CHECK | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50430308861 |
+| Post-merge Pages workflow #10 | QUEUED AT CHECK | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50430308939 |
+| PR #13 | OPEN / UNMERGED | Separate, not included. |
