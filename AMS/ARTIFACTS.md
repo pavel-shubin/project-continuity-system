@@ -360,3 +360,14 @@ Pre-merge Application CI run `50418037524` completed SUCCESS on PR head `e461d73
 | Pages deployment | NOT RUN | — | Draft PR; no merge or deployment. |
 | PR #13 reader-height correction | OPEN / UNMERGED; UNCHANGED | https://github.com/shubinlabs/ai-mastery-system/pull/13 | Kept separate; no implicit inclusion or merge. |
 
+### Merge confirmation — 2026-12-19
+
+| Artifact | Final status | Evidence |
+|---|---|---|
+| PR #14 — unified AI Academy curriculum | MERGED | https://github.com/shubinlabs/ai-mastery-system/pull/14 |
+| Merge commit | VERIFIED | `e235da6f59781a23876ac2ee7a75472365808e4b`; `mvp/bootstrap` points to this SHA |
+| Pre-merge CI run #247 | SUCCESS | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50427840116 — all 18 steps passed on exact PR head |
+| Post-merge CI | NOT OBSERVED | No separate push-triggered run found for the merge commit at verification time |
+| Pages deployment | NOT RUN | No deployment initiated |
+| PR #13 reader-height correction | OPEN / UNMERGED | https://github.com/shubinlabs/ai-mastery-system/pull/13; unchanged |
+
