@@ -235,3 +235,12 @@
 - AUDIT-06 remains preliminary pending current-head CI and final review.
 - PR #8 merged into mvp/bootstrap at 41d041237fca11fe0fbe9c36026a9820b5b3de9c; CI run 50414425151 in progress; Pages run 50414425203 build passed and deploy queued.
 - Stage 01 remains IN_PROGRESS / NOT COMPLETE; Stage 02 BLOCKED; separate final user acceptance remains mandatory.
+
+
+## 2026-12-19 — Stage 01 GAP-031–039 architecture dispositions
+
+- Added GAP_DISPOSITION_REGISTER.md to AMS with evidence-backed architecture-scope closures for all nine Stage 01 gaps.
+- GAP-033–039 runtime and operational follow-ups remain explicitly deferred and mandatory before capability activation.
+- Closed AMS Package B and C issues #4/#5 with limitations; Package D #6 remains open.
+- PCS Project State, Open Issues, Artifacts, Requirements Traceability and Handoff updated.
+- PR #8 homepage service navigation merged; app workflow initially exposed a Playwright selector ambiguity. Fixed in commit 9d76a5419543192b4fa4820e52aff4f08952e392; new workflow run 50414617166 is pending.
