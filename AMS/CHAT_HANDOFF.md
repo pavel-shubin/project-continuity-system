@@ -383,3 +383,11 @@ Current dispositions:
 - AMS `main` Stage 01 dashboard and acceptance package final commit: `36c2cf18201d699352afeeda48ca8c7389c4ba60`.
 - Dashboard header and AC-13 row now consistently show COMPLETE / ACCEPTED; no active pending-acceptance state remains.
 - Stage 01 is COMPLETE at architecture scope; Stage 02 remains BLOCKED pending separate explicit authorization. Deferred gates remain mandatory and unwaived.
+
+## 2026-12-19 — Handoff: Continue learning scroll behavior
+
+- PR #10: https://github.com/shubinlabs/ai-mastery-system/pull/10 — open, not merged; base `mvp/bootstrap`.
+- Clicking `Continue learning` now scrolls smoothly to the course module content after it has been populated. Existing behavior of opening the first incomplete lesson is preserved. Background refreshes call `openCourse(..., false)` to avoid unwanted scroll jumps.
+- Playwright static Academy smoke now asserts that the module content is brought into the viewport.
+- Branch `fix/academy-continue-learning-scroll`, head `e461d73c5a66089622a4a996923300a1ff791b1e`.
+- CI run `50418037524` was in progress at handoff. No merge or deployment without user approval.
