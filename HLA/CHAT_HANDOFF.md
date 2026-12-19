@@ -819,3 +819,39 @@ The branch updates current audit/report references and summary counts only. Bran
 - Burst 500 workers: PostgreSQL 224.40 req/s (187.032/491.601/623.456 ms); OpenSearch 529.66 req/s (399.217/669.102/731.604 ms).
 - Query hot path now uses persistent per-thread HTTPConnection for OpenSearch with one stale-socket retry and persistent psycopg connections per worker in concurrent tests; driver/protocol differences remain, so figures are directional, not an engine decision. Retry count is not instrumented.
 - Host page cache not purged; no production ACL/revocation, relevance judgments, Russian morphology, integrated full data-growth corpus, or numeric SLO. P07-G04 remains OPEN. PR #42 remains Draft/Open/unmerged; no main sync, merge, production DDL, physical acceptance or deployment.
+
+## P-07 — connection instrumentation and full-profile rerun (2026-12-19)
+
+### Done
+- Aligned measured client lifecycle: eager persistent connection per worker for PostgreSQL and OpenSearch; sequential phases reuse one connection per engine.
+- Separated connection setup latency from query latency. Added per-engine counters for connection attempts, successful connections, reconnects, retries, timeouts and connection errors.
+- Added bounded PostgreSQL reconnect/retry on operational/interface errors and retained one bounded stale-socket retry for OpenSearch.
+- Removed duplicate benchmark entry-point invocation.
+- Re-executed the approved 5 cold / 5 warm, 100 sustained / 500 burst profile. Both disposable engines passed the run; 100k documents indexed per engine, six en/ru/de cases returned 20 hits each, 0 observed filter leaks, 3,000/3,000 concurrency requests succeeded.
+
+### Files and commits
+- HLA harness: `docs/data-model/p07-workload/search_engine_benchmark.py`; instrumentation commit `3bef8df0bbc970548a1158e0399287a4e6972176`, follow-up correction `6d793e824d99977873deda9bd997490528268268`.
+- HLA protocol: `docs/data-model/P07_WORKLOAD_ACL_BENCHMARK_PROTOCOL.md`; methodology commit `37122951647c9098bce1d9da71ee5119f7f0c3c1`, results commit `553341d3f3f84c5bf6e90a350b6beac741bf5d60`.
+- Branch: `stage-03/p07-integrated-closure-2026-12-19-v2`.
+
+### Run and artifact
+- GitHub Actions run [50518311629](https://github.com/shubinlabs/human-life-architecture/actions/runs/50518311629) — completed/success on exact harness head `6d793e824d99977873deda9bd997490528268268`.
+- Artifact [p07-search-engine-benchmark-005 / 17321039996](https://github.com/shubinlabs/human-life-architecture/actions/runs/50518311629/artifacts/17321039996), 3,043 bytes; ZIP SHA-256 `0fdd529b09ee67697d2fa87884f633817968383471b874f9206b7db3ca6c6a60`; JSON SHA-256 `1b9dba4c6d46b1af56dbd6369941d09f0b45b346ebd3b262b7d276fa0e615fb6`.
+- Connection counters: PostgreSQL 607 attempts / 607 successful / 6 reconnects / 0 retries / 0 timeouts / 0 connection errors; OpenSearch 606 / 606 / 5 / 0 / 0 / 0.
+- Connection setup p50/p95/p99 ms: PostgreSQL 31.491/52.901/61.105; OpenSearch 0.326/1.107/1.887. Query latency excludes connection setup. Driver/protocol asymmetry remains explicit.
+
+### Checks and measured profile
+- Cold service-restart p50/p95/p99 ms: PostgreSQL 1.818/2.968/3.026; OpenSearch 9.027/32.939/35.650.
+- Warm 500-request p50/p95/p99 ms: PostgreSQL 1.008/1.206/1.643; OpenSearch 4.081/6.675/8.100.
+- Sustained 100×10: PostgreSQL 1,474.07 req/s, p50/p95/p99 35.530/79.982/99.052 ms; OpenSearch 891.34 req/s, 88.756/184.696/242.476 ms.
+- Burst 500×1: PostgreSQL 294.59 req/s, p50/p95/p99 312.677/491.434/517.317 ms; OpenSearch 719.52 req/s, 319.821/408.948/436.735 ms.
+- Parallel workflows triggered by the harness commit: Package 2 run `50518311643` SUCCESS; synthetic growth-profile run `50518311679` SUCCESS; Mermaid run `50518311678` SUCCESS.
+
+### Decisions and evidence boundary
+- Benchmark candidates remain PostgreSQL FTS + OpenSearch only; no engine selected. Results are directional because client drivers/protocols differ; setup timing is separate from query timing.
+- Host page cache was not purged; corpus is 100k synthetic search docs, not the full integrated entity/relation/revision/actor dataset. No relevance judgments/Russian morphology, production ACL adapter, write/revocation freshness or numeric SLO.
+- P07-G04 remains OPEN. P07-G10 remains NOT PASSED. No production SQL/DDL/ORM/migrations/provisioning or physical-model acceptance. PR #42 remains Draft/Open/unmerged; no main sync or deployment.
+
+### Open issues / next step
+- Improve connection-level comparability further if needed, including a clearly equivalent definition of established session versus TCP connection; preserve per-engine counters and exact raw artifacts.
+- Add representative relevance and Russian morphology, integrated growth corpus, production ACL/revocation correctness, host page-cache controls and owner-approved numeric acceptance thresholds before reconsidering G04.
