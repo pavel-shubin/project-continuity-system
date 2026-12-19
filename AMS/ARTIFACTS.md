@@ -110,3 +110,10 @@ Record exact version, status, source, and verification evidence. Never infer a f
 | AUDIT-06 Final Architecture Review | 0.1.0 | PRELIMINARY / NOT PASSED | ai-mastery-system:mvp/bootstrap/docs/architecture/AUDIT_06_FINAL_ARCHITECTURE_REVIEW.md | Awaiting current-head CI and final integrated review. |
 | Stage 01 Dashboard | 0.1.0 | IN_PROGRESS / NOT COMPLETE | ai-mastery-system:mvp/bootstrap/docs/architecture/STAGE_01_STATUS.md | Package B/C issues closed with limitations; separate Stage 01 acceptance remains required. |
 | Homepage Service Navigation | 0.1.0 | MERGED; CI IN PROGRESS | ai-mastery-system:mvp/bootstrap/app/static/index.html | PR #8 merge 41d041; Playwright checks added; runtime gate pending. |
+
+
+## 2026-12-19 — Stage 01 gap disposition register
+
+| Artifact | Version | Status | Canonical location | Notes |
+|---|---|---|---|---|
+| Stage 01 GAP Disposition Register | 0.1.0 | ALL GAPs DISPOSITIONED AT ARCHITECTURE SCOPE | ai-mastery-system:mvp/bootstrap/docs/architecture/GAP_DISPOSITION_REGISTER.md | GAP-031–039 have evidence-backed architecture closures; delivery/operational gates remain explicit. |
