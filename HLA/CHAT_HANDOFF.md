@@ -586,5 +586,5 @@ The branch updates current audit/report references and summary counts only. Bran
 - HLA PR #42: https://github.com/shubinlabs/human-life-architecture/pull/42; draft/Open/unmerged/mergeable; head 5f61863d4a424877173cfde83493d3272ddb2924; 32 ahead / 0 behind.
 - Package 2 run 50424476793 completed/success: 136/136 new synthetic resolver assertions; artifact 17282837342. Total bounded synthetic test-double coverage 20/31; 11 policy-clarification fields remain blocked; 0 production owner adapters verified.
 - Package 5: 821/821 synthetic ACL correctness only; representative workload/performance benchmarks not run. Package 6: 108 pairs UNASSESSED; no factual flow mapping, data-owner confirmations, legal opinion or retention/erasure decision.
-- HLA physical audit 1.11.11 and review 1.2.35 remain NOT PASSED; P07-G10 NOT PASSED; G11 not prepared. Stage 3 In Progress; physical model Draft.
+- HLA physical audit 1.11.11 and review 1.2.35 remain NOT PASSED; P-07 evidence register 0.6.13; unified execution package 0.1.9; PROJECT_STATE 1.1.82; P07-G10 NOT PASSED; G11 not prepared. Stage 3 In Progress; physical model Draft.
 - Mermaid run 50424476659 completed/success; ER view coverage, fenced Mermaid rendering and SVG artifact upload passed. PR #29 remains open/unmerged. No production SQL/DDL/ORM/migrations/provisioning or physical acceptance.
