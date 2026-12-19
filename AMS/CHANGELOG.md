@@ -416,3 +416,10 @@
 - Application CI run #241: all substantive test steps passed, including app browser interaction smoke and static Academy browser smoke against the generated Pages artifact served locally. Docker startup, health, API/curriculum smoke and cleanup also succeeded. GitHub's overall run remained IN_PROGRESS at last poll solely during post-job action cleanup; await final conclusion before calling the overall workflow SUCCESS.
 - GitHub Pages deployment run #7 completed SUCCESS for both build and deploy jobs.
 - Live URL direct fetch remains inaccessible from this environment; automated local Pages-preview browser smoke is the available reader verification evidence.
+
+
+## 2026-12-19 — Post-merge CI final success
+
+- Application CI run #241 completed SUCCESS on merge commit b23f7c4ca5e0e2caf781198fa10cf44b9facb6c5. All configured Python, JS, Compose, Docker, health, API, app browser and static Academy browser checks passed. https://github.com/shubinlabs/ai-mastery-system/actions/runs/50421103218.
+- Pages deployment workflow #7 completed SUCCESS for build and deploy. https://github.com/shubinlabs/ai-mastery-system/actions/runs/50421103267.
+- Automated reader verification is complete; direct live-site browser verification remains unavailable in this environment.
