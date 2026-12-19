@@ -902,3 +902,14 @@ No P-07 gate closed. Stage 3 remains In Progress; physical audit remains NOT PAS
 - Prepared execution options, dependencies and acceptance criteria for Package 2/G09, Package 5/G04, Package 6/G06, ADR-005/G01, ADR-010/G03, Package 3/G05, Package 4/G02/G07, G08, G10 and G11.
 - Package 2 defaults remain synthetic-only; 34/34 assertions passed; 0 production owner adapters and 0 module-owner contracts verified. Package 6: 108 domain/location pairs remain UNASSESSED; legal/data-owner blockers preserved.
 - HLA PR #42 current head `caf24b4c1777ce8b67ada251c2c946c6131da300`; Draft/Open/unmerged; mergeable=false. No main merge, deployment, production SQL/DDL/migrations or physical-model acceptance.
+
+
+## PostgreSQL FTS + OpenSearch benchmark scope approved and harness added — 2026-12-19
+
+- Owner approved the two-candidate benchmark scope only; no final engine or ADR-009/ADR-011 implementation decision.
+- Added `docs/data-model/p07-workload/search_engine_benchmark.py` and `.github/workflows/package-05-search-benchmark.yml` on HLA PR #42. Disposable GitHub Actions services: PostgreSQL 17 and OpenSearch 2.19.1; 100,000 synthetic search documents; same query catalogue; explicit public/current/Published filters; latency and bounded 20-worker concurrency reporting.
+- Workflow run [50429297662](https://github.com/shubinlabs/human-life-architecture/actions/runs/50429297662) was created for exact head `cebe3ccc9d9028cea775aae00c00d018da67d0e4`. At last read-back, service container initialization was still in progress; no benchmark result or artifact is yet verified.
+- Updated `P07_WORKLOAD_ACL_BENCHMARK_PROTOCOL.md` with approved scope, harness limits and staged follow-up. First smoke is not the full approved 100 sustained / 500 burst, five cold + five warm benchmark.
+- Synthetic generated search text and simple tokenization do not establish multilingual relevance, morphology, real ACL owner-boundary enforcement, revocation propagation, production adapters, SLOs or engine selection.
+- Current HLA PR head after protocol update: `378b5797faac1cada87c8c19b685fdd962166369`; PR #42 remains Draft/Open/unmerged, mergeable=false. No main sync, merge, deployment, production SQL/DDL/migrations or physical-model acceptance.
+- P07-G04 remains Open; P07-G10 NOT PASSED; Stage 3 remains In Progress.
