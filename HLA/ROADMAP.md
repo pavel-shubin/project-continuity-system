@@ -1039,3 +1039,7 @@ Run [50435895365](https://github.com/shubinlabs/human-life-architecture/actions/
 **Immediate next work:** Package P07-A — analyze both successful revision-007 runs as independent samples, explicitly separate comparable TCP transport from protocol-specific readiness, reconcile variance and limitations, and update evidence. Next design representative corpus and query/read/write mix before authorizing further runs.
 
 **Boundaries unchanged:** PR #42 Draft/Open/unmerged; P07-G04 OPEN; P07-G10 NOT PASSED; no final engine selection, production DDL/migrations, physical-model acceptance, merge or deployment.
+
+
+### P-07 Integrated Closure Package — P07-A preliminary finding
+The two successful revision-007 executions have matching workload parameters and verified artifacts, but material cross-run shifts remain: cold p50 -33%/-40%, warm p50 -34%/-26%, sustained throughput +52%/+28%, burst throughput +60%/+33% (PostgreSQL/OpenSearch). Both engines shift in the same direction, suggesting common environment/cache/load variation; causality is not established. Within-run repeats are not independent runner-level replications. Preserve both runs separately; do not average aggregates or infer a final engine choice. P07-A continues with a minimal environment manifest and reproducibility/reporting specification. Workload profile remains unchanged.
