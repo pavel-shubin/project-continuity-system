@@ -444,3 +444,15 @@ Stage 01 remains IN_PROGRESS / NOT COMPLETE; Stage 02 remains BLOCKED until all 
 - Application tests run 50414859842 passed all configured steps on commit f804e0a; subsequent changes through cef7 are documentation-only, with code unchanged. Homepage navigation re-test 50414617166 passed after selector fix; Pages deployment 50414425203 passed.
 - Docs-only workflow run 50415350679 on cef7 was still in progress at last check; full application suite already passed on the unchanged code tree.
 - Stage 01 remains IN_PROGRESS / NOT COMPLETE; Stage 02 remains BLOCKED until the user separately accepts Stage 01.
+
+
+## 2026-12-19 — Static AI Academy publication PR #9
+
+- Opened AMS PR #9: https://github.com/shubinlabs/ai-mastery-system/pull/9, branch `feat/static-academy-github-pages`, targeting `mvp/bootstrap`; latest observed head `6aad3b77f54aa47a71ebe217c5dea24432bc644f`. PR is OPEN and GitHub reports mergeable=true; no merge authorization has been given.
+- Confirmed the Academy content already exists in the application source: five courses and 44 foundation lessons, with EN/RU translations and advanced lesson variants. A2 Prompt Engineering contains ten authored Stack A lessons and ten separately authored Stack B variants; the existing UI offers A/B/AB/BA sequencing.
+- Identified the publication gap: GitHub Pages previously copied only `app/static/`, while the Academy UI called the FastAPI `/api/v1` endpoints. Pages has no FastAPI service, so course and lesson requests could not resolve.
+- PR #9 adds `scripts/export_academy_static.py`, which seeds a temporary SQLite database using the canonical application seed functions and serializes course/lesson data through the existing API route functions. Pages build now generates `academy-data.json` and enables a static Academy adapter.
+- Static web progress is stored in browser localStorage; local Docker continues to use FastAPI/PostgreSQL. Prompt Lab remains local-only in the static Pages build. Relative paths for reader assets are corrected.
+- Added exporter unit coverage and a Playwright static-Pages smoke test; expanded application CI to build and test the static artifact and to accept PRs targeting `mvp/bootstrap`.
+- Verification state: repository read-back confirms the intended code and workflow changes. No CI result for PR #9 has been observed yet; exporter and browser tests are pending execution by GitHub Actions after the change reaches a push-triggered run on `mvp/bootstrap`. A local clone/test attempt could not run because the execution environment could not resolve github.com.
+- Next: obtain user approval to merge PR #9, then verify the full application CI and Pages deployment, inspect the published Academy, and update/read back PCS with terminal evidence. Do not report the web publication as complete before Pages deployment succeeds.
