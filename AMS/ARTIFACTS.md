@@ -371,3 +371,15 @@ Pre-merge Application CI run `50418037524` completed SUCCESS on PR head `e461d73
 | Pages deployment | NOT RUN | No deployment initiated |
 | PR #13 reader-height correction | OPEN / UNMERGED | https://github.com/shubinlabs/ai-mastery-system/pull/13; unchanged |
 
+
+
+## 2026-12-19 — AI Academy reader height reduction (PR #15)
+
+| Artifact | Status | Canonical location / evidence | Notes |
+|---|---|---|---|
+| Desktop lesson reader height | IMPLEMENTED IN PR | `app/static/content-presentation.css` | Actual height changed to `calc((100vh - 230px) * 1.2)`, 20% below the prior 1.5x target. |
+| Mobile reader sizing | IMPLEMENTED IN PR | `app/static/content-presentation.css` | Explicit `height:auto`; natural content height retained. |
+| Rendered-height regression | IMPLEMENTED IN PR | `tests/static_academy_smoke.mjs` | Playwright checks bounding-box and computed height against 1.2x target. |
+| PR #15 | OPEN / DRAFT / UNMERGED | https://github.com/shubinlabs/ai-mastery-system/pull/15 | Branch `fix/academy-reader-panel-height-20-percent`; latest head `c44d5ee2abadcbf95cdb742c1c883a3c7f7a51ad`. |
+| Application Tests run #250 | QUEUED / PENDING | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50430166669 | Targets latest PR head; await completion. |
+| Merge / Pages deployment | NOT PERFORMED | — | Await user acceptance and explicit authorization. |
