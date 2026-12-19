@@ -357,3 +357,13 @@
 - Direct live-site fetch was inaccessible from this environment; no direct human-browser inspection is claimed.
 - Pre-merge Application CI run `50418037524` passed the static Academy Playwright test on the exact content tree merged by PR #10; it asserts module content enters the viewport after Continue learning.
 - Post-merge Application CI run `50418684459` remained IN_PROGRESS at this checkpoint; full API/browser/static artifact gates not yet confirmed.
+
+
+## 2026-12-19 — AI Academy article reader UX improvements proposed
+
+- PR #11 opened: https://github.com/shubinlabs/ai-mastery-system/pull/11, targeting `mvp/bootstrap`.
+- Reading progress bar moved into normal document flow and wired to the correct scroll container, preventing it from covering article text. Reading positions are stored independently for embedded and fullscreen modes.
+- Article body text increased to 18.5px desktop and 17px mobile, with more generous line-height.
+- Added localized next-lesson controls at the beginning and end of articles in both reader modes; disabled on the last lesson. Fullscreen previous-lesson control retained.
+- Added Playwright smoke coverage for progress layout, typography, and navigation.
+- Branch `fix/academy-reader-progress-navigation`, head `8841bec25fb74fa94ed07df4fd7de11127d61e2f`. Application CI run `50419458911` was IN_PROGRESS at this checkpoint. PR remains unmerged; no Pages deployment yet.
