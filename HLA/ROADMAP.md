@@ -818,3 +818,12 @@ No P-07 gate closed. Stage 3 remains In Progress; physical audit remains NOT PAS
 - Package 5: streaming corpus run 50426057069 PASS; artifact 17284425060 independently read back (1.46m rows, SHA verified). ACL/revision run 50426314265 PASS, 22/22 assertions; artifact 17284315710.
 - Latest-head Package 2 run 50426466390 PASS. Mermaid run 50426466391 in progress; prior run 50426314195 passed 9/9 Mermaid blocks and uploaded artifact 17282983946.
 - P07-G04 remains Open; no engine-backed benchmark, EXPLAIN, concurrency, latency/throughput or SLO. Package 2 owner contracts and Package 6 legal/data-owner inputs remain blocked; physical audit NOT PASSED.
+
+
+### HLA execution checkpoint — Package 5 approved baseline and Package 2 CI (2026-12-19)
+
+- Owner approved the growing-public-platform synthetic profile and legal-blocker direction.
+- Package 5: streaming corpus run 50426057069 PASS (1.46m records, artifact 17284425060, logical SHA-256 ec74df05b47bf1f2f3b68412dfcfeb32ca857f69ba2786d2247ec3afd7c72461); ACL/revision correctness run 50426314265 PASS (22/22, artifact 17284315710, corpus SHA-256 c3288afe4eede9c5160a75350f0d02db7a5b7ff8f6728876722fb1c26e733aec).
+- Package 2 exact-current-head run 50426466390 PASS on HLA head 0a082534b8fa540b3dc26c3a2beed3f5121df79f: 136/136 assertions, 0 failures; 11 owner-policy rows remain blocked; production owner adapters 0.
+- HLA PR #42 latest head recorded as b43412ba6f08539a9e29a64ec2362e294824b88f; Draft/Open/unmerged; 63 ahead / 6 behind main, mergeable=false. No branch synchronization, merge or deployment.
+- No DB/search benchmark, concurrency, EXPLAIN, latency/throughput or SLO evidence. P07-G04 remains Open; P07-G09 Open; P07-G06 Deferred/Open; P07-G10 NOT PASSED; Stage 3 In Progress.
