@@ -982,3 +982,13 @@ Run [50435895365](https://github.com/shubinlabs/human-life-architecture/actions/
 **Decision / boundary:** PostgreSQL FTS and OpenSearch remain benchmark candidates only; no engine selected. Driver/protocol differences remain, including PostgreSQL session authentication versus OpenSearch TCP connection setup. Host page cache not purged; corpus is 100k synthetic search-only documents; no relevance judgments, Russian morphology, production ACL/revocation, integrated full growth corpus or numeric SLO. P07-G04 remains OPEN; P07-G10 NOT PASSED; no production schema/migrations or physical-model acceptance. PR #42 remains Draft/Open/unmerged; no main sync, merge or deployment.
 
 **Next:** improve equivalence of connection/session setup semantics if needed; add relevance and Russian morphology, integrated growth corpus, production ACL/revocation correctness, page-cache controls and owner-approved numeric thresholds before reconsidering G04.
+
+## P-07 Package 5 — TCP baseline and protocol readiness split (revision 007)
+
+**Implementation:** HLA benchmark harness adds a standalone TCP connect probe to each engine endpoint using the same `socket.create_connection` implementation, with separate attempt/success/timeout/error counters and latency distribution. It then measures actual client readiness separately: PostgreSQL `psycopg.connect` through startup/authentication; OpenSearch persistent HTTP connection plus successful `GET /`. Both layers remain outside query latency. Existing connection/reconnect/retry/timeout/error counters and the approved 5 cold / 5 warm, 100 sustained / 500 burst profile are preserved.
+
+**Evidence state:** code commit `772cd870cdf6ebf7e39528dce9410b4b5c0de928`; benchmark workflow [50519257528](https://github.com/shubinlabs/human-life-architecture/actions/runs/50519257528) was still initializing service containers at last observation. No new measurements or artifact claimed. Package 2 run `50519257555` SUCCESS; synthetic growth profile `50519257483` SUCCESS; Mermaid run `50519257511` still in progress.
+
+**Decision boundary:** TCP probe is the comparable network baseline; PostgreSQL session readiness and OpenSearch HTTP readiness are distinct protocol-specific operations and must be reported separately. P07-G04 remains OPEN; P07-G10 NOT PASSED; no production schema/migrations, physical model acceptance, engine selection, main sync, merge or deployment.
+
+**Next:** verify exact-head benchmark run and JSON artifact, then document measured transport and client-readiness distributions or diagnose failures without altering the approved workload profile.
