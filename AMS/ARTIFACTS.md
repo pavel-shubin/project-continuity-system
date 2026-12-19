@@ -318,3 +318,8 @@ Pre-merge Application CI run `50418037524` completed SUCCESS on PR head `e461d73
 | GitHub Pages deployment | SUCCESS | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50421103267 | Both build and deploy jobs succeeded on merge commit b23f7c4ca5e0e2caf781198fa10cf44b9facb6c5. Published URL: https://shubinlabs.github.io/ai-mastery-system/ |
 | Post-merge Application CI | IN PROGRESS | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50421103218 | Python, JS syntax, Compose and Playwright setup passed; Docker build/start in progress. Health/API/browser/static Academy smoke not yet confirmed. |
 | Direct live reader verification | NOT VERIFIED | https://shubinlabs.github.io/ai-mastery-system/ | Live URL fetch inaccessible from current environment; deployment workflow success is confirmed separately. |
+
+
+| Application CI / reader browser verification | ALL SUBSTANTIVE STEPS SUCCESS; WORKFLOW CLEANUP IN PROGRESS AT LAST POLL | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50421103218 | Python/JS/Compose, Docker health, API/curriculum, app browser smoke and static Academy browser smoke all passed on merge commit. Await final GitHub workflow conclusion. |
+| GitHub Pages deployment | SUCCESS | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50421103267 | Build and deploy jobs both succeeded. |
+| Reader verification | AUTOMATED BROWSER SMOKE SUCCESS | tests/static_academy_smoke.mjs in local Pages preview within CI; live external browser check unavailable from this environment. |
