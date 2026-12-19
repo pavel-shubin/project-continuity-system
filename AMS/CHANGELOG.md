@@ -291,3 +291,14 @@
 - AUDIT-03.5 PASS WITH LIMITATIONS; AUDIT-04 PASS WITH OPEN FINDINGS; AUDIT-05 PASS WITH LIMITATIONS; AUDIT-06 PASS WITH LIMITATIONS.
 - GAP-031–039 closed at Stage 01 architecture scope; implementation/operational follow-ups remain explicit.
 - AC-01 PASS; AC-02–AC-12 PASS WITH LIMITATIONS; AC-13 PENDING explicit user acceptance. Stage 01 remains IN_PROGRESS / NOT COMPLETE; Stage 02 remains BLOCKED.
+
+## 2026-12-19 — AI Academy published to GitHub Pages; CI green
+
+- User authorized and PR #9 merged into `mvp/bootstrap` at `e28598489f49b5d9665f83877a0e2834a80878da`.
+- Post-merge verification found and fixed duplicate Pages workflow competition and Python exporter import-path failure. Canonical deployment now runs from `.github/workflows/static.yml`; duplicate `.github/workflows/deploy-pages.yml` removed. Application CI installs `requirements.txt` before unit tests.
+- Exporter now resolves the repository root before importing the `app` package.
+- Latest branch head: `6f8aeb062eb46ea10bd7296333232266a337c314`. Full Application tests run `50417136063` SUCCESS; Pages deployment run `50417135964` SUCCESS.
+- Static Academy Playwright verification passed for five courses, A/B/AB learning paths, lesson reading, EN/RU switch, cover assets and local progress persistence.
+- Published URL: https://shubinlabs.github.io/ai-mastery-system/. Direct external URL inspection was not possible from this runtime due DNS/network access; deployment status and CI browser verification are confirmed.
+- `main` intentionally remains at `cef7bc88a04bc3042fb410619ddadc9a2b5677f6`; no branch synchronization was requested.
+- Static Pages progress is local to the browser; Prompt Lab remains local-only; local Docker remains FastAPI-backed.
