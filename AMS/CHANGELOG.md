@@ -254,3 +254,12 @@
 - Full application tests passed in run 50414617166 on code commit 9d76a54; GitHub Pages deploy succeeded in run 50414425203.
 - PCS Project State, Handoff, Open Issues, Artifacts and Requirements Traceability updated.
 - Stage 01 remains IN_PROGRESS / NOT COMPLETE until separate explicit user acceptance; Stage 02 remains BLOCKED.
+
+
+## 2026-12-19 — Static AI Academy web publication
+
+- Opened PR #9 to make the five-course / 44-foundation-lesson bilingual Academy available on GitHub Pages: https://github.com/shubinlabs/ai-mastery-system/pull/9.
+- Added a static curriculum exporter based on the existing SQLAlchemy seed data and API serializers; Pages build now packages lesson data for browser-side Academy access.
+- Added Pages-only Academy API emulation with browser-local progress persistence; local Docker/API behavior is unchanged. Prompt Lab is marked local-only in the static site.
+- Added exporter and Playwright static-site tests and expanded application CI coverage.
+- PR #9 remains open; deployment and full verification are pending merge authorization and CI/Pages evidence.
