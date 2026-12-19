@@ -367,3 +367,13 @@
 - Added localized next-lesson controls at the beginning and end of articles in both reader modes; disabled on the last lesson. Fullscreen previous-lesson control retained.
 - Added Playwright smoke coverage for progress layout, typography, and navigation.
 - Branch `fix/academy-reader-progress-navigation`, head `8841bec25fb74fa94ed07df4fd7de11127d61e2f`. Application CI run `50419458911` was IN_PROGRESS at this checkpoint. PR remains unmerged; no Pages deployment yet.
+
+
+## 2026-12-19 — Reader progress overlay root cause corrected
+
+- Identified and removed sticky positioning from `.lesson-reading-progress` in shared `app/static/content-presentation.css`; the progress bar now occupies normal document flow and cannot cover article text.
+- Progress calculation follows the actual scroll container for desktop embedded reader and fullscreen modal, and page scrolling for mobile embedded reader. Saved positions are mode-specific.
+- Increased article typography to 18.5px desktop / 17px mobile, with more generous line spacing in both reader modes.
+- Top and bottom next-lesson buttons are present in embedded and fullscreen readers; disabled at the final lesson. Fullscreen previous-lesson navigation remains.
+- Updated unit and Playwright regression tests. Earlier CI attempts exposed stale unit-test assumptions; corrected on latest branch head `6052135a977dfeff263269c5d52c5c7fc5a984e6`.
+- PR #11 remains OPEN / UNMERGED. Latest-head Application CI run `50419743972` was QUEUED at checkpoint; no deployment triggered.
