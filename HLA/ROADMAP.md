@@ -810,3 +810,11 @@ No P-07 gate closed. Stage 3 remains In Progress; physical audit remains NOT PAS
 - Owner-approved synthetic profile now has two complementary successful results: (1) streaming corpus generation run 50426057069, 1.46m rows with independently verified artifact/hash; (2) in-memory profile/ACL/revision correctness run 50426314265, 22/22 assertions, including revision references and public/protected oracle cases.
 - Package 2 run 50426314239 passed on the same HLA commit. Mermaid validation run 50426314195 is in progress.
 - Neither Package 5 run measures DB/search latency, throughput, concurrency, EXPLAIN or SLO. P07-G04 remains Open. PR #42 Draft/Open/unmerged, six commits behind main; physical audit NOT PASSED.
+
+
+### HLA Package 5 execution — final owner-approved profile checkpoint (2026-12-19)
+
+- HLA PR #42 latest observed head `0a082534b8fa540b3dc26c3a2beed3f5121df79f`; draft/open/unmerged, mergeable=false, six commits behind main. No merge/deployment.
+- Package 5: streaming corpus run 50426057069 PASS; artifact 17284425060 independently read back (1.46m rows, SHA verified). ACL/revision run 50426314265 PASS, 22/22 assertions; artifact 17284315710.
+- Latest-head Package 2 run 50426466390 PASS. Mermaid run 50426466391 in progress; prior run 50426314195 passed 9/9 Mermaid blocks and uploaded artifact 17282983946.
+- P07-G04 remains Open; no engine-backed benchmark, EXPLAIN, concurrency, latency/throughput or SLO. Package 2 owner contracts and Package 6 legal/data-owner inputs remain blocked; physical audit NOT PASSED.
