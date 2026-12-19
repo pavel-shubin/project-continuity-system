@@ -1026,3 +1026,16 @@ Run [50435895365](https://github.com/shubinlabs/human-life-architecture/actions/
 - The commit-specific workflow-run lookup returned no push run at the time of this update. Therefore the YAML correction is committed, but a new artifact with the corrected name has not yet been verified. The previously verified run 50519257528 and artifact 17322805513 remain the evidence for the benchmark metrics.
 - Next: trigger/observe the workflow for this commit and verify the uploaded artifact name is `p07-search-engine-benchmark-007`; no need to change benchmark profile or reinterpret prior metrics.
 - P07-G04 remains OPEN; P07-G10 NOT PASSED. No merge, deployment, engine selection, production DDL or migration.
+
+
+## P-07 — artifact 007 verified; Integrated Closure Package approved
+
+**Current state:** Run [50520131702](https://github.com/shubinlabs/human-life-architecture/actions/runs/50520131702) completed SUCCESS on workflow-only commit `860be755d8d4b588a2cd9e79c08e4d8f7de933d7`. Artifact [p07-search-engine-benchmark-007 / 17321914164](https://github.com/shubinlabs/human-life-architecture/actions/runs/50520131702/artifacts/17321914164) was downloaded and inspected. ZIP SHA-256 `7a9c84bfa1780931722369166cd1f03d179474214c5d29671fa4bfb87d4a3739`; JSON run label `P07-SEARCH-ENGINE-BENCHMARK-007`, status PASS, JSON SHA-256 `148b7d0225b1ea2b09334a592ab78c1bdde7ee429fa7d57d9e321566af949c56`. The workload profile is unchanged: 100k docs/engine, five cold, five warm/500 requests, sustained 100×10, burst 500×1. All 3,000 concurrency requests succeeded; zero errors; no observed returned-result ACL leakage.
+
+**Owner decision:** P-07 Integrated Closure Package approved in **hybrid-priority** mode. Evaluate (1) PostgreSQL FTS primary, (2) OpenSearch primary, and (3) hybrid PostgreSQL source-of-truth + OpenSearch derived search projection. Hybrid is the leading hypothesis only; final choice requires comparative evidence.
+
+**Package workstreams:** A) benchmark integrity and repeatability; B) representative integrated HLA workload; C) ACL, visibility, freshness and revocation consistency; D) three-way architecture/operations comparison and ADR; E) evidence matrix and gate closure. Execute through staged checkpoints; keep new benchmark profile changes separately approved.
+
+**Immediate next work:** Package P07-A — analyze both successful revision-007 runs as independent samples, explicitly separate comparable TCP transport from protocol-specific readiness, reconcile variance and limitations, and update evidence. Next design representative corpus and query/read/write mix before authorizing further runs.
+
+**Boundaries unchanged:** PR #42 Draft/Open/unmerged; P07-G04 OPEN; P07-G10 NOT PASSED; no final engine selection, production DDL/migrations, physical-model acceptance, merge or deployment.
