@@ -274,4 +274,4 @@ Pre-merge Application CI run `50418037524` completed SUCCESS on PR head `e461d73
 | Next lesson navigation | IMPLEMENTED IN PR | ai-mastery-system:app/static/index.html | Buttons above and below article in both reader modes; disabled at final lesson. |
 | Regression tests | UPDATED | ai-mastery-system:tests/static_academy_smoke.mjs; tests/test_content_presentation.py | Checks non-overlap, typography, navigation and non-sticky progress CSS. |
 | PR #11 | OPEN / UNMERGED | https://github.com/shubinlabs/ai-mastery-system/pull/11 | Latest head `6052135a977dfeff263269c5d52c5c7fc5a984e6`; base `mvp/bootstrap`. |
-| Latest-head Application CI | QUEUED | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50419743972 | Older attempts failed on obsolete test expectations; corrections included in latest head. |
+| Latest-head Application CI | IN PROGRESS | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50419743972 | Older attempts failed on obsolete test expectations; corrections included in latest head. |
