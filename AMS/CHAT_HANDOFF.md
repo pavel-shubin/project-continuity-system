@@ -517,3 +517,17 @@ Current dispositions:
 - PR #13: https://github.com/shubinlabs/ai-mastery-system/pull/13, branch `fix/academy-reader-panel-actual-height` → `mvp/bootstrap`, head `b89c981be134e5df5c767b142554863718df4722`.
 - Application CI run #244 is fully COMPLETED / SUCCESS: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50425844140. All 18 steps passed, including the static Academy Playwright browser smoke that asserts actual rendered bounding-box height and computed height against the expected 1.5x value.
 - PR remains OPEN / UNMERGED. User requested preparation without merge. Do not merge or deploy unless separately authorized. `main` unchanged; no direct live-site browser check claimed.
+
+## 2026-12-19 — Handoff: unified AI Academy curriculum PR #14
+
+- Scope: user's request to combine the separate content stacks without repetition across all AI Academy modules/courses.
+- Branch: `feat/unified-academy-curriculum` → `mvp/bootstrap`; current head `3a44596d9afa571a6bb0c47b03954d93ca049caf`.
+- Draft PR #14: https://github.com/shubinlabs/ai-mastery-system/pull/14. OPEN / DRAFT / UNMERGED; mergeable=true. Do not merge or deploy without explicit user authorization.
+- One integrated lesson per topic across five courses / 44 bilingual lessons. A2's ten lessons combine practical content with unique conceptual depth, labs, deliverables and mastery criteria; repeated boilerplate mistakes/knowledge checks and duplicate diagrams are removed. Repeated generated generic advanced labs are not carried into other courses; authored expanded lessons remain.
+- API and static export return only `unified`; static payload schema v2. No course/lesson IDs or progress schema changed. Legacy completion in either version is recognized and progress updates keep old advanced completion synchronized. Static local progress and reading-position migration are preserved.
+- Latest CI run #247 SUCCESS on exact PR head: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50427840116. All steps passed, including Python tests, JS syntax, Compose, Docker/app health, API smoke, browser interaction smoke, static export and static Academy Playwright smoke.
+- Run #246 was an intermediate failure caused by the obsolete A/B browser test; corrected in commit `3a44596d...`; run #247 on corrected head passed.
+- PR #13 remains OPEN / UNMERGED and unchanged. No deployment or merge occurred. Keep both PRs separate; do not include PR #13 changes implicitly.
+- Stage 01 is COMPLETE; do not reopen architecture acceptance or roadmap work. Continue only with AI Academy/AMS corrections requested by the user.
+- Next action: user review/acceptance of PR #14; await explicit merge authorization.
+
