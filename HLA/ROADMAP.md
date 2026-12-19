@@ -892,3 +892,13 @@ No P-07 gate closed. Stage 3 remains In Progress; physical audit remains NOT PAS
 - Package 2 exact-head CI 50427288195 SUCCESS: 34/34 approved synthetic-default assertions plus existing resolver/IAM steps passed; artifact 17283299455. Mermaid exact-head CI 50427288149 SUCCESS: ER registry coverage passed and 9/9 Mermaid blocks rendered; artifact 17284373401.
 - HLA decision batch, evidence register, project state, workflow, probe and PR body were updated/read back. PCS handoff and roadmap were updated/read back.
 - 0 production owner adapters and 0 module-owner contracts verified. P07-G09 remains Open; Package 5 P07-G04 Open; Package 6 P07-G06 Deferred/Open; P07-G10 NOT PASSED; Stage 3 In Progress.
+
+
+### HLA — P-07 execution options and search-engine evaluation prepared (2026-12-19)
+
+- Added HLA document `docs/data-model/P07_EXECUTION_OPTIONS_AND_SEARCH_ENGINE_EVALUATION.md` on PR #42 integrated branch; linked it from `P07_INTEGRATED_CLOSURE_PLAN.md` and PR body.
+- Package 5 comparison covers PostgreSQL FTS, OpenSearch, optional Meilisearch and hybrid architecture. Recommended evidence path: PostgreSQL FTS baseline + OpenSearch challenger; Meilisearch only if a defined UX requirement justifies a third candidate. This is not a technology or ADR selection.
+- Benchmark protocol reuses owner-approved profile: 100k entities, 1m relations, 250k revisions, 100k search documents, 10k actors; future 100 sustained / 500 burst, five cold + five warm repeats and p50/p95/p99, throughput/error/resource reporting. No numeric SLO is invented.
+- Prepared execution options, dependencies and acceptance criteria for Package 2/G09, Package 5/G04, Package 6/G06, ADR-005/G01, ADR-010/G03, Package 3/G05, Package 4/G02/G07, G08, G10 and G11.
+- Package 2 defaults remain synthetic-only; 34/34 assertions passed; 0 production owner adapters and 0 module-owner contracts verified. Package 6: 108 domain/location pairs remain UNASSESSED; legal/data-owner blockers preserved.
+- HLA PR #42 current head `caf24b4c1777ce8b67ada251c2c946c6131da300`; Draft/Open/unmerged; mergeable=false. No main merge, deployment, production SQL/DDL/migrations or physical-model acceptance.
