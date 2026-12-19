@@ -409,3 +409,10 @@
 - GitHub Pages workflow #7 completed SUCCESS on merge commit b23f7c4ca5e0e2caf781198fa10cf44b9facb6c5; both build and deploy jobs succeeded. URL: https://shubinlabs.github.io/ai-mastery-system/.
 - Post-merge Application CI #241 is still in progress; Python unit tests, JS syntax, Compose validation and Playwright installation passed; Docker build/start is running. Await API and browser smoke results.
 - Direct live URL fetch remains inaccessible from the current environment; no manual live-reader verification claimed.
+
+
+## 2026-12-19 — Post-merge Academy reader browser verification
+
+- Application CI run #241: all substantive test steps passed, including app browser interaction smoke and static Academy browser smoke against the generated Pages artifact served locally. Docker startup, health, API/curriculum smoke and cleanup also succeeded. GitHub's overall run remained IN_PROGRESS at last poll solely during post-job action cleanup; await final conclusion before calling the overall workflow SUCCESS.
+- GitHub Pages deployment run #7 completed SUCCESS for both build and deploy jobs.
+- Live URL direct fetch remains inaccessible from this environment; automated local Pages-preview browser smoke is the available reader verification evidence.
