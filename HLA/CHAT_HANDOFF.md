@@ -513,3 +513,7 @@ The branch updates current audit/report references and summary counts only. Bran
 - Clear competence boundary: technical owner approval does not substitute for legal opinion; legal opinion does not approve module contracts/workload. Unknowns remain UNKNOWN/DEFER; silence is not approval. No external requests were sent.
 - No P-07 gate closed; Stage 3 In Progress; physical audit NOT PASSED; no production DDL/ORM/migrations/provisioning. ADR-009 remains owner decision. PR #29 untouched/unmerged.
 - CI lookup for exact head returned no workflow runs for PR or push event at this checkpoint; do not report CI as green. Recheck if CI evidence is required before merge.
+
+
+### CI follow-up — HLA PR #34
+- Exact-head Mermaid workflow run `50415640306` is present: https://github.com/shubinlabs/human-life-architecture/actions/runs/50415640306. Latest read: `in_progress`; setup/install and ER view coverage validation succeeded; Mermaid rendering still running. Do not report CI green until a terminal success is read back.
