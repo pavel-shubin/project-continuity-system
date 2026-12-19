@@ -562,3 +562,10 @@ Current dispositions:
 - Product change: desktop lesson-content reader is explicitly 20% shorter (1.5x → 1.2x viewport-derived height); mobile keeps natural height. Playwright now verifies rendered and computed dimensions.
 - CI run #250 was still in progress when merged; Python unit tests, JavaScript syntax and Docker Compose validation had passed, while later steps were not yet complete. Post-merge run #251 and Pages workflow #10 were queued. Recheck before claiming test/deployment success.
 - PR #13 remains open and unmerged; not included by this merge.
+
+
+## Latest handoff — AI Academy content audit (2026-12-19)
+
+PR #16 is merged into `mvp/bootstrap` at `fc3e00eefde753cb1fd5670e3253b444ad701fbd`. The audit covers all 44 bilingual lessons across AI Foundations (9), Modern AI Tools and Models (11), Working Effectively with AI (11), Building Your Personal AI Workflow (3), and A2 Prompt Engineering (10). The nine original starter lessons were expanded in English; all ten A2 lessons had obsolete Track A labels removed; the Russian A2 course description now reflects the unified course. Prompt-injection/RAG security, retrieval limitations, product-currency caveats, and the A2 course-specific assessment threshold were clarified. Review register: https://github.com/shubinlabs/ai-mastery-system/blob/mvp/bootstrap/docs/academy/CONTENT_QUALITY_REVIEW.md.
+
+PR CI #253 is SUCCESS. GitHub Pages deployment #11 is SUCCESS and reports https://shubinlabs.github.io/ai-mastery-system/. Post-merge Application Tests #256 was still IN_PROGRESS at handoff; recheck it before claiming final post-merge test completion.
