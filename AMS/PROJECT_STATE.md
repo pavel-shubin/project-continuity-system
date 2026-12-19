@@ -518,3 +518,13 @@ Stage 01 remains IN_PROGRESS / NOT COMPLETE; Stage 02 remains BLOCKED until all 
 - Added a Playwright assertion in `tests/static_academy_smoke.mjs` verifying that the module content enters the viewport after clicking `Continue learning`.
 - Branch: `fix/academy-continue-learning-scroll`; latest head `e461d73c5a66089622a4a996923300a1ff791b1e`; base `mvp/bootstrap` at `6f8aeb062eb46ea10bd7296333232266a337c314`.
 - Application CI run `50418037524` is pending/in progress at this checkpoint. PR is open and unmerged; no Pages deployment has been initiated. Await user acceptance before merge.
+
+
+## 2026-12-19 — PR #10 merged; post-merge verification in progress
+
+- PR #10 (`Scroll Continue learning to course module content`) was merged into `mvp/bootstrap`: https://github.com/shubinlabs/ai-mastery-system/pull/10.
+- Merge commit / current expected branch head: `bdbb85d90fc96b5222e834e18a7a96bf58ad53fd`. PR #10 is CLOSED / MERGED.
+- Pre-merge Application CI run `50418037524` completed SUCCESS on exact PR head `e461d73c5a66089622a4a996923300a1ff791b1e`; this includes the static Academy Playwright regression assertion for scrolling the module content into view.
+- Post-merge Application CI run `50418684459` and Pages deployment run `50418684472` were started on the merge commit; both were IN_PROGRESS at this update. Do not claim post-merge verification or deployment success until their conclusions are SUCCESS.
+- Published target: https://shubinlabs.github.io/ai-mastery-system/. Direct live browser verification remains pending; distinguish CI's built-artifact Playwright check from a human browser visit to the deployed site.
+- `main` remains intentionally unchanged. Stage 01 acceptance state is unchanged (COMPLETE at architecture scope); Stage 02 remains BLOCKED pending separate authorization.
