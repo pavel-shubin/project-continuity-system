@@ -771,3 +771,9 @@ The branch updates current audit/report references and summary counts only. Bran
 - First attempt [50429297662](https://github.com/shubinlabs/human-life-architecture/actions/runs/50429297662) failed during service initialization before checkout or benchmark execution. PostgreSQL became healthy; OpenSearch 2.19.1 stopped because its Docker image requires `OPENSEARCH_INITIAL_ADMIN_PASSWORD` even with the security plugin disabled.
 - Added a disposable CI-only bootstrap password environment variable to `.github/workflows/package-05-search-benchmark.yml`; no secret or production credential is used.
 - Corrected workflow run [50429418471](https://github.com/shubinlabs/human-life-architecture/actions/runs/50429418471) was queued on exact head `248cbb2146d4f7e4af0c58ac5fecdb76afa52738`. Awaiting service startup and actual benchmark result; no successful engine execution is claimed.
+
+
+### OpenSearch service startup hardening — 2026-12-19
+
+- The second attempt [50429418471](https://github.com/shubinlabs/human-life-architecture/actions/runs/50429418471) remained in service initialization. The Docker image's supported switch for disabling the security plugin is `DISABLE_SECURITY_PLUGIN=true`; the workflow was corrected to use that flag rather than relying only on the dotted config key.
+- Third run [50429510829](https://github.com/shubinlabs/human-life-architecture/actions/runs/50429510829) is queued on current HLA head `519d296d45c4623279c10c4332ffc7428c55cd32`. Benchmark execution remains pending; prior attempts did not reach checkout or run the script.
