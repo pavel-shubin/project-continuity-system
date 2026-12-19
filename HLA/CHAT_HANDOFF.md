@@ -588,3 +588,13 @@ The branch updates current audit/report references and summary counts only. Bran
 - Package 5: 821/821 synthetic ACL correctness only; representative workload/performance benchmarks not run. Package 6: 108 pairs UNASSESSED; no factual flow mapping, data-owner confirmations, legal opinion or retention/erasure decision.
 - HLA physical audit 1.11.11 and review 1.2.35 remain NOT PASSED; P-07 evidence register 0.6.13; unified execution package 0.1.9; PROJECT_STATE 1.1.82; P07-G10 NOT PASSED; G11 not prepared. Stage 3 In Progress; physical model Draft.
 - Mermaid run 50424476659 completed/success; ER view coverage, fenced Mermaid rendering and SVG artifact upload passed. PR #29 remains open/unmerged. No production SQL/DDL/ORM/migrations/provisioning or physical acceptance.
+
+
+### HLA owner decisions — 2026-12-19 (integrated PR #42)
+
+- Owner confirmed workload scale category: **growing public platform**. Owner directed that legal questions remain explicit blockers for now while independent technical work continues.
+- Added decision-ready owner input record to HLA PR #42: `docs/data-model/P07_OWNER_DECISION_BATCH_002.md` (v0.1.0). It lists all 11 Package 2 “Both” rows with responsible owner domains, exact requested inputs and recommended fail-closed defaults; proposes a synthetic growth benchmark profile (100k entities, 1m relations, 250k revisions, 100k search docs, 10k test actors, 100 sustained / 500 burst concurrency) for explicit approval only; and records Package 6 as legal/data-owner blocked with independent technical safeguards.
+- The growth numbers are proposals, not measured traffic, forecasts, SLOs or approved production capacity. No recommendation is marked APPROVED. Module owners still need to provide exact contracts/source evidence; no external outreach has been sent.
+- HLA PR #42 remains draft/Open/unmerged; branch `stage-03/p07-integrated-closure-2026-12-19-v2`; new head `26d316c8bbac9d901ee323283473820c4add3e2e`. New file read-back verified (blob `0e5f2df471fee6a017ad32ada6c482f74c6a0428`). No workflow runs were returned for this new docs-only commit; previous exact-head Package 2 and Mermaid successes do not certify this new head.
+- Stage 3 remains In Progress; P07-G04/G06/G09 remain Open/Deferred as applicable; P07-G10 NOT PASSED; P07-G11 not prepared. No DDL/SQL/migrations, physical-model acceptance, main merge or deployment. PR #29 remains unmerged.
+- Next user input needed: approve/amend the proposed Package 5 numeric growth profile; Package 2 owner contracts and Package 6 factual/legal inputs remain external/owner dependencies.
