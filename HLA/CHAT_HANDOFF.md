@@ -880,3 +880,35 @@ The branch updates current audit/report references and summary counts only. Bran
 ### Next
 - Verify run 50519257528, its exact tested head, benchmark job steps and JSON artifact.
 - If successful, record TCP probe and protocol-readiness distributions separately, update PCS/PR with measured evidence and read back all files. If failed, diagnose and fix without changing the approved workload profile.
+
+
+## P-07 revision 007 — benchmark completed and artifact verified
+
+### Done
+- Exact-code benchmark run [50519257528](https://github.com/shubinlabs/human-life-architecture/actions/runs/50519257528) completed SUCCESS on harness commit `772cd870cdf6ebf7e39528dce9410b4b5c0de928`; benchmark, artifact upload and container shutdown all passed.
+- Artifact `p07-search-engine-benchmark-005` (legacy workflow artifact name), ID `17322805513`, contains JSON run `P07-SEARCH-ENGINE-BENCHMARK-007`, status PASS. ZIP SHA-256: `a9e8d2b9a4a51d9c264ddb7df860db6c4927e37e57dd8ee484de6f467a552dda`; JSON SHA-256: `dfdb9f957a21ee1c289ceab4be34eb95cead0ccaf2227dc07721e3913a929135`.
+- The same standalone TCP probe ran 607 times for PostgreSQL and 606 for OpenSearch; every probe succeeded, with zero probe timeouts/errors.
+- TCP connect p50/p95/p99 ms: PostgreSQL 1.317/15.978/23.412; OpenSearch 0.860/4.578/6.627.
+- Protocol-specific client readiness p50/p95/p99 ms: PostgreSQL psycopg startup/authentication 75.907/137.517/162.888; OpenSearch persistent HTTP connection + successful GET / 5.235/37.190/43.997. These are intentionally not treated as equivalent protocol operations. Legacy connection_setup_latency aliases client_ready_latency.
+- Connection counters: PostgreSQL 607 attempts / 607 successful / 6 reconnects / 0 retries / 0 timeouts / 0 errors; OpenSearch 606 / 606 / 5 / 0 / 0 / 0.
+- Existing approved profile unchanged: 100k docs/engine; 5 cold repeats; 5 warm repeats / 500 requests; sustained 100×10; burst 500×1. All six locale/query cases returned 20 hits per engine; 0 observed returned-result ACL leakage; stable document counts; 3,000/3,000 concurrency requests successful, zero errors.
+
+### Query benchmark results
+- Cold p50/p95/p99 ms: PostgreSQL 2.813/4.166/4.476; OpenSearch 15.679/63.938/66.606.
+- Warm 500-request p50/p95/p99 ms: PostgreSQL 1.533/2.242/2.332; OpenSearch 5.398/9.383/13.178.
+- Sustained 100×10: PostgreSQL 920.72 req/s, p50/p95/p99 46.461/126.810/193.815 ms; OpenSearch 695.50 req/s, 114.537/175.662/209.700 ms.
+- Burst 500×1: PostgreSQL 177.56 req/s, p50/p95/p99 501.996/869.975/910.873 ms; OpenSearch 369.18 req/s, 369.775/524.530/569.540 ms.
+
+### Files / commits
+- Harness: `docs/data-model/p07-workload/search_engine_benchmark.py`, latest harness commit `772cd870cdf6ebf7e39528dce9410b4b5c0de928`.
+- Protocol: `docs/data-model/P07_WORKLOAD_ACL_BENCHMARK_PROTOCOL.md`; previous methodology commit `6c0629d5261927a069179dfb3c4621eab34845c4`; measured result documentation is being recorded in this PCS update.
+- PCS branch: `chat-fixes/hla-mvp-first-internal-audit-2026-12-19`.
+
+### Decisions / open issues
+- TCP probe is the comparable network baseline; protocol readiness remains protocol-specific and directional. No engine selected.
+- Artifact upload name still says 005 although its JSON run label is 007; this is a workflow naming mismatch, not a different run.
+- Limits remain: host page cache not purged; synthetic search-only corpus; no Russian morphology/relevance judgments, production ACL adapter, write/revocation propagation, integrated entity/relation/revision/actor growth corpus or numeric SLO.
+- P07-G04 OPEN; P07-G10 NOT PASSED. PR #42 remains Draft/Open/unmerged; no main sync, merge, deployment, production schema or migrations.
+
+### Next step
+- Correct the workflow artifact name to revision 007 in a subsequent harness/workflow change. Continue evidence work for G04; do not treat this synthetic benchmark as engine selection or production acceptance.
