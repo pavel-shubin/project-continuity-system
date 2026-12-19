@@ -286,3 +286,14 @@ Pre-merge Application CI run `50418037524` completed SUCCESS on PR head `e461d73
 | Previous Application CI | FAILED | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50419743972 | Browser smoke expected obsolete `Next article`; earlier checks and API smoke passed; static Pages browser steps skipped. |
 | Corrected-head Application CI | IN PROGRESS | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50420126536 | Python, JS syntax, Compose and Playwright install passed; Docker build/start in progress. Await full success before merge. |
 | PR #11 | OPEN / UNMERGED | https://github.com/shubinlabs/ai-mastery-system/pull/11 | User authorized merge into `mvp/bootstrap` only after successful CI. No deployment yet. |
+
+
+## 2026-12-19 — PR #11 browser selector scope correction
+
+| Artifact | Status | Location | Notes |
+|---|---|---|---|
+| Fullscreen reader browser selector | UPDATED | ai-mastery-system:tests/browser_smoke.mjs | Next/Previous lesson controls are scoped to `#lesson-modal` to avoid duplicate embedded/fullscreen controls. |
+| Selector correction commit | COMMITTED | `59b0a9d99fef879e0a5eddf391705d1b305c2955` | Current PR #11 head. |
+| Application CI run #239 | FAILED | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50420126536 | Strict-mode violation: global Next lesson selector matched four controls; all earlier checks and API smoke passed. |
+| Application CI run #240 | QUEUED | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50420320035 | Await complete application + static Pages browser smoke. |
+| PR #11 | OPEN / UNMERGED | https://github.com/shubinlabs/ai-mastery-system/pull/11 | Merge authorized only after successful CI. |
