@@ -641,3 +641,13 @@ The branch updates current audit/report references and summary counts only. Bran
 - Latest-head Package 2 run 50426466390 completed/success (integrated resolver probe and bounded IAM test-double vectors). Latest-head Mermaid run 50426466391 still in progress at this checkpoint; prior exact-head Mermaid run 50426314195 passed 9/9 blocks and uploaded artifact 17282983946.
 - HLA P07_WORKLOAD_GROWTH_PROFILE_001.md read back: owner-approved profile, two successful Package 5 runs and explicit non-performance limitations. Decision batch v0.2.1, workload protocol v0.2.0, Evidence Gate Register and PROJECT_STATE are synchronized.
 - P07-G04 remains Open (no DB/search engine, concurrent request benchmark, EXPLAIN, latency/throughput or numeric SLO); Package 2's 11 owner contracts and Package 6 legal/data-owner blockers remain. P07-G10 NOT PASSED; Stage 3 In Progress.
+
+
+### HLA integrated PR #42 — approved Package 5 profile and exact-head CI (2026-12-19)
+
+- Owner confirmed Package 5 synthetic profile for growing public platform: 100k entities, 1m relations, 250k revisions, 100k search docs, 10k synthetic actors; 100 sustained / 500 burst concurrency target and five cold/warm repeats for future engine-backed tests. Approval is not SLO/capacity acceptance.
+- Streaming synthetic corpus workflow 50426057069 PASS on exact head 35258d4814940d5d8379fc71ce2ec734a6ea6e06: 1,460,000 records; logical JSONL SHA-256 ec74df05b47bf1f2f3b68412dfcfeb32ca857f69ba2786d2247ec3afd7c72461; artifact 17284425060.
+- ACL/revision correctness workflow 50426314265 PASS on exact head 86ce3a5afeb058e503b1e1603fe23565a36f48a8: 22/22 assertions, 0 failed; corpus SHA-256 c3288afe4eede9c5160a75350f0d02db7a5b7ff8f6728876722fb1c26e733aec; artifact 17284315710.
+- Package 2 workflow 50426466390 PASS on exact PR head 0a082534b8fa540b3dc26c3a2beed3f5121df79f: 136/136 assertions, 0 failed; 11 policy-clarification rows remain blocked; 0 production owner adapters.
+- HLA PR #42 current head after evidence/report updates: b43412ba6f08539a9e29a64ec2362e294824b88f; Draft/Open/unmerged. Comparison with main last read: 63 ahead / 6 behind, mergeable=false. PR description and evidence register updated. Mermaid run 50426466391 was still in progress at last check.
+- Package 5 results are synthetic only; no DB/search engine, concurrent load, EXPLAIN, latency, throughput or SLO tested. P07-G04 remains Open. Package 2 G09 and Package 6 legal/data-owner blockers remain open. Stage 3 In Progress; physical audit NOT PASSED; no merge/deployment/DDL.
