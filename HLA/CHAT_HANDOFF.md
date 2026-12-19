@@ -720,3 +720,11 @@ The branch updates current audit/report references and summary counts only. Bran
 - Approval and scope boundary recorded in `P07_OWNER_DECISION_BATCH_002.md`, `P07_EVIDENCE_GATE_REGISTER.md` and `docs/project/PROJECT_STATE.md`.
 - Current HLA PR #42 head: `b388bf273757fe89e304c826321ceea3890d4f20`; Draft/Open/unmerged; mergeable=false. Package 2 run 50427288195 and Mermaid run 50427288149 are queued on this exact head; results not yet verified.
 - Production owner adapters verified: 0; module-owner contracts verified: 0. P07-G09 remains Open. Package 5 P07-G04 remains Open; Package 6 P07-G06 Deferred/Open; P07-G10 NOT PASSED; Stage 3 In Progress. No main merge, deployment, SQL/DDL/migrations or physical-model acceptance.
+
+
+### HLA Package 2 synthetic policy defaults — exact-head CI result (2026-12-19)
+
+- HLA PR #42 head `b388bf273757fe89e304c826321ceea3890d4f20` remains Draft/Open/unmerged; GitHub reports mergeable=false. No merge or deployment.
+- Package 2 workflow [50427288195](https://github.com/shubinlabs/human-life-architecture/actions/runs/50427288195) completed/success on that exact head. The new owner-approved synthetic policy probe passed **34/34 assertions, 0 failures**, across all 11 defaults; artifact [17283299455](https://github.com/shubinlabs/human-life-architecture/actions/runs/50427288195/artifacts/17283299455).
+- Existing 12-field resolver evidence is separate. Production owner adapters verified: 0; module-owner contracts verified: 0. Synthetic fixture registries/allowlists are not authoritative HLA registries.
+- Mermaid validation run 50427288149 remained in progress at the latest check. P07-G09 Open; P07-G04 Open; P07-G06 Deferred/Open; P07-G10 NOT PASSED; Stage 3 In Progress.
