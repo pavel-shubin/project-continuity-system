@@ -565,3 +565,12 @@ Stage 01 remains IN_PROGRESS / NOT COMPLETE; Stage 02 remains BLOCKED until all 
 - Regression coverage updated in `tests/static_academy_smoke.mjs` and `tests/test_content_presentation.py` for non-overlap, typography, navigation and non-sticky CSS.
 - Earlier CI attempts failed on stale unit-test expectations (old navigation signature / sticky progress contract and a generated-class assertion); those test expectations were corrected on latest head. Application CI run `50419743972` is IN PROGRESS for latest head at this checkpoint. A separate run `50419705066` was still running on previous head `148e55fcc2a28105b105582b287fd6e158b3411b`; do not use it as final verification.
 - No merge or deployment without explicit user approval. AMS `main` unchanged; Stage 01 remains COMPLETE at architecture scope; Stage 02 remains BLOCKED pending separate authorization.
+
+
+## 2026-12-19 — PR #11 CI correction checkpoint
+
+- PR #11 remains OPEN / UNMERGED, targeting `mvp/bootstrap`: https://github.com/shubinlabs/ai-mastery-system/pull/11.
+- Latest PR head: `c928c22d4a5a657b5befb8b464c9e62605dd0f19`; commit updates `tests/browser_smoke.mjs` to use the reader's actual accessible labels `Next lesson` and `Previous lesson` instead of obsolete `Next article` / `Previous article`.
+- Previous latest-head run `50419743972` FAILED only at browser interaction smoke because it waited for the obsolete `Next article` label; Python unit tests, JS syntax, Compose validation, Playwright install, Docker health and API smoke passed. Static Pages artifact/browser steps were skipped after the failure.
+- Corrected-head Application CI run `50420126536` (run #239) is IN PROGRESS. Python tests, JS syntax, Compose validation and Playwright installation have passed; Docker build/start is in progress. Do not merge until the complete workflow, including browser interaction and static Academy browser smoke, concludes SUCCESS.
+- User explicitly authorized merge into `mvp/bootstrap` only after successful CI. No merge or Pages deployment has yet occurred. `main` unchanged. Stage 01 remains COMPLETE at architecture scope; Stage 02 remains BLOCKED pending separate authorization.
