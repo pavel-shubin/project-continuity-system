@@ -334,3 +334,9 @@ Pre-merge Application CI run `50418037524` completed SUCCESS on PR head `e461d73
 | Reader height regression test | ADDED / CI IN PROGRESS | `tests/static_academy_smoke.mjs` | Playwright assertion checks computed 1.5x viewport-based max-height. |
 | PR #12 | OPEN / UNMERGED | https://github.com/shubinlabs/ai-mastery-system/pull/12 | Branch `fix/academy-reader-panel-height` → `mvp/bootstrap`; head `0362cbf4d40081bcb8435fc5c251c365e13c655a`. |
 | Application Tests run #242 | IN PROGRESS | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50423773555 | Dependency installation passed; remaining test results not yet confirmed. No merge/deployment. |
+
+| PR #12 | MERGED | https://github.com/shubinlabs/ai-mastery-system/pull/12 | Merged into `mvp/bootstrap`; merge commit `f32947f0e1c9bc93a5ca0f79971f06f4d526fce7`. |
+| PR #12 CI / reader regression | SUCCESS | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50423773555 | Full PR-head suite passed, including Playwright assertion for 1.5x reader panel max-height. |
+| PR #12 GitHub Pages deployment | SUCCESS | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50424156532 | Build and deploy jobs succeeded; published URL https://shubinlabs.github.io/ai-mastery-system/. |
+| Post-merge Application Tests #243 | IN PROGRESS at last check | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50424156574 | Unit tests, JS syntax, Compose and Playwright setup passed; Docker build/start underway. |
+| Live-site reader browser check | NOT VERIFIED | https://shubinlabs.github.io/ai-mastery-system/ | External live URL fetch unavailable. Automated static Pages-artifact Playwright smoke passed in PR-head CI #242. |
