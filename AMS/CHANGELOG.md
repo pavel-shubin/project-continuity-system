@@ -503,3 +503,16 @@
 - Added `docs/academy/CONTENT_QUALITY_REVIEW.md` as a lesson-by-lesson audit register.
 - PR #16 merged to `mvp/bootstrap` at `fc3e00eefde753cb1fd5670e3253b444ad701fbd`.
 - PR CI #253: SUCCESS. Post-merge Application Tests #256: SUCCESS. Pages deployment #11: SUCCESS.
+
+
+## 2026-12-19 — AI definition correction in the first Foundations lesson (AMS PR #17)
+
+| Artifact | Status | Evidence / notes |
+|---|---|---|
+| English first-lesson definition | MERGED | `ai-mastery-system:app/main.py`; defines AI as a computer-science field focused on methods for systems performing tasks involving intelligent information processing. |
+| Russian first-lesson definition | MERGED | `ai-mastery-system:app/academy_content.py`; aligned with English and includes recognition, interpretation, prediction, reasoning, planning and decision-making. |
+| Methodological clarification | MERGED | Explicitly allows predefined rules, learned models, other computational methods and combinations; does not imply every AI system must learn or imitate human cognition. |
+| PR #17 | MERGED | https://github.com/shubinlabs/ai-mastery-system/pull/17 |
+| Merge commit | VERIFIED | `1fc505a7ba3340b75a92807709cce9c92aa83fb1` on `mvp/bootstrap`. |
+| Post-merge Application Tests | IN PROGRESS at update | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50432156841 |
+| GitHub Pages deployment | QUEUED at update | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50432156907 |
