@@ -528,3 +528,14 @@ Stage 01 remains IN_PROGRESS / NOT COMPLETE; Stage 02 remains BLOCKED until all 
 - Post-merge Application CI run `50418684459` and Pages deployment run `50418684472` were started on the merge commit; both were IN_PROGRESS at this update. Do not claim post-merge verification or deployment success until their conclusions are SUCCESS.
 - Published target: https://shubinlabs.github.io/ai-mastery-system/. Direct live browser verification remains pending; distinguish CI's built-artifact Playwright check from a human browser visit to the deployed site.
 - `main` remains intentionally unchanged. Stage 01 acceptance state is unchanged (COMPLETE at architecture scope); Stage 02 remains BLOCKED pending separate authorization.
+
+
+## 2026-12-19 — PR #10 Pages deployment verification checkpoint
+
+- GitHub Pages deployment run `50418684472` completed SUCCESS on exact merge commit `bdbb85d90fc96b5222e834e18a7a96bf58ad53fd`; both build/upload and deploy jobs passed. https://github.com/shubinlabs/ai-mastery-system/actions/runs/50418684472.
+- Published URL: https://shubinlabs.github.io/ai-mastery-system/.
+- Direct external inspection of the published URL was unavailable in this environment (web fetch returned inaccessible/internal error). Do not claim a direct human-browser check of the live site.
+- The static Academy Playwright regression test passed in pre-merge Application CI run `50418037524` on PR head `e461d73c5a66089622a4a996923300a1ff791b1e`; this is the exact content tree merged by PR #10. It verifies that clicking `Continue learning` brings `#academy-detail` into the viewport after the lesson list is ready.
+- Post-merge Application CI run `50418684459` remains IN_PROGRESS at this checkpoint. Python tests, JS syntax, Compose validation and Playwright browser installation passed; Docker build/start and subsequent API/browser/static artifact gates had not completed at last poll. Do not mark the post-merge application gate complete until its final conclusion is SUCCESS.
+- PCS read-back was performed for PROJECT_STATE, CHAT_HANDOFF, CHANGELOG and ARTIFACTS after the merge checkpoint; the records include PR #10, merge commit and both workflow IDs.
+- Stage 01 remains COMPLETE at architecture scope (previous explicit user acceptance); Stage 02 remains BLOCKED pending separate authorization. `main` was not changed.
