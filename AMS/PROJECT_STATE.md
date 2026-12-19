@@ -448,7 +448,7 @@ Stage 01 remains IN_PROGRESS / NOT COMPLETE; Stage 02 remains BLOCKED until all 
 
 ## 2026-12-19 — Static AI Academy publication PR #9
 
-- Opened AMS PR #9: https://github.com/shubinlabs/ai-mastery-system/pull/9, branch `feat/static-academy-github-pages`, targeting `mvp/bootstrap`; latest observed head `6aad3b77f54aa47a71ebe217c5dea24432bc644f`. PR is OPEN and GitHub reports mergeable=true; no merge authorization has been given.
+- Opened AMS PR #9: https://github.com/shubinlabs/ai-mastery-system/pull/9, branch `feat/static-academy-github-pages`, targeting `mvp/bootstrap`; latest observed head `92828806a66d66aaaf0dd530b07308e6374fdbad`. PR is OPEN and GitHub reports mergeable=true; no merge authorization has been given.
 - Confirmed the Academy content already exists in the application source: five courses and 44 foundation lessons, with EN/RU translations and advanced lesson variants. A2 Prompt Engineering contains ten authored Stack A lessons and ten separately authored Stack B variants; the existing UI offers A/B/AB/BA sequencing.
 - Identified the publication gap: GitHub Pages previously copied only `app/static/`, while the Academy UI called the FastAPI `/api/v1` endpoints. Pages has no FastAPI service, so course and lesson requests could not resolve.
 - PR #9 adds `scripts/export_academy_static.py`, which seeds a temporary SQLite database using the canonical application seed functions and serializes course/lesson data through the existing API route functions. Pages build now generates `academy-data.json` and enables a static Academy adapter.
