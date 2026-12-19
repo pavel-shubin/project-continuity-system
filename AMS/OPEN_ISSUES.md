@@ -260,3 +260,13 @@ The following supersedes earlier entries that described GAP-033–039 as open ar
 - GAP-039 CLOSED AT STAGE 01 ARCHITECTURE SCOPE — profile/operations/backup-restore baseline specified; resource measurements and restore drill deferred.
 
 These are architecture-scope closures only. Delivery/operational follow-ups remain mandatory before enabling the respective capabilities. AUDIT-05/06 and final Stage 01 acceptance remain pending. Stage 02 remains blocked.
+
+
+## 2026-12-19 — Final Stage 01 architecture disposition checkpoint
+
+- GAP-031–039 are CLOSED AT STAGE 01 ARCHITECTURE SCOPE per AMS GAP_DISPOSITION_REGISTER.md. Delivery/operational gates for GAP-033–039 remain explicit and mandatory before enabling future capabilities.
+- AMS Issues #4/#5 (Packages B/C) are CLOSED WITH LIMITATIONS. Issue #6 (Package D) remains OPEN for final user acceptance governance. Issue #7 remains OPEN for residual MVP UI acceptance limits (independent locale selection, reload/restore, full corpus and WCAG 2.2 AA).
+- AUDIT-03.5 PASS WITH LIMITATIONS; AUDIT-04 PASS WITH OPEN FINDINGS; AUDIT-05 PASS WITH LIMITATIONS; AUDIT-06 PASS WITH LIMITATIONS.
+- 24 architecture Markdown files checked for relative links; zero broken.
+- Application tests run 50414617166 SUCCESS on code commit 9d76a54; Pages deployment 50414425203 SUCCESS. Docs-only run 50414859842 on f804e0a in progress at checkpoint.
+- Stage 01 remains IN_PROGRESS / NOT COMPLETE; Stage 02 remains BLOCKED until separate explicit user acceptance.
