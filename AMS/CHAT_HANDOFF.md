@@ -420,3 +420,13 @@ Current dispositions:
 - Static Academy Playwright smoke extended to verify progress bar separation, typography, and next-lesson navigation in embedded and fullscreen reader.
 - Application CI run `50419458911` was IN_PROGRESS at handoff. Poll to completion before reporting verification.
 - No merge or deployment without explicit approval. `main` unchanged; Stage 01 COMPLETE at architecture scope; Stage 02 BLOCKED pending separate authorization.
+
+
+## 2026-12-19 — PR #11 reader fixes and CI correction
+
+- PR #11 remains open/unmerged: https://github.com/shubinlabs/ai-mastery-system/pull/11. Branch `fix/academy-reader-progress-navigation`; latest head `6052135a977dfeff263269c5d52c5c7fc5a984e6`; base `mvp/bootstrap` at `bdbb85d90fc96b5222e834e18a7a96bf58ad53fd`.
+- Root cause was shared CSS `.lesson-reading-progress{position:sticky;...z-index:10}`. It is now a 4px normal-flow indicator, outside the article text. Reading progress follows the actual scroll container (desktop side panel/fullscreen modal) and page scrolling on mobile; storage is separated by mode.
+- Article body typography: 18.5px desktop, 17px mobile, increased line spacing. Top and bottom Next lesson controls exist in embedded and fullscreen modes; disabled at course end; fullscreen previous navigation retained.
+- Regression tests cover CSS no-overlay behavior, typography and lesson navigation.
+- Earlier workflow attempts failed due stale unit-test assertions and were corrected. Latest-head Application CI run `50419743972` was QUEUED at this handoff; run `50419705066` still ran on the preceding head and is not final evidence.
+- Await successful latest-head CI before considering PR ready. No merge/deployment without explicit approval; `main` unchanged; Stage 02 remains BLOCKED.
