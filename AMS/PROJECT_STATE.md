@@ -405,3 +405,19 @@ AMS canonical working branch mvp/bootstrap now contains PACKAGE_BC_DETAILED_SPEC
 - AUDIT-06 remains PRELIMINARY / NOT PASSED pending current-head application CI, final PCS reconciliation and final review.
 - PR #8 merged into mvp/bootstrap at 41d041237fca11fe0fbe9c36026a9820b5b3de9c; homepage service-card navigation changes and Playwright assertions are included. Application test run 50414425151 is still in progress: Python/JS/Compose passed; Playwright install passed; Docker build/start in progress; API/browser tests pending. Pages run 50414425203 build/upload passed; deploy pending.
 - Stage 01 remains IN_PROGRESS / NOT COMPLETE; Stage 02 remains BLOCKED; separate explicit final user acceptance is still required.
+
+
+## 2026-12-19 — Stage 01 GAP-031–039 architecture dispositions completed
+
+Canonical AMS evidence: ai-mastery-system:mvp/bootstrap/docs/architecture/GAP_DISPOSITION_REGISTER.md.
+
+All nine gaps now have evidence-backed Stage 01 architecture dispositions:
+- GAP-031 closed by independent forward/reverse traceability review.
+- GAP-032 closed by explicit user-approved reconstruction/provenance disposition.
+- GAP-033–039 closed at architecture-specification scope by the detailed API/data/storage/jobs/security/secrets/infrastructure specifications. Per-operation schemas, target physical schema, adapters/workers, sandbox/secret-manager runtime, host measurements and restore drill remain explicitly deferred delivery/operational gates.
+
+AMS Issues #4 and #5 are CLOSED with limitations; Issue #6 remains OPEN for integrated AUDIT-05/06. This does not claim future runtime services are implemented.
+AUDIT-04 PASS WITH OPEN FINDINGS; 23 Markdown links were checked before adding the gap register (refresh link audit to include the new artifact).
+AUDIT-05 evidence review complete; AC-13 awaits final integrated audit. AUDIT-06 pending current-head CI and final review.
+PR #8 merged at 41d041237fca11fe0fbe9c36026a9820b5b3de9c; fix commit 9d76a5419543192b4fa4820e52aff4f08952e392 removes a Playwright selector ambiguity. Run 50414617166 is in progress. Pages deploy run 50414425203 succeeded.
+Stage 01 remains IN_PROGRESS / NOT COMPLETE; Stage 02 remains BLOCKED until all audits pass and the user separately accepts Stage 01.
