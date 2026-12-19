@@ -376,4 +376,4 @@
 - Increased article typography to 18.5px desktop / 17px mobile, with more generous line spacing in both reader modes.
 - Top and bottom next-lesson buttons are present in embedded and fullscreen readers; disabled at the final lesson. Fullscreen previous-lesson navigation remains.
 - Updated unit and Playwright regression tests. Earlier CI attempts exposed stale unit-test assumptions; corrected on latest branch head `6052135a977dfeff263269c5d52c5c7fc5a984e6`.
-- PR #11 remains OPEN / UNMERGED. Latest-head Application CI run `50419743972` was QUEUED at checkpoint; no deployment triggered.
+- PR #11 remains OPEN / UNMERGED. Latest-head Application CI run `50419743972` is IN PROGRESS at checkpoint; no deployment triggered.
