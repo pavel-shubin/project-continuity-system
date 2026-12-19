@@ -648,3 +648,11 @@ Stage 01 remains IN_PROGRESS / NOT COMPLETE; Stage 02 remains BLOCKED until all 
 - `tests/static_academy_smoke.mjs` now asserts both `getBoundingClientRect().height` and computed `height` against the expected 1.5x value and reports rendered/computed/expected pixels on failure.
 - PR #13 CI Application tests run #244 is IN PROGRESS: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50425844140. Python tests, JS syntax, Docker Compose validation passed; Playwright browser installation was in progress at last check. Await full suite result.
 - PR #13 is OPEN / UNMERGED. No merge or Pages deployment. `main` and Stage 01 remain unchanged; scope limited to the requested reader-height correction.
+
+
+## 2026-12-19 — PR #13 CI completed successfully
+
+- Corrective AI Academy reader-height PR #13 remains OPEN / UNMERGED as requested: https://github.com/shubinlabs/ai-mastery-system/pull/13. Head `b89c981be134e5df5c767b142554863718df4722`, base `mvp/bootstrap`.
+- Application Tests run #244 completed SUCCESS on that exact head: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50425844140.
+- All 18 job steps succeeded, including Python unit tests, JS syntax, Docker Compose validation, application startup/health, API/curriculum smoke, browser interaction smoke, static Pages artifact build/preview, and `Run static Academy browser smoke tests` (Playwright). The latter verifies rendered bounding-box height and computed height against the 1.5x expected value.
+- No merge or Pages deployment performed. `main` unchanged. Await user acceptance/explicit merge authorization; no manual live-site check claimed.
