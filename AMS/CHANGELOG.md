@@ -475,3 +475,12 @@
 - Pre-merge CI run #247 passed all 18 steps on the exact PR head. No post-merge workflow run was observed at verification time.
 - PR #13 remains open/unmerged; no Pages deployment triggered.
 
+
+
+## 2026-12-19 — AI Academy lesson reader height reduced by 20% (PR #15)
+
+- Changed desktop lesson reader from a 1.5x viewport-derived max-height to an explicit actual height of `calc((100vh - 230px) * 1.2)`, a 20% reduction from the prior 1.5x target.
+- Added explicit mobile `height:auto` override to retain natural document flow.
+- Updated static Academy Playwright smoke to assert rendered bounding-box height and computed CSS height against the 1.2x target.
+- PR #15: https://github.com/shubinlabs/ai-mastery-system/pull/15; branch `fix/academy-reader-panel-height-20-percent`; latest head `c44d5ee2abadcbf95cdb742c1c883a3c7f7a51ad`; base `mvp/bootstrap`.
+- Latest-head Application Tests run #250 is pending: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50430166669. No merge or Pages deployment; awaiting CI and user acceptance.
