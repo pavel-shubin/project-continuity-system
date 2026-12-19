@@ -428,5 +428,5 @@ Current dispositions:
 - Root cause was shared CSS `.lesson-reading-progress{position:sticky;...z-index:10}`. It is now a 4px normal-flow indicator, outside the article text. Reading progress follows the actual scroll container (desktop side panel/fullscreen modal) and page scrolling on mobile; storage is separated by mode.
 - Article body typography: 18.5px desktop, 17px mobile, increased line spacing. Top and bottom Next lesson controls exist in embedded and fullscreen modes; disabled at course end; fullscreen previous navigation retained.
 - Regression tests cover CSS no-overlay behavior, typography and lesson navigation.
-- Earlier workflow attempts failed due stale unit-test assertions and were corrected. Latest-head Application CI run `50419743972` was QUEUED at this handoff; run `50419705066` still ran on the preceding head and is not final evidence.
+- Earlier workflow attempts failed due stale unit-test assertions and were corrected. Latest-head Application CI run `50419743972` is IN PROGRESS at this handoff; run `50419705066` still ran on the preceding head and is not final evidence.
 - Await successful latest-head CI before considering PR ready. No merge/deployment without explicit approval; `main` unchanged; Stage 02 remains BLOCKED.
