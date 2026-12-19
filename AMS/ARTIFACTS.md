@@ -167,3 +167,18 @@ Canonical AMS synchronization checkpoint: main = mvp/bootstrap = cef7bc88a04bc30
 - AUDIT-03.5 PASS WITH LIMITATIONS; AUDIT-04 PASS WITH OPEN FINDINGS; AUDIT-05 PASS WITH LIMITATIONS; AUDIT-06 PASS WITH LIMITATIONS.
 - GAP-031–039 closed at Stage 01 architecture scope; implementation/operational follow-ups remain explicit.
 - AC-01 PASS; AC-02–AC-12 PASS WITH LIMITATIONS; AC-13 PENDING explicit user acceptance. Stage 01 remains IN_PROGRESS / NOT COMPLETE; Stage 02 remains BLOCKED.
+
+## 2026-12-19 — AI Academy Pages publication: final evidence
+
+| Artifact | Version | Status | Canonical location | Notes |
+|---|---|---|---|---|
+| Static Academy exporter | 0.1.1 | MERGED; CI VERIFIED | ai-mastery-system:mvp/bootstrap/scripts/export_academy_static.py | Exports canonical seeded course/lesson data; repository root added to Python import path. |
+| Static Pages deployment workflow | 0.1.1 | SUCCESS | ai-mastery-system:mvp/bootstrap/.github/workflows/static.yml | Canonical workflow installs requirements, exports academy-data.json, uploads Pages artifact and deploys. Duplicate deploy-pages.yml removed. |
+| Application CI workflow | 0.1.1 | SUCCESS | ai-mastery-system:mvp/bootstrap/.github/workflows/application-tests.yml | Installs requirements before Python tests; full application and static Academy browser smoke passed. |
+| Static Academy export test | 0.1.0 | SUCCESS | ai-mastery-system:mvp/bootstrap/tests/test_static_academy_export.py | Five courses, 44 foundation lessons, EN/RU and A2 deep track verified. |
+| Static Academy browser smoke | 0.1.0 | SUCCESS | ai-mastery-system:mvp/bootstrap/tests/static_academy_smoke.mjs | Homepage navigation, five courses, A/B/AB paths, lesson reader, assets, bilingual switch and local progress verified. |
+| GitHub Pages publication | run 50417135964 | SUCCESS | https://shubinlabs.github.io/ai-mastery-system/ | Build/export, artifact upload and deployment succeeded on commit 6f8aeb0. |
+| Application tests | run 50417136063 | SUCCESS | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50417136063 | Full configured suite passed on commit 6f8aeb0, including Docker/API/browser and static Academy Playwright smoke. |
+
+AMS PR #9: https://github.com/shubinlabs/ai-mastery-system/pull/9 — MERGED at `e28598489f49b5d9665f83877a0e2834a80878da`.
+Latest `mvp/bootstrap` head: `6f8aeb062eb46ea10bd7296333232266a337c314`. `main` remains at `cef7bc88a04bc3042fb410619ddadc9a2b5677f6` by design.
