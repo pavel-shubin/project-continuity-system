@@ -808,3 +808,14 @@ The branch updates current audit/report references and summary counts only. Bran
 - A refinement series followed: run [50435285303](https://github.com/shubinlabs/human-life-architecture/actions/runs/50435285303) exposed a namespace collision in the persistent HTTP client; run [50435495021](https://github.com/shubinlabs/human-life-architecture/actions/runs/50435495021) exposed stale keep-alive sockets as BrokenPipe. The client was updated to retry a stale socket once and artifact naming/version advanced to 005.
 - Latest refinement run [50435895365](https://github.com/shubinlabs/human-life-architecture/actions/runs/50435895365) was in progress at last read-back; no 005 result is claimed. Use run 002 as the verified full-profile evidence until 005 is read back.
 - P07-G04 remains OPEN. Synthetic-only scope; no production ACL adapters, write/revocation freshness, representative relevance judgments, Russian morphology, full entity/relation/revision/actor load, or numeric SLO. No engine selection, production DDL, physical-model acceptance, merge or deployment.
+
+### Package 5 refinement run 005 verified — 2026-12-19
+
+- Run [50435895365](https://github.com/shubinlabs/human-life-architecture/actions/runs/50435895365) completed/success on benchmark commit `96da374ec2ad86cb9a60b1196e73f885e2360907`; both service containers, benchmark and artifact upload passed.
+- Artifact [p07-search-engine-benchmark-005 / 17288616592](https://github.com/shubinlabs/human-life-architecture/actions/runs/50435895365/artifacts/17288616592), 2,671 bytes; SHA-256 `3b4c7ec04a2695e0fac6d8425956bbedb71f87b1a5d1ccd0a8cdaed30c252f07`; artifact API confirms available and unexpired.
+- Verified profile: 100k documents/engine; six locale-query cases en/ru/de; 5 cold service restarts (30 samples/engine), 5 warm repeats (500 samples/engine), 100×10 sustained and 500×1 burst. Both engines recorded zero failed requests (3,000/3,000 concurrency requests succeeded).
+- Cold p50/p95/p99 ms: PostgreSQL 2.609/3.688/3.957; OpenSearch 15.240/41.448/41.781. Warm: PostgreSQL 1.216/1.826/2.193; OpenSearch 6.077/10.409/13.068.
+- Sustained 100 workers: PostgreSQL 1,159.15 req/s (p50/p95/p99 25.395/93.121/291.450 ms); OpenSearch 885.71 req/s (45.270/444.634/793.109 ms).
+- Burst 500 workers: PostgreSQL 224.40 req/s (187.032/491.601/623.456 ms); OpenSearch 529.66 req/s (399.217/669.102/731.604 ms).
+- Query hot path now uses persistent per-thread HTTPConnection for OpenSearch with one stale-socket retry and persistent psycopg connections per worker in concurrent tests; driver/protocol differences remain, so figures are directional, not an engine decision. Retry count is not instrumented.
+- Host page cache not purged; no production ACL/revocation, relevance judgments, Russian morphology, integrated full data-growth corpus, or numeric SLO. P07-G04 remains OPEN. PR #42 remains Draft/Open/unmerged; no main sync, merge, production DDL, physical acceptance or deployment.
