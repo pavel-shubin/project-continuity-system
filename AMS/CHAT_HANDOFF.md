@@ -531,3 +531,12 @@ Current dispositions:
 - Stage 01 is COMPLETE; do not reopen architecture acceptance or roadmap work. Continue only with AI Academy/AMS corrections requested by the user.
 - Next action: user review/acceptance of PR #14; await explicit merge authorization.
 
+### Merge confirmation — 2026-12-19
+
+- User explicitly authorized merge. PR #14 is now CLOSED / MERGED into `mvp/bootstrap`.
+- Merge commit: `e235da6f59781a23876ac2ee7a75472365808e4b`.
+- Verified `mvp/bootstrap` head equals that merge commit. PR #14 merged_at: `2026-12-19T02:02:04Z`.
+- CI run #247 passed all 18 steps on the exact PR head before merge. No separate post-merge workflow run was found for the merge commit at verification time.
+- PR #13 remains OPEN / UNMERGED and unchanged. No Pages deployment was triggered.
+- Unified Academy curriculum task is DONE; do not merge PR #13 or deploy without separate explicit authorization.
+
