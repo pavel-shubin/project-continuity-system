@@ -709,7 +709,7 @@ No P-07 gate closed. Stage 3 remains In Progress; physical audit remains NOT PAS
 
 ## 2026-12-19 — HLA internal audit: simplify Stage 3 around an MVP-first outcome
 
-**User direction:** The owner selected an internal audit (no external outreach or spending) and stated the primary objective is to develop the HLA platform, not to expand coordination/documentation overhead. The owner permitted use of contact email shubin-work@mail.ru in project correspondence; do not publish this address in the public HLA repository or public artifacts by default.
+**User direction:** The owner selected an internal audit (no external outreach or spending) and stated the primary objective is to develop the HLA platform, not to expand coordination/documentation overhead. The owner supplied a contact email for possible project correspondence; keep the address out of public repositories and artifacts unless separately requested for a specific public purpose.
 
 **Source read-back:** HLA main `README.md` (SHA df09d32fa0c39c0112a70b904478e9403595318d), `docs/project/PROJECT_STATE.md` (SHA 3a16f7bf700e8bbdf8be6ba3bd66673bdcf6ed24), `docs/project/ROADMAP.md` (SHA 1b5ae95f879aa08ab0b78e8d0662f039834b250f), plus the current Package 2/5/6 evidence artifacts on HLA main.
 
