@@ -764,3 +764,10 @@ The branch updates current audit/report references and summary counts only. Bran
 - Synthetic generated search text and simple tokenization do not establish multilingual relevance, morphology, real ACL owner-boundary enforcement, revocation propagation, production adapters, SLOs or engine selection.
 - Current HLA PR head after protocol update: `378b5797faac1cada87c8c19b685fdd962166369`; PR #42 remains Draft/Open/unmerged, mergeable=false. No main sync, merge, deployment, production SQL/DDL/migrations or physical-model acceptance.
 - P07-G04 remains Open; P07-G10 NOT PASSED; Stage 3 remains In Progress.
+
+
+### Benchmark workflow bootstrap correction — 2026-12-19
+
+- First attempt [50429297662](https://github.com/shubinlabs/human-life-architecture/actions/runs/50429297662) failed during service initialization before checkout or benchmark execution. PostgreSQL became healthy; OpenSearch 2.19.1 stopped because its Docker image requires `OPENSEARCH_INITIAL_ADMIN_PASSWORD` even with the security plugin disabled.
+- Added a disposable CI-only bootstrap password environment variable to `.github/workflows/package-05-search-benchmark.yml`; no secret or production credential is used.
+- Corrected workflow run [50429418471](https://github.com/shubinlabs/human-life-architecture/actions/runs/50429418471) was queued on exact head `248cbb2146d4f7e4af0c58ac5fecdb76afa52738`. Awaiting service startup and actual benchmark result; no successful engine execution is claimed.
