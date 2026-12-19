@@ -695,3 +695,12 @@ The branch updates current audit/report references and summary counts only. Bran
 
 - Package 2 workflow run 50426818770 completed/success on exact current HLA PR #42 head e92e99891c93455dd4c61cf91c6ebf3327724343; 136/136 assertions passed, 0 failed; 11 policy-clarification rows remain blocked; production owner adapters verified: 0.
 - Mermaid validation run 50426818606 on the same exact head was in progress at the time of this read-back. Earlier successful Mermaid validation 50426314195 covers the unchanged code/diagram set; later commits are documentation/evidence updates.
+
+
+### HLA latest docs-only branch head — 2026-12-19
+
+- HLA PR #42 current head: a18ff74b62e19455b910c7701ecb2b4d9322ba16; Draft/Open/unmerged; 73 ahead / 6 behind main; mergeable=false. PR body refreshed; no main synchronization, merge or deployment.
+- Package 2 run 50426818770 and Mermaid run 50426818606 both passed on exact prior head e92e99891c93455dd4c61cf91c6ebf3327724343. The latest changes since that passing head are evidence-register and PROJECT_STATE documentation updates only.
+- New exact-current-head runs 50426944586 (Package 2) and 50426944610 (Mermaid) were in progress at checkpoint.
+- Package 5 streaming corpus run 50426057069 PASS (1.46m rows; artifact 17284425060) and ACL/revision correctness run 50426314265 PASS (22/22; artifact 17284315710). P07-G04 remains Open; no DB/search concurrency/performance/SLO.
+- Package 2 remains Open for 11 owner-policy rows and 0 production adapters; Package 6 legal/data-owner blockers Deferred/Open; P07-G10 NOT PASSED; Stage 3 In Progress.
