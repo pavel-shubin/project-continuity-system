@@ -448,3 +448,13 @@ Current dispositions:
 - Scoped Next/Previous lesson interactions to `#lesson-modal`, selecting the first visible modal control. Latest head `59b0a9d99fef879e0a5eddf391705d1b305c2955`.
 - New Application CI run `50420320035` is QUEUED. Wait for the full run to succeed before merging PR #11. User authorized merge into `mvp/bootstrap` only after successful CI.
 - PR #11 remains OPEN / UNMERGED; no Pages deployment yet. `main` unchanged; Stage 01 COMPLETE at architecture scope; Stage 02 BLOCKED.
+
+
+## 2026-12-19 — Chat handoff: PR #11 merged
+
+- Work scope remains AI Academy / AMS fixes only. Stage 01 is COMPLETE; do not re-open its audits or acceptance and do not plan later stages unless asked.
+- PR #11 merged into mvp/bootstrap: https://github.com/shubinlabs/ai-mastery-system/pull/11. Merge commit b23f7c4ca5e0e2caf781198fa10cf44b9facb6c5; merge confirmed by GitHub.
+- Pre-merge PR-head CI run #240 succeeded on head 59b0a9d99fef879e0a5eddf391705d1b305c2955.
+- Post-merge Application CI run #241 is still in progress at checkpoint; Python, JS syntax and Compose checks passed, Playwright installation in progress. Continue polling until final conclusion; inspect all later Docker/API/browser/static Academy smoke steps.
+- Pages workflow #7 build job succeeded and uploaded artifact; deploy job was queued at checkpoint. Verify final deploy job and workflow conclusion before calling it published.
+- Live URL https://shubinlabs.github.io/ai-mastery-system/ could not be fetched from this environment; distinguish successful GitHub deployment from direct browser verification.
