@@ -302,3 +302,11 @@
 - Published URL: https://shubinlabs.github.io/ai-mastery-system/. Direct external URL inspection was not possible from this runtime due DNS/network access; deployment status and CI browser verification are confirmed.
 - `main` intentionally remains at `cef7bc88a04bc3042fb410619ddadc9a2b5677f6`; no branch synchronization was requested.
 - Static Pages progress is local to the browser; Prompt Lab remains local-only; local Docker remains FastAPI-backed.
+
+
+## 2026-12-19 — AMS Stage 01 explicitly accepted
+
+- User gave separate, explicit final acceptance of Architecture 1.0.0 with all limitations, reconstructed-provenance caveats and deferred implementation/operational gates preserved.
+- Recorded AC-13 ACCEPTED and Stage 01 COMPLETE at architecture scope in AMS `main` documentation commit `3d81778b9cceea4418a14b6bedf9546020ab11e0`; read-back verified.
+- Stage 02 remains BLOCKED until separately authorized. No deferred implementation or operational gate is waived.
+- PR #9 was already merged into `mvp/bootstrap` before this acceptance task; no PR #9 merge was performed here. Branches intentionally remain separate: `main` 3d81778, `mvp/bootstrap` 6f8aeb0.
