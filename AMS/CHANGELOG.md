@@ -493,3 +493,13 @@
 - Static Academy Playwright test checks actual rendered and computed height against the 1.2x target.
 - CI was not complete at merge time: PR run #250 was still in progress (initial Python/JS/Compose checks passed); post-merge Application Tests #251 and Pages workflow #10 were queued. No deployment success claimed.
 - PR #13 remains open/unmerged and separate.
+
+
+### AI Academy content quality audit (PR #16)
+
+- Reviewed all 44 bilingual Academy lessons across five courses.
+- Expanded the nine original starter lessons in English for depth parity; removed obsolete Track A labels from A2; corrected the Russian A2 course description.
+- Clarified prompt injection and RAG trust boundaries, added OWASP/NIST/Google/Transformer references, qualified product examples as time-sensitive, and documented the course-specific A2 pass threshold.
+- Added `docs/academy/CONTENT_QUALITY_REVIEW.md` as a lesson-by-lesson audit register.
+- PR #16 merged to `mvp/bootstrap` at `fc3e00eefde753cb1fd5670e3253b444ad701fbd`.
+- PR CI #253: SUCCESS. Post-merge Application Tests #256: IN PROGRESS at this update. Pages deployment #11: SUCCESS.
