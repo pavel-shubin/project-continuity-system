@@ -569,3 +569,16 @@ Current dispositions:
 PR #16 is merged into `mvp/bootstrap` at `fc3e00eefde753cb1fd5670e3253b444ad701fbd`. The audit covers all 44 bilingual lessons across AI Foundations (9), Modern AI Tools and Models (11), Working Effectively with AI (11), Building Your Personal AI Workflow (3), and A2 Prompt Engineering (10). The nine original starter lessons were expanded in English; all ten A2 lessons had obsolete Track A labels removed; the Russian A2 course description now reflects the unified course. Prompt-injection/RAG security, retrieval limitations, product-currency caveats, and the A2 course-specific assessment threshold were clarified. Review register: https://github.com/shubinlabs/ai-mastery-system/blob/mvp/bootstrap/docs/academy/CONTENT_QUALITY_REVIEW.md.
 
 PR CI #253 is SUCCESS. GitHub Pages deployment #11 is SUCCESS and reports https://shubinlabs.github.io/ai-mastery-system/. Post-merge Application Tests #256 SUCCESS.
+
+
+## 2026-12-19 — AI definition correction in the first Foundations lesson (AMS PR #17)
+
+| Artifact | Status | Evidence / notes |
+|---|---|---|
+| English first-lesson definition | MERGED | `ai-mastery-system:app/main.py`; defines AI as a computer-science field focused on methods for systems performing tasks involving intelligent information processing. |
+| Russian first-lesson definition | MERGED | `ai-mastery-system:app/academy_content.py`; aligned with English and includes recognition, interpretation, prediction, reasoning, planning and decision-making. |
+| Methodological clarification | MERGED | Explicitly allows predefined rules, learned models, other computational methods and combinations; does not imply every AI system must learn or imitate human cognition. |
+| PR #17 | MERGED | https://github.com/shubinlabs/ai-mastery-system/pull/17 |
+| Merge commit | VERIFIED | `1fc505a7ba3340b75a92807709cce9c92aa83fb1` on `mvp/bootstrap`. |
+| Post-merge Application Tests | IN PROGRESS at update | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50432156841 |
+| GitHub Pages deployment | QUEUED at update | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50432156907 |
