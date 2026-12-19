@@ -671,3 +671,15 @@ Stage 01 remains IN_PROGRESS / NOT COMPLETE; Stage 02 remains BLOCKED until all 
 - Stage 01 remains COMPLETE at architecture scope; this is an AI Academy content/UI slice only and does not reopen Stage 01, change the roadmap, or authorize a later stage.
 - **Current status: AWAITING USER ACCEPTANCE / MERGE AUTHORIZATION.**
 
+### Merge confirmation — 2026-12-19
+
+- User explicitly authorized merge of PR #14 into `mvp/bootstrap`.
+- PR #14 was marked ready for review and merged successfully using a merge commit.
+- Merge commit: `e235da6f59781a23876ac2ee7a75472365808e4b`.
+- Verified GitHub PR state: CLOSED / MERGED; merged_at `2026-12-19T02:02:04Z`.
+- Verified `mvp/bootstrap` now points to the merge commit. The branch README contains the unified curriculum description.
+- Pre-merge CI run #247 passed all 18 steps on the exact PR head. No additional push-triggered workflow run was returned for the merge commit at verification time; do not describe post-merge CI as having run.
+- PR #13 remains OPEN / UNMERGED, unchanged, based on `mvp/bootstrap`; no merge or deployment of PR #13.
+- No Pages deployment was triggered as part of PR #14 merge.
+- **PR #14 status: DONE / MERGED.**
+
