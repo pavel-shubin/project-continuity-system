@@ -385,3 +385,10 @@
 - Prior run `50419743972` failed at browser interaction smoke due to the stale `Next article` selector; earlier workflow steps including Python tests, JS syntax, Compose validation, Playwright installation, Docker health and API smoke passed.
 - New Application CI run `50420126536` on corrected head is IN PROGRESS; merge remains gated on complete SUCCESS, including application browser smoke and static Pages browser smoke.
 - PR #11 remains open/unmerged; user authorized merge into `mvp/bootstrap` only after successful CI. No deployment triggered yet.
+
+
+## 2026-12-19 — PR #11 browser smoke selector scoped to fullscreen reader
+
+- Run `50420126536` failed in `tests/browser_smoke.mjs` because a global Next lesson selector matched four duplicate embedded/fullscreen top/bottom controls.
+- Scoped Next/Previous selectors to `#lesson-modal`; commit `59b0a9d99fef879e0a5eddf391705d1b305c2955`.
+- Run `50420320035` on this corrected head is QUEUED. No merge until complete CI success; PR #11 remains open/unmerged and no deployment has occurred.
