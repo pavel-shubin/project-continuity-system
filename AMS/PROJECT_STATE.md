@@ -656,3 +656,18 @@ Stage 01 remains IN_PROGRESS / NOT COMPLETE; Stage 02 remains BLOCKED until all 
 - Application Tests run #244 completed SUCCESS on that exact head: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50425844140.
 - All 18 job steps succeeded, including Python unit tests, JS syntax, Docker Compose validation, application startup/health, API/curriculum smoke, browser interaction smoke, static Pages artifact build/preview, and `Run static Academy browser smoke tests` (Playwright). The latter verifies rendered bounding-box height and computed height against the 1.5x expected value.
 - No merge or Pages deployment performed. `main` unchanged. Await user acceptance/explicit merge authorization; no manual live-site check claimed.
+
+## 2026-12-19 — AI Academy unified curriculum (PR #14)
+
+- User authorized combining the content from the separate learning stacks without repeated information across all AI Academy modules/courses.
+- Implemented on AMS branch `feat/unified-academy-curriculum`, based on `mvp/bootstrap`; latest head: `3a44596d9afa571a6bb0c47b03954d93ca049caf`.
+- Draft PR #14: https://github.com/shubinlabs/ai-mastery-system/pull/14 — OPEN / DRAFT / UNMERGED; GitHub reports mergeable=true. Base: `mvp/bootstrap`.
+- The learner-facing Academy now has one integrated lesson per topic across five bilingual courses / 44 lessons. A2 Prompt Engineering's ten lessons combine practical base material with distinct conceptual enrichment, labs, deliverables and mastery criteria; repeated boilerplate mistakes/knowledge checks and duplicate diagrams are excluded. Generic auto-generated advanced practice boilerplate was removed from the other courses; their authored bilingual lesson additions remain.
+- Removed learner-facing A/B, AB/BA and foundation/advanced selectors. API and static Pages export now use one `unified` lesson version (static payload schema v2). Course/lesson IDs remain unchanged. Existing completion from either legacy version is recognized and unified; progress updates synchronize legacy advanced completion. Static browser progress and reading-position keys migrate/read legacy values.
+- Updated README, content-experience documentation, API/static export, and Python/Playwright regression tests.
+- Latest-head Application Tests run #247 completed SUCCESS on exact head `3a44596d9afa571a6bb0c47b03954d93ca049caf`: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50427840116. All 18 steps passed: Python unit tests, JS syntax, Docker Compose, Playwright install, Docker build/start, app health, API/curriculum smoke, browser interaction smoke, static Pages artifact/export, local Pages preview, static Academy Playwright smoke and cleanup.
+- An earlier run #246 failed only because the browser smoke still expected the removed A/B controls; that test was corrected in the next commit and run #247 passed on the corrected head.
+- PR #13 (reader actual-height correction) remains OPEN / UNMERGED and unchanged. No PR was merged and no Pages deployment was triggered for PR #14. No change to `main`.
+- Stage 01 remains COMPLETE at architecture scope; this is an AI Academy content/UI slice only and does not reopen Stage 01, change the roadmap, or authorize a later stage.
+- **Current status: AWAITING USER ACCEPTANCE / MERGE AUTHORIZATION.**
+
