@@ -705,3 +705,158 @@ No P-07 gate closed. Stage 3 remains In Progress; physical audit remains NOT PAS
 - Merged PR #34 using a merge commit. GitHub returned merged=true; PR read-back is closed/merged. Merge commit and new HLA main SHA: `d2430be797f45b726b2e79fa1d25bab49400650f`.
 - Added `docs/data-model/P07_OWNER_LEGAL_INPUTS_THREE_STREAMS.md` v1.0.0 to HLA main. The document separates Package 2 module-owner contracts (23 fields), Package 5 product/architecture workload approval, and Package 6 data-owner facts plus separate qualified legal counsel review. It is a consultation package; no external requests were sent and no owner/legal decisions are implied.
 - PR #29 remains untouched and Open/unmerged. Stage 3 remains In Progress; physical audit NOT PASSED; no P-07 gate closed; no production DDL/ORM/migrations/provisioning authorized. PR #34 merge does not complete Packages 2/5/6 or Stage 3.
+## 2026-12-19 — HLA internal audit: simplify Stage 3 around an MVP-first outcome
+
+**User direction:** The owner selected an internal audit (no external outreach or spending) and stated the primary objective is to develop the HLA platform, not to expand coordination/documentation overhead. The owner supplied a contact email for possible project correspondence; keep the address out of public repositories and artifacts unless separately requested for a specific public purpose.
+
+**Source read-back:** HLA main `README.md` (SHA df09d32fa0c39c0112a70b904478e9403595318d), `docs/project/PROJECT_STATE.md` (SHA 3a16f7bf700e8bbdf8be6ba3bd66673bdcf6ed24), `docs/project/ROADMAP.md` (SHA 1b5ae95f879aa08ab0b78e8d0662f039834b250f), plus the current Package 2/5/6 evidence artifacts on HLA main.
+
+**Audit findings and recommended proportional treatment:**
+- **Package 2 / typed references:** 8/31 fields have bounded generic test-double evidence; 23/31 remain unexecuted. This does not justify recruiting 12 module owners immediately. Prioritize only the references required by the first MVP vertical slice; implement/test against already accepted contracts where possible. Keep unresolved owner-specific semantics explicitly blocked rather than inventing allowlists or production resolver behavior. Expand field coverage incrementally as modules are built.
+- **Package 5 / workload and performance:** 821/821 synthetic ACL correctness assertions are useful bounded evidence, but they are not performance measurements. Defer representative workload approval, EXPLAIN and p50/p95/p99 benchmarking until an MVP workflow and realistic usage assumptions exist. Keep basic authorization correctness as a development requirement; do not invent numeric SLOs.
+- **Package 6 / privacy and legal:** 12 domains × 9 candidate locations = 108 rows, 0 source-backed mappings; all remain unassessed. For a non-production prototype, use synthetic data only and avoid real personal data. Defer full factual data-flow mapping and qualified legal review until real data, external providers, public user accounts or production processing are in scope. Before those uses, obtain source-backed facts and appropriate legal review; do not invent lawful basis, retention or erasure rules.
+- **MVP-first path:** identify one narrow, end-to-end user journey; prototype UI and application behavior with synthetic fixtures/mock adapters while preserving accepted module boundaries. Use that slice to reveal which contracts and data behaviors are genuinely needed. Reassess the physical model and audit against the concrete slice before any production persistence implementation.
+
+**Non-negotiable current constraints:** Stage 3 remains In Progress; physical audit remains NOT PASSED; physical model remains Draft; no production SQL/DDL/ORM schema/migrations/provisioning until a Passed physical audit and separate explicit owner acceptance of the exact physical model. Do not silently waive these controls. This audit note is a proposed execution simplification, not an amendment to the canonical HLA roadmap or an approval of production implementation. No external requests were sent, no budget committed, no gates closed, and no HLA code/schema changed.
+
+**Next practical step:** propose a concrete MVP vertical slice and its smallest required technical scope, then ask the owner to accept that scope before implementation planning. Keep performance/legal deep dives out of the critical path until their real triggers arise.
+
+
+## 2026-12-19 — HLA MVP-first editorial workflow implementation started
+
+- Owner explicitly accepted the MVP-first direction and authorized preparation/development of the first vertical slice: create material → edit → review → publish → public reading. Requirements: minimize documentation, use synthetic content, preserve current physical-model restrictions, work on a separate branch and PR.
+- HLA PR #35: https://github.com/shubinlabs/human-life-architecture/pull/35; branch `stage-05/mvp-editorial-workflow`; current head `efba5d6f39b3fd79ac5ff702d877330cfd900412`; based on main `d2430be797f45b726b2e79fa1d25bab49400650f`; compare 17 commits ahead / 0 behind; PR Open, merged=false, mergeable=true.
+- Implemented a local editorial workspace in existing vanilla prototype: create/edit drafts, submit for review, return for changes, approve/publish, and public article hash route. Added Russian slug handling, duplicate-slug suffixes, escaped Markdown rendering, responsive styles, and workflow state-transition tests.
+- Persistence is intentionally local to one browser via localStorage. No authentication, role enforcement, shared server persistence, cross-device access, real review identities, production data model, SQL/DDL, ORM, migrations, or provisioning. This is not a production publication backend; public route only resolves in the browser containing the local draft/published data.
+- Relevant exact-head CI: MVP editorial workflow run `50418101225` on head `efba5d6f39b3fd79ac5ff702d877330cfd900412` completed with conclusion success; job's JavaScript syntax check and Node test command both succeeded. Repository-wide Mermaid validation run `50418101202` was still queued at this checkpoint. Earlier exact-head test run `50418009961` also succeeded, but latest head is the one above.
+- Browser acceptance on the owner's Mac has not been performed; no claim of local execution or visual acceptance. Owner should test the branch/prototype before any merge or deployment. No merge authorization was given; PR #35 remains open. HLA main is unchanged. Stage 3 remains In Progress and physical audit NOT PASSED; no production schema or physical model changes.
+- Next: read back final PR diff and wait for the repository-wide Mermaid check to finish; then request owner browser acceptance of the local prototype. After acceptance, decide separately whether to proceed to server-backed persistence/authentication. Do not merge or publish before explicit owner acceptance.
+
+
+### CI terminal results and current HLA MVP PR state
+
+- HLA PR #35 latest exact head `efba5d6f39b3fd79ac5ff702d877330cfd900412`; main remains `d2430be797f45b726b2e79fa1d25bab49400650f`; compare 17 ahead / 0 behind. PR state Open, merged=false, mergeable=true.
+- Exact-head editorial workflow run `50418101225`: completed/success. Both JavaScript syntax check and Node test command completed successfully.
+- Exact-head Mermaid workflow run `50418101202`: completed/success. ER view coverage validation, rendering every fenced Mermaid block and SVG artifact upload all succeeded.
+- GitHub check-runs read-back on the exact head shows both checks completed/success (push and pull_request event instances).
+- This completes automated validation for the current PR head. It does not constitute browser/visual acceptance. Owner's Mac/local worktree was not accessed; the user must review the prototype in a browser. PR #35 remains unmerged and no publication/deployment occurred.
+
+
+## 2026-12-19 — Owner direction supersedes MVP-first deferral: integrated Stage 3 closure
+
+**Latest owner instruction:** Combine Package 2, Package 5 and Package 6 into one coordinated execution stream; execute all independent work in parallel, close all evidence possible, and complete the integrated P-07 physical audit. The earlier MVP-first recommendation to defer Package 5 performance work and Package 6 legal/data-flow work is now superseded as the active execution direction. Historical rationale remains above for traceability.
+
+**HLA integrated PR:** https://github.com/shubinlabs/human-life-architecture/pull/42 — draft, Open, unmerged, mergeable=true. Branch: stage-03/p07-integrated-closure-2026-12-19-v2. Current head: e35a1963c9bb20bc54c8c3ca3ad014b023b22fc1. Compared with current main: 27 commits ahead / 0 behind. PR contains one coordinated plan, Package 2 resolver probe, synchronized evidence register, physical audit/review, and project state. Main is not changed by PR #42. HLA main's latest homepage hero update is preserved in the integrated branch through a merge commit.
+
+**Executed evidence:**
+- Package 2: 31/31 registry fields inventoried; bounded synthetic test-double evidence now covers 20/31 fields (historical 8/31 plus 12 new resolver-evidence-only fields). New run HLA-PKG02-RESOLVER-EVIDENCE-002 passed 136/136 assertions, 0 failures in GitHub Actions run 50424142254 on exact head e35a1963c9bb20bc54c8c3ca3ad014b023b22fc1. Artifact 17282498782. Eleven rows classified Both remain blocked pending exact owner-policy clarification; production owner adapters verified: 0.
+- Package 5: PR #25 merged; 821/821 synthetic ACL Cartesian correctness assertions passed. This is not a performance benchmark. Approved representative workload, DB/search EXPLAIN, p50/p95/p99 and SLO remain absent.
+- Package 6: PR #26 merged; 12 domains × 9 candidate processing locations = 108 rows, all UNASSESSED. No source-backed data-flow mappings, accountable data-owner confirmations, qualified legal opinion or owner-approved retention/erasure policy.
+- Mermaid validation on the same HLA PR head: run 50424144848 completed/success; ER view coverage, fenced Mermaid rendering and SVG artifact upload passed.
+
+**Current canonical HLA status:** Stage 3 In Progress; logical model 0.3.0 Accepted; physical model 0.18.9 Draft; P-07 evidence register 0.6.12; unified execution package 0.1.9; physical audit 1.11.10 NOT PASSED; review report 1.2.34 NOT PASSED. P07-G10 remains NOT PASSED; P07-G11 acceptance is not prepared. P07-G08 remains Passed only at bounded documentation/render scope. EVT-OPEN-001..008 and Package 4/full-schema validation remain dependencies. PR #29 remains Open/unmerged under the existing owner instruction.
+
+**Remaining external/owner blockers:** 11 Package 2 owner-policy clarifications; approved Package 5 workload and operational parameters; Package 6 data-owner assignments and source-backed facts; qualified legal review; event/DB gate decisions. These facts and decisions will not be fabricated. No external requests have been sent. No production SQL/DDL/ORM/migrations/provisioning, physical-model acceptance, main merge or public deployment is authorized.
+
+**Next:** Continue the unified stream against the decision-ready input pack; collect missing owner/legal evidence as it becomes available; rerun the integrated audit only when dependencies are evidenced. Do not mark Stage 3 complete while gates remain open.
+
+
+### Latest HLA read-back — 2026-12-19 (main synchronized again)
+
+- HLA main latest SHA: cbe57fb556694f652f905472a3e4e63e7882ffa1; this includes the Library book-card UI refinement and is preserved in the integrated branch.
+- HLA PR #42 remains draft/Open/unmerged/mergeable; branch stage-03/p07-integrated-closure-2026-12-19-v2; current head 5f61863d4a424877173cfde83493d3272ddb2924; compare 32 ahead / 0 behind.
+- Latest Package 2 GitHub Actions run 50424476793 on exact head 5f61863d4a424877173cfde83493d3272ddb2924 completed/success; 136/136 new synthetic resolver assertions passed; artifact 17282837342. 20/31 total fields have bounded synthetic test-double coverage; 11/31 remain owner-policy gaps; no production owner adapters verified.
+- Package 5: 821/821 synthetic ACL correctness assertions; no representative performance workload/benchmark. Package 6: 108 domain/location pairs remain UNASSESSED; no source-backed flows or legal/retention decisions.
+- HLA P-07 register 0.6.13; unified package 0.1.9; audit 1.11.11 NOT PASSED; review 1.2.35 NOT PASSED; project state 1.1.82. P07-G10 NOT PASSED; G11 not prepared.
+- Mermaid validation run 50424476659 completed/success on the same head; ER view coverage, fenced Mermaid rendering and SVG artifact upload passed.
+- PR #29 remains Open/unmerged. No main merge, external outreach, production DDL/ORM/migrations/provisioning, physical-model acceptance or deployment is authorized.
+
+
+### HLA integrated P-07 owner decision checkpoint — 2026-12-19
+
+- Scale selected by owner: growing public platform. Legal determinations are deferred as blockers; independent technical work continues.
+- HLA PR #42 now includes `P07_OWNER_DECISION_BATCH_002.md` v0.1.0: 11 typed-reference owner-contract questions with recommended defaults, a proposed (not approved) growth benchmark profile, and Package 6 legal/data-owner blocker register with safe independent technical work.
+- PR #42 head: `26d316c8bbac9d901ee323283473820c4add3e2e`; open draft, unmerged. File read-back verified. No CI runs were returned for this docs-only head; earlier CI remains evidence for the earlier exact head only.
+- Current disposition unchanged: Stage 3 In Progress; physical audit NOT PASSED; no physical-model acceptance or production DDL/SQL/migrations; no main merge/deployment. PR #29 stays open/unmerged.
+- Immediate owner decision pending: approve or amend proposed synthetic workload profile; module owners must still provide the 11 Package 2 contracts, and Package 6 remains blocked pending data-owner facts and qualified legal review.
+
+
+### HLA decision batch 002 — final branch read-back (2026-12-19)
+
+- HLA PR #42 final head: `d0f9c4eaf5296a121d446d1795c88983f1f08d97`; draft/Open/unmerged. Decision batch, evidence gate register and PROJECT_STATE updates all read back successfully.
+- No workflow runs were returned for this docs-only head. Earlier exact-head Package 2 and Mermaid successes remain tied to their prior commit and are not overstated.
+- Owner-selected scale: growing public platform. Legal questions remain explicit blockers while independent technical work continues. Package 5's numeric profile is proposed only and awaits owner approval; Package 2 owner contracts and Package 6 source/legal inputs remain outstanding.
+- Stage 3 In Progress; P07-G10 NOT PASSED; no G11 acceptance, DDL, main merge or deployment.
+
+
+### HLA Package 5 first approved synthetic corpus — completed 2026-12-19
+
+- Owner-approved growing-public-platform profile generated in GitHub Actions run 50426057069: 1,460,000 rows (100k entities, 1m relations, 250k revisions, 100k search docs, 10k actors), seed 20261219, logical SHA-256 `ec74df05b47bf1f2f3b68412dfcfeb32ca857f69ba2786d2247ec3afd7c72461`. Artifact 17284425060 was downloaded and independently verified.
+- Package 2 run 50426057068 passed on the same commit: 136/136 synthetic resolver assertions plus bounded IAM test-double vectors. No production owner adapters verified.
+- HLA PR #42 includes updated owner-decision batch v0.2.1, workload protocol v0.2.0, Evidence Gate Register, PROJECT_STATE and PR description. Latest head `574f0cbafb665dde429c794689b6f3806862e166`, draft/Open/unmerged.
+- Package 5 result is corpus generation only; engine-backed concurrency, EXPLAIN, p50/p95/p99, throughput and SLO remain unexecuted. P07-G04 Open. Package 2 11 owner contracts and Package 6 legal/data-owner inputs remain blocked. Stage 3 In Progress; physical audit NOT PASSED.
+
+
+### HLA current branch and CI checkpoint — 2026-12-19
+
+- Current PR #42 branch head: `5b9e0c8ef534f0148dcba1b0c1ccfdefd1c7c72c`; draft/open/unmerged. Six commits behind current main (`76d56f6f48a0bfeb47b3cab0f0df44108bf8bdc2)); mergeability false. No automatic update/merge performed.
+- Latest-head CI at checkpoint: Mermaid run 50426086591 in progress; Package 2 run 50426086545 queued. Earlier Package 2 50426057068 and Package 5 corpus run 50426057069 passed on their exact commit.
+- Package 5 corpus artifact was read back and verified; 1,460,000 rows, SHA-256 `ec74df05b47bf1f2f3b68412dfcfeb32ca857f69ba2786d2247ec3afd7c72461`.
+- P07-G04 remains open; Package 2 11 owner contracts and Package 6 legal/data-owner inputs remain outstanding; physical audit NOT PASSED.
+
+
+### HLA Package 5 correctness and corpus evidence — 2026-12-19
+
+- Owner-approved synthetic profile now has two complementary successful results: (1) streaming corpus generation run 50426057069, 1.46m rows with independently verified artifact/hash; (2) in-memory profile/ACL/revision correctness run 50426314265, 22/22 assertions, including revision references and public/protected oracle cases.
+- Package 2 run 50426314239 passed on the same HLA commit. Mermaid validation run 50426314195 is in progress.
+- Neither Package 5 run measures DB/search latency, throughput, concurrency, EXPLAIN or SLO. P07-G04 remains Open. PR #42 Draft/Open/unmerged, six commits behind main; physical audit NOT PASSED.
+
+
+### HLA Package 5 execution — final owner-approved profile checkpoint (2026-12-19)
+
+- HLA PR #42 latest observed head `0a082534b8fa540b3dc26c3a2beed3f5121df79f`; draft/open/unmerged, mergeable=false, six commits behind main. No merge/deployment.
+- Package 5: streaming corpus run 50426057069 PASS; artifact 17284425060 independently read back (1.46m rows, SHA verified). ACL/revision run 50426314265 PASS, 22/22 assertions; artifact 17284315710.
+- Latest-head Package 2 run 50426466390 PASS. Mermaid run 50426466391 in progress; prior run 50426314195 passed 9/9 Mermaid blocks and uploaded artifact 17282983946.
+- P07-G04 remains Open; no engine-backed benchmark, EXPLAIN, concurrency, latency/throughput or SLO. Package 2 owner contracts and Package 6 legal/data-owner inputs remain blocked; physical audit NOT PASSED.
+
+
+### HLA execution checkpoint — Package 5 approved baseline and Package 2 CI (2026-12-19)
+
+- Owner approved the growing-public-platform synthetic profile and legal-blocker direction.
+- Package 5: streaming corpus run 50426057069 PASS (1.46m records, artifact 17284425060, logical SHA-256 ec74df05b47bf1f2f3b68412dfcfeb32ca857f69ba2786d2247ec3afd7c72461); ACL/revision correctness run 50426314265 PASS (22/22, artifact 17284315710, corpus SHA-256 c3288afe4eede9c5160a75350f0d02db7a5b7ff8f6728876722fb1c26e733aec).
+- Package 2 exact-current-head run 50426466390 PASS on HLA head 0a082534b8fa540b3dc26c3a2beed3f5121df79f: 136/136 assertions, 0 failures; 11 owner-policy rows remain blocked; production owner adapters 0.
+- HLA PR #42 latest head recorded as b43412ba6f08539a9e29a64ec2362e294824b88f; Draft/Open/unmerged; 63 ahead / 6 behind main, mergeable=false. No branch synchronization, merge or deployment.
+- No DB/search benchmark, concurrency, EXPLAIN, latency/throughput or SLO evidence. P07-G04 remains Open; P07-G09 Open; P07-G06 Deferred/Open; P07-G10 NOT PASSED; Stage 3 In Progress.
+
+
+### HLA current PR #42 checkpoint — 2026-12-19
+
+- Latest head `b43412ba6f08539a9e29a64ec2362e294824b88f`; Draft/Open/unmerged; 65 ahead / 6 behind main; mergeability false. No merge/deployment.
+- Package 5 owner-approved synthetic profile: streaming generation 1.46m records PASS + independently verified artifact; ACL/revision validation 22/22 PASS. See P07_WORKLOAD_GROWTH_PROFILE_001.md.
+- Package 2 136/136 synthetic resolver assertions passed on prior exact head; current-head rerun 50426551587 in progress. Mermaid prior exact-head run passed 9/9; current-head rerun 50426551547 queued.
+- P07-G04 remains Open pending engine-backed benchmark/SLO; Package 2 11 owner contracts and Package 6 legal/data-owner inputs remain open; physical audit NOT PASSED.
+
+
+### HLA latest PR #42 state — 2026-12-19
+
+- Current observed head `d8a6eb2368c31acd4cdb921d32c40c048dafc89e`; Draft/Open/unmerged; 67 ahead / 6 behind main; mergeability false.
+- Package 5: streaming corpus generation 1.46m rows PASS + artifact read-back/hash verification; ACL/revision correctness 22/22 PASS.
+- Package 2 136/136 synthetic resolver assertions passed on prior exact head; current-head run 50426639694 queued. Mermaid 9/9 passed on earlier exact head; current-head run 50426639740 pending.
+- P07-G04 remains Open pending engine-backed performance test; Package 2's 11 owner contracts and Package 6 legal/data-owner inputs remain; physical audit NOT PASSED.
+
+
+### HLA integrated closure status — latest verified checkpoint (2026-12-19)
+
+- HLA PR #42 head e4414c1a1aa3911f7b46f8e2e44d80e91777107d; Draft/Open/unmerged; 69 ahead / 6 behind main; mergeable=false. No main sync, merge or deployment.
+- Package 5 approved synthetic profile: streaming corpus 1.46m rows PASS (run 50426057069, artifact 17284425060, logical SHA-256 ec74df05b47bf1f2f3b68412dfcfeb32ca857f69ba2786d2247ec3afd7c72461); ACL/revision correctness 22/22 PASS (run 50426314265, artifact 17284315710, corpus SHA-256 c3288afe4eede9c5160a75350f0d02db7a5b7ff8f6728876722fb1c26e733aec).
+- Package 2 run 50426639694 PASS on exact head d8a6eb2368c31acd4cdb921d32c40c048dafc89e: 136/136 assertions, 0 failures; 11 owner-policy rows remain blocked; production adapters 0. Mermaid prior success run 50426314195 on code head 86ce3a5afeb058e503b1e1603fe23565a36f48a8; docs-head run 50426710611 queued.
+- Legal/data-owner blockers remain Deferred/Open. P07-G04 and P07-G09 Open; P07-G10 NOT PASSED; G11 not prepared. Stage 3 In Progress. No production DDL/SQL/migrations, physical acceptance, merge or deployment.
+
+
+### HLA integrated execution final checkpoint — 2026-12-19
+
+- HLA PR #42 current head e92e99891c93455dd4c61cf91c6ebf3327724343; Draft/Open/unmerged; 71 ahead / 6 behind main; mergeable=false. No branch sync, merge or deployment.
+- Package 5 approved synthetic baseline executed successfully: 1.46m streaming records (run 50426057069, artifact 17284425060, logical SHA-256 ec74df05b47bf1f2f3b68412dfcfeb32ca857f69ba2786d2247ec3afd7c72461); separate ACL/revision correctness 22/22 (run 50426314265, artifact 17284315710, corpus SHA-256 c3288afe4eede9c5160a75350f0d02db7a5b7ff8f6728876722fb1c26e733aec).
+- Package 2 latest completed/success run 50426710594 on exact HLA head e4414c1a1aa3911f7b46f8e2e44d80e91777107d: 136/136 assertions, 0 failures; 11 owner-policy rows remain blocked; production adapters 0. Latest follow-up run 50426809035 was in progress on docs-only state update head.
+- Mermaid successful run 50426314195 on exact code head 86ce3a5afeb058e503b1e1603fe23565a36f48a8; later documentation-only runs cancelled during rapid commits.
+- No DB/search performance benchmark, concurrency, EXPLAIN, latency/throughput or SLO. P07-G04 remains Open; P07-G09 Open; P07-G06 Deferred/Open; P07-G10 NOT PASSED; Stage 3 In Progress. No DDL/physical acceptance/main merge/deployment.
