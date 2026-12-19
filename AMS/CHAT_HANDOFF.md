@@ -410,3 +410,13 @@ Current dispositions:
 - Pre-merge Application CI run `50418037524` passed, including the static Academy Playwright assertion for Continue learning scroll-to-module on the exact content tree later merged.
 - Post-merge Application CI run `50418684459` was still IN_PROGRESS at the last poll. Python tests, JS syntax, Compose validation and browser installation passed; Docker build/start and later smoke tests were still pending/in progress. Poll to completion before claiming full post-merge CI.
 - PCS four-file read-back was completed after recording merge/deployment evidence. `main` remains unchanged. Stage 01 remains COMPLETE at architecture scope; Stage 02 BLOCKED pending separate authorization.
+
+
+## 2026-12-19 — Handoff: Academy reader progress, typography and next-lesson controls
+
+- PR #11: https://github.com/shubinlabs/ai-mastery-system/pull/11, open and unmerged; target `mvp/bootstrap`.
+- Branch `fix/academy-reader-progress-navigation`, head `8841bec25fb74fa94ed07df4fd7de11127d61e2f`; base `mvp/bootstrap` at `bdbb85d90fc96b5222e834e18a7a96bf58ad53fd`.
+- Changes: reading progress indicator now occupies normal flow, no overlay; page and fullscreen scroll progress are calculated separately and saved independently. Article font is 18.5px desktop / 17px mobile. Next lesson buttons are at top and bottom in both reader modes, localized EN/RU, disabled at course end; previous navigation remains in fullscreen.
+- Static Academy Playwright smoke extended to verify progress bar separation, typography, and next-lesson navigation in embedded and fullscreen reader.
+- Application CI run `50419458911` was IN_PROGRESS at handoff. Poll to completion before reporting verification.
+- No merge or deployment without explicit approval. `main` unchanged; Stage 01 COMPLETE at architecture scope; Stage 02 BLOCKED pending separate authorization.
