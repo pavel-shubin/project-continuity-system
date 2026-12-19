@@ -323,3 +323,9 @@ Pre-merge Application CI run `50418037524` completed SUCCESS on PR head `e461d73
 | Application CI / reader browser verification | ALL SUBSTANTIVE STEPS SUCCESS; WORKFLOW CLEANUP IN PROGRESS AT LAST POLL | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50421103218 | Python/JS/Compose, Docker health, API/curriculum, app browser smoke and static Academy browser smoke all passed on merge commit. Await final GitHub workflow conclusion. |
 | GitHub Pages deployment | SUCCESS | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50421103267 | Build and deploy jobs both succeeded. |
 | Reader verification | AUTOMATED BROWSER SMOKE SUCCESS | tests/static_academy_smoke.mjs in local Pages preview within CI; live external browser check unavailable from this environment. |
+
+
+| Post-merge Application CI | SUCCESS | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50421103218 | Full configured suite passed on merge commit, including Docker/API and app + static Academy Playwright browser smoke. |
+| GitHub Pages deployment | SUCCESS | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50421103267 | Build and deploy jobs succeeded on the same merge commit. |
+| PR #11 delivery | DONE | https://github.com/shubinlabs/ai-mastery-system/pull/11 | Merged into mvp/bootstrap at b23f7c4ca5e0e2caf781198fa10cf44b9facb6c5. |
+| Direct live-site reader check | NOT VERIFIED | https://shubinlabs.github.io/ai-mastery-system/ | External live URL fetch unavailable; automated local Pages-preview browser smoke passed. |
