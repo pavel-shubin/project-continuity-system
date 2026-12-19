@@ -510,3 +510,10 @@ Current dispositions:
 - Playwright now checks `getBoundingClientRect().height` and computed height against the expected 1.5x value.
 - CI run #244: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50425844140 — IN PROGRESS at last check. Python tests, JS syntax, Compose validation passed; Playwright browser install was running. Recheck before claiming pass/fail.
 - PR #13 remains OPEN / UNMERGED by user instruction. Do not merge. `main` unchanged.
+
+
+## 2026-12-19 — Handoff: PR #13 CI green; awaiting acceptance
+
+- PR #13: https://github.com/shubinlabs/ai-mastery-system/pull/13, branch `fix/academy-reader-panel-actual-height` → `mvp/bootstrap`, head `b89c981be134e5df5c767b142554863718df4722`.
+- Application CI run #244 is fully COMPLETED / SUCCESS: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50425844140. All 18 steps passed, including the static Academy Playwright browser smoke that asserts actual rendered bounding-box height and computed height against the expected 1.5x value.
+- PR remains OPEN / UNMERGED. User requested preparation without merge. Do not merge or deploy unless separately authorized. `main` unchanged; no direct live-site browser check claimed.
