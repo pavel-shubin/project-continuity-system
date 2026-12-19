@@ -706,3 +706,17 @@ Stage 01 remains IN_PROGRESS / NOT COMPLETE; Stage 02 remains BLOCKED until all 
 - Playwright regression assertion checks rendered bounding-box and computed height against the 1.2x target.
 - CI caution: PR-head run #250 was still IN PROGRESS at merge time (Python tests, JS syntax and Compose validation had passed; later browser/application checks had not completed). Post-merge push runs #251 (Application Tests) and #10 (Pages workflow) were queued at verification. Do not claim CI or deployment success until those runs complete.
 - PR #13 remains separate and OPEN / UNMERGED. No claim that its distinct changes were included.
+
+
+## AI Academy content quality audit — PR #16 (2026-12-19)
+
+- Reviewed the complete 44-lesson bilingual AI Academy corpus across five courses for factual reliability, coverage/depth, pedagogy, English/Russian parity, and currency of named product examples.
+- Expanded the nine original starter lessons in English; removed retired A2 Track A labels from all ten lessons; corrected the localized A2 course description to the single integrated sequence.
+- Strengthened prompt-injection and RAG security guidance: prompt wording is not a security boundary; enforce permissions, tool restrictions, output validation, and human approval in the application. Clarified RAG retrieval limitations and added authoritative OWASP/NIST/Google/Transformer references.
+- Added product-currency caveats and clarified the A2 capstone score threshold is course-specific.
+- Review register: https://github.com/shubinlabs/ai-mastery-system/blob/mvp/bootstrap/docs/academy/CONTENT_QUALITY_REVIEW.md
+- PR #16 merged to `mvp/bootstrap`: https://github.com/shubinlabs/ai-mastery-system/pull/16
+- Merge commit: `fc3e00eefde753cb1fd5670e3253b444ad701fbd`.
+- PR CI run #253 SUCCESS (Python unit tests, JS syntax, Compose, app/API/browser/static Academy smoke tests): https://github.com/shubinlabs/ai-mastery-system/actions/runs/50431255066
+- Post-merge Application Tests run #256 was still IN_PROGRESS at this update; recheck before claiming full post-merge CI completion: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50431426728
+- GitHub Pages deploy run #11 SUCCESS; published URL reported by deployment: https://shubinlabs.github.io/ai-mastery-system/ (run https://github.com/shubinlabs/ai-mastery-system/actions/runs/50431426657).
