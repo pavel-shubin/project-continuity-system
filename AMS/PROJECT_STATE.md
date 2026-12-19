@@ -456,3 +456,14 @@ Stage 01 remains IN_PROGRESS / NOT COMPLETE; Stage 02 remains BLOCKED until all 
 - Added exporter unit coverage and a Playwright static-Pages smoke test; expanded application CI to build and test the static artifact and to accept PRs targeting `mvp/bootstrap`.
 - Verification state: repository read-back confirms the intended code and workflow changes. No CI result for PR #9 has been observed yet; exporter and browser tests are pending execution by GitHub Actions after the change reaches a push-triggered run on `mvp/bootstrap`. A local clone/test attempt could not run because the execution environment could not resolve github.com.
 - Next: obtain user approval to merge PR #9, then verify the full application CI and Pages deployment, inspect the published Academy, and update/read back PCS with terminal evidence. Do not report the web publication as complete before Pages deployment succeeds.
+
+
+## 2026-12-19 — Latest canonical-head CI completion
+
+- Application tests run 50415350679 completed SUCCESS on exact canonical AMS commit cef7bc88a04bc3042fb410619ddadc9a2b5677f6. All steps passed: Python unit tests, JS syntax, Docker Compose config, Playwright Chromium install, Docker build/start, app/DB health, API/curriculum smoke, browser interaction smoke and non-destructive cleanup.
+- GitHub Pages deployment run 50414425203 SUCCESS.
+- main and mvp/bootstrap remain identical at cef7bc88a04bc3042fb410619ddadc9a2b5677f6.
+- AMS Issues #3–#7 are CLOSED; no open PRs remain.
+- AUDIT-03.5 PASS WITH LIMITATIONS; AUDIT-04 PASS WITH OPEN FINDINGS; AUDIT-05 PASS WITH LIMITATIONS; AUDIT-06 PASS WITH LIMITATIONS.
+- GAP-031–039 closed at Stage 01 architecture scope; implementation/operational follow-ups remain explicit.
+- AC-01 PASS; AC-02–AC-12 PASS WITH LIMITATIONS; AC-13 PENDING explicit user acceptance. Stage 01 remains IN_PROGRESS / NOT COMPLETE; Stage 02 remains BLOCKED.
