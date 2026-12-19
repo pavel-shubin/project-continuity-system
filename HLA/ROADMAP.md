@@ -1017,3 +1017,12 @@ Run [50435895365](https://github.com/shubinlabs/human-life-architecture/actions/
 **Decision boundary:** standalone TCP probe is comparable network baseline; protocol-specific readiness is directional only. Artifact naming mismatch (005 vs JSON 007) must be corrected. No engine selected. Host page cache not purged; synthetic search-only corpus; no Russian morphology/relevance, production ACL/revocation, integrated full growth corpus or numeric SLO. P07-G04 remains OPEN; P07-G10 NOT PASSED; no production schema/migrations, physical-model acceptance, merge or deployment.
 
 **Next:** fix workflow artifact label to 007, continue G04 evidence requirements without changing approved benchmark profile.
+
+
+## P-07 revision 007 — artifact label correction
+
+- Updated `.github/workflows/package-05-search-benchmark.yml`: upload-artifact name changed from `p07-search-engine-benchmark-005` to `p07-search-engine-benchmark-007`.
+- HLA commit: `860be755d8d4b588a2cd9e79c08e4d8f7de933d7`; workload script, approved profile, metrics and artifact payload path are unchanged.
+- The commit-specific workflow-run lookup returned no push run at the time of this update. Therefore the YAML correction is committed, but a new artifact with the corrected name has not yet been verified. The previously verified run 50519257528 and artifact 17322805513 remain the evidence for the benchmark metrics.
+- Next: trigger/observe the workflow for this commit and verify the uploaded artifact name is `p07-search-engine-benchmark-007`; no need to change benchmark profile or reinterpret prior metrics.
+- P07-G04 remains OPEN; P07-G10 NOT PASSED. No merge, deployment, engine selection, production DDL or migration.
