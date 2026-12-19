@@ -632,3 +632,12 @@ The branch updates current audit/report references and summary counts only. Bran
 - Package 2 run 50426314239 also passed on the same HLA commit; latest Mermaid run 50426314195 is in progress at this note.
 - HLA PR #42 remains Draft/Open/unmerged; latest observed head `86ce3a5afeb058e503b1e1603fe23565a36f48a8`; six commits behind main and mergeable=false. No main update or merge.
 - P07-G04 remains Open; Package 2's 11 owner contracts and Package 6 legal/data-owner blockers remain. Physical audit NOT PASSED; Stage 3 In Progress.
+
+
+### HLA final checkpoint — integrated PR #42 / Package 5 (2026-12-19)
+
+- Latest HLA PR #42 head at checkpoint: `0a082534b8fa540b3dc26c3a2beed3f5121df79f`; Draft/Open/unmerged; mergeable=false; six commits behind current main (`76d56f6f48a0bfeb47b3cab0f0df44108bf8bdc2`). No merge, base update or deployment.
+- Package 5 owner-approved synthetic profile evidence: streaming run 50426057069 PASS, 1,460,000 JSONL rows, artifact 17284425060 downloaded/read back, logical SHA-256 verified; separate ACL/revision correctness run 50426314265 PASS, 22/22 assertions, artifact 17284315710.
+- Latest-head Package 2 run 50426466390 completed/success (integrated resolver probe and bounded IAM test-double vectors). Latest-head Mermaid run 50426466391 still in progress at this checkpoint; prior exact-head Mermaid run 50426314195 passed 9/9 blocks and uploaded artifact 17282983946.
+- HLA P07_WORKLOAD_GROWTH_PROFILE_001.md read back: owner-approved profile, two successful Package 5 runs and explicit non-performance limitations. Decision batch v0.2.1, workload protocol v0.2.0, Evidence Gate Register and PROJECT_STATE are synchronized.
+- P07-G04 remains Open (no DB/search engine, concurrent request benchmark, EXPLAIN, latency/throughput or numeric SLO); Package 2's 11 owner contracts and Package 6 legal/data-owner blockers remain. P07-G10 NOT PASSED; Stage 3 In Progress.
