@@ -239,3 +239,14 @@ PR #10: https://github.com/shubinlabs/ai-mastery-system/pull/10. Branch head `e4
 | GitHub Pages deployment | IN PROGRESS | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50418684472 | Runs on exact merge commit. |
 
 Pre-merge Application CI run `50418037524` completed SUCCESS on PR head `e461d73c5a66089622a4a996923300a1ff791b1e`.
+
+
+## 2026-12-19 — PR #10 deployment evidence update
+
+| Artifact | Status | Location | Notes |
+|---|---|---|---|
+| Continue learning scroll behavior | MERGED + PUBLISHED | ai-mastery-system:mvp/bootstrap/app/static/index.html | Smooth scroll to module content after render; lesson selection preserved; background refresh does not scroll. |
+| Static Academy Playwright regression | PRE-MERGE CI SUCCESS | ai-mastery-system:mvp/bootstrap/tests/static_academy_smoke.mjs | Run `50418037524` on exact content tree merged by PR #10; verifies module content enters viewport. |
+| GitHub Pages deployment | SUCCESS | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50418684472 | Build and deploy jobs succeeded on merge commit `bdbb85d90fc96b5222e834e18a7a96bf58ad53fd`. |
+| Published Academy | DEPLOYED; DIRECT LIVE CHECK UNAVAILABLE | https://shubinlabs.github.io/ai-mastery-system/ | External fetch from this environment returned inaccessible; do not claim direct browser verification. |
+| Post-merge Application CI | IN PROGRESS | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50418684459 | Python/JS/Compose and Playwright install passed; Docker and later smoke gates not yet completed at checkpoint. |
