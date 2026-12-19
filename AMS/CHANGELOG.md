@@ -392,3 +392,13 @@
 - Run `50420126536` failed in `tests/browser_smoke.mjs` because a global Next lesson selector matched four duplicate embedded/fullscreen top/bottom controls.
 - Scoped Next/Previous selectors to `#lesson-modal`; commit `59b0a9d99fef879e0a5eddf391705d1b305c2955`.
 - Run `50420320035` on this corrected head is QUEUED. No merge until complete CI success; PR #11 remains open/unmerged and no deployment has occurred.
+
+
+## 2026-12-19 — PR #11 merged and post-merge verification started
+
+- PR #11 merged into mvp/bootstrap at b23f7c4ca5e0e2caf781198fa10cf44b9facb6c5; GitHub confirmed merged=true and merged_at 2026-12-19T00:51:10Z.
+- Pre-merge CI run #240 succeeded on exact PR head 59b0a9d99fef879e0a5eddf391705d1b305c2955.
+- Post-merge Application CI #241 started on merge commit; Python unit tests, JS syntax and Compose validation passed at checkpoint; Playwright install still running.
+- Pages run #7 build succeeded and uploaded artifact; deployment job queued at checkpoint. Await deploy conclusion.
+- Direct live URL fetch unavailable in current environment; no manual live-reader verification claimed.
+- Reader changes: non-overlapping normal-flow progress bar, mode-specific scroll/progress persistence, 18.5px desktop / 17px mobile typography, localized top/bottom next-lesson controls in embedded/fullscreen modes; browser regression tests added.
