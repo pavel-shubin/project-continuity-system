@@ -539,3 +539,16 @@ Stage 01 remains IN_PROGRESS / NOT COMPLETE; Stage 02 remains BLOCKED until all 
 - Post-merge Application CI run `50418684459` remains IN_PROGRESS at this checkpoint. Python tests, JS syntax, Compose validation and Playwright browser installation passed; Docker build/start and subsequent API/browser/static artifact gates had not completed at last poll. Do not mark the post-merge application gate complete until its final conclusion is SUCCESS.
 - PCS read-back was performed for PROJECT_STATE, CHAT_HANDOFF, CHANGELOG and ARTIFACTS after the merge checkpoint; the records include PR #10, merge commit and both workflow IDs.
 - Stage 01 remains COMPLETE at architecture scope (previous explicit user acceptance); Stage 02 remains BLOCKED pending separate authorization. `main` was not changed.
+
+
+## 2026-12-19 — AI Academy article reader improvements (PR #11)
+
+- Opened PR #11 against AMS `mvp/bootstrap`: https://github.com/shubinlabs/ai-mastery-system/pull/11.
+- Branch: `fix/academy-reader-progress-navigation`; head `8841bec25fb74fa94ed07df4fd7de11127d61e2f`; base head `bdbb85d90fc96b5222e834e18a7a96bf58ad53fd`.
+- Reader progress indicator is explicitly normal-flow (`position:relative`, not fixed/sticky) and has its own margin/track, so it cannot overlay article text. Progress is calculated against the page scroll in embedded mode and the modal scroll container in fullscreen; position storage keys are separated by mode.
+- Article body typography increased to 18.5px desktop / 17px mobile with increased line-height.
+- Localized `Next lesson` / `Следующий урок` buttons appear before and after the article in both embedded and fullscreen reader. They are disabled at the final lesson; fullscreen retains previous-lesson navigation.
+- `tests/static_academy_smoke.mjs` now checks progress/article non-overlap, minimum 18px desktop typography, and next-lesson navigation from both ends and in fullscreen.
+- Application CI run `50419458911` started for PR #11 and was IN_PROGRESS at this checkpoint. Do not claim tests passed until the run concludes successfully.
+- PR #11 is OPEN and unmerged; no Pages deployment has been triggered by this PR. Do not merge or publish without explicit user approval.
+- AMS `main` remains unchanged. `mvp/bootstrap` remains the target. Stage 01 acceptance remains COMPLETE at architecture scope; Stage 02 remains BLOCKED pending separate authorization.
