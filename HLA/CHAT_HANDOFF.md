@@ -651,3 +651,12 @@ The branch updates current audit/report references and summary counts only. Bran
 - Package 2 workflow 50426466390 PASS on exact PR head 0a082534b8fa540b3dc26c3a2beed3f5121df79f: 136/136 assertions, 0 failed; 11 policy-clarification rows remain blocked; 0 production owner adapters.
 - HLA PR #42 current head after evidence/report updates: b43412ba6f08539a9e29a64ec2362e294824b88f; Draft/Open/unmerged. Comparison with main last read: 63 ahead / 6 behind, mergeable=false. PR description and evidence register updated. Mermaid run 50426466391 was still in progress at last check.
 - Package 5 results are synthetic only; no DB/search engine, concurrent load, EXPLAIN, latency, throughput or SLO tested. P07-G04 remains Open. Package 2 G09 and Package 6 legal/data-owner blockers remain open. Stage 3 In Progress; physical audit NOT PASSED; no merge/deployment/DDL.
+
+
+### HLA PR #42 latest branch checkpoint — 2026-12-19
+
+- Latest observed HLA PR #42 head: `b43412ba6f08539a9e29a64ec2362e294824b88f`; Draft/Open/unmerged, mergeable=false, 65 commits ahead / 6 behind current main (`76d56f6f48a0bfeb47b3cab0f0df44108bf8bdc2`). No merge, main update or deployment.
+- Package 5: approved profile corpus generation run 50426057069 PASS (1.46m streaming records, artifact 17284425060 independently read back/hash verified); ACL/revision correctness run 50426314265 PASS (22/22 assertions, artifact 17284315710). Evidence consolidated in P07_WORKLOAD_GROWTH_PROFILE_001.md.
+- Package 2 latest completed exact-head run 50426466390 PASS on prior head `0a082534b8fa540b3dc26c3a2beed3f5121df79f`: 136/136 synthetic resolver assertions; 11 policy-clarification rows and 0 production owner adapters remain. New run 50426551587 is in progress on current head.
+- Mermaid run 50426314195 passed 9/9 blocks and uploaded artifact 17282983946 on head `86ce3a5afeb058e503b1e1603fe23565a36f48a8`. Run 50426466391 was cancelled by a subsequent push; new run 50426551547 is queued for current head.
+- P07-G04 remains Open: no DB/search engine, concurrent 100/500 request benchmark, EXPLAIN, latency/throughput or numeric SLO. Package 2 owner contracts and Package 6 legal/data-owner blockers remain. P07-G10 NOT PASSED; Stage 3 In Progress.
