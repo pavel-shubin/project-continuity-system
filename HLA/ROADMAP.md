@@ -992,3 +992,28 @@ Run [50435895365](https://github.com/shubinlabs/human-life-architecture/actions/
 **Decision boundary:** TCP probe is the comparable network baseline; PostgreSQL session readiness and OpenSearch HTTP readiness are distinct protocol-specific operations and must be reported separately. P07-G04 remains OPEN; P07-G10 NOT PASSED; no production schema/migrations, physical model acceptance, engine selection, main sync, merge or deployment.
 
 **Next:** verify exact-head benchmark run and JSON artifact, then document measured transport and client-readiness distributions or diagnose failures without altering the approved workload profile.
+
+
+## P-07 Package 5 — revision 007 verified results
+
+**Execution:** [GitHub Actions run 50519257528](https://github.com/shubinlabs/human-life-architecture/actions/runs/50519257528) completed SUCCESS on exact harness commit `772cd870cdf6ebf7e39528dce9410b4b5c0de928`. Benchmark, artifact upload and container shutdown succeeded. Artifact [17322805513](https://github.com/shubinlabs/human-life-architecture/actions/runs/50519257528/artifacts/17322805513) is named `p07-search-engine-benchmark-005` due to a legacy workflow label; JSON identifies run `P07-SEARCH-ENGINE-BENCHMARK-007`, PASS. ZIP SHA-256 `a9e8d2b9a4a51d9c264ddb7df860db6c4927e37e57dd8ee484de6f467a552dda`; JSON SHA-256 `dfdb9f957a21ee1c289ceab4be34eb95cead0ccaf2227dc07721e3913a929135`.
+
+**Comparable transport baseline — TCP connect latency (ms):**
+- PostgreSQL, 607 samples: p50 1.317 / p95 15.978 / p99 23.412; mean 3.957; max 33.574.
+- OpenSearch, 606 samples: p50 0.860 / p95 4.578 / p99 6.627; mean 1.360; max 11.120.
+- All probes succeeded; zero probe timeouts/errors.
+
+**Protocol-specific client readiness (ms; not equivalent protocol operations):**
+- PostgreSQL psycopg startup/authentication, 607 samples: p50 75.907 / p95 137.517 / p99 162.888; mean 80.653; max 216.277.
+- OpenSearch persistent HTTP connection + successful GET /, 606 samples: p50 5.235 / p95 37.190 / p99 43.997; mean 11.195; max 51.700.
+- Existing connection counters preserved: PostgreSQL 607 attempts/607 successful/6 reconnects/0 retries/0 timeouts/0 errors; OpenSearch 606/606/5/0/0/0. Legacy setup latency is an alias of client readiness.
+
+**Profile and query outcomes:** unchanged approved 100k docs/engine, 5 cold restarts, 5 warm repeats/500 requests, 100×10 sustained, 500×1 burst. Six en/ru/de cases returned 20 hits per engine; zero observed returned-result ACL leakage; stable document counts; 3,000/3,000 concurrency requests succeeded with zero errors.
+- Cold p50/p95/p99 ms: PostgreSQL 2.813/4.166/4.476; OpenSearch 15.679/63.938/66.606.
+- Warm p50/p95/p99 ms: PostgreSQL 1.533/2.242/2.332; OpenSearch 5.398/9.383/13.178.
+- Sustained 100×10: PostgreSQL 920.72 req/s (46.461/126.810/193.815 ms); OpenSearch 695.50 req/s (114.537/175.662/209.700 ms).
+- Burst 500×1: PostgreSQL 177.56 req/s (501.996/869.975/910.873 ms); OpenSearch 369.18 req/s (369.775/524.530/569.540 ms).
+
+**Decision boundary:** standalone TCP probe is comparable network baseline; protocol-specific readiness is directional only. Artifact naming mismatch (005 vs JSON 007) must be corrected. No engine selected. Host page cache not purged; synthetic search-only corpus; no Russian morphology/relevance, production ACL/revocation, integrated full growth corpus or numeric SLO. P07-G04 remains OPEN; P07-G10 NOT PASSED; no production schema/migrations, physical-model acceptance, merge or deployment.
+
+**Next:** fix workflow artifact label to 007, continue G04 evidence requirements without changing approved benchmark profile.
