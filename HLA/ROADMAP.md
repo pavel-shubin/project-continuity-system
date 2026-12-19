@@ -803,3 +803,10 @@ No P-07 gate closed. Stage 3 remains In Progress; physical audit remains NOT PAS
 - Latest-head CI at checkpoint: Mermaid run 50426086591 in progress; Package 2 run 50426086545 queued. Earlier Package 2 50426057068 and Package 5 corpus run 50426057069 passed on their exact commit.
 - Package 5 corpus artifact was read back and verified; 1,460,000 rows, SHA-256 `ec74df05b47bf1f2f3b68412dfcfeb32ca857f69ba2786d2247ec3afd7c72461`.
 - P07-G04 remains open; Package 2 11 owner contracts and Package 6 legal/data-owner inputs remain outstanding; physical audit NOT PASSED.
+
+
+### HLA Package 5 correctness and corpus evidence — 2026-12-19
+
+- Owner-approved synthetic profile now has two complementary successful results: (1) streaming corpus generation run 50426057069, 1.46m rows with independently verified artifact/hash; (2) in-memory profile/ACL/revision correctness run 50426314265, 22/22 assertions, including revision references and public/protected oracle cases.
+- Package 2 run 50426314239 passed on the same HLA commit. Mermaid validation run 50426314195 is in progress.
+- Neither Package 5 run measures DB/search latency, throughput, concurrency, EXPLAIN or SLO. P07-G04 remains Open. PR #42 Draft/Open/unmerged, six commits behind main; physical audit NOT PASSED.
