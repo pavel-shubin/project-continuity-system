@@ -329,3 +329,8 @@ Pre-merge Application CI run `50418037524` completed SUCCESS on PR head `e461d73
 | GitHub Pages deployment | SUCCESS | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50421103267 | Build and deploy jobs succeeded on the same merge commit. |
 | PR #11 delivery | DONE | https://github.com/shubinlabs/ai-mastery-system/pull/11 | Merged into mvp/bootstrap at b23f7c4ca5e0e2caf781198fa10cf44b9facb6c5. |
 | Direct live-site reader check | NOT VERIFIED | https://shubinlabs.github.io/ai-mastery-system/ | External live URL fetch unavailable; automated local Pages-preview browser smoke passed. |
+
+| AI Academy lesson reader height | IMPLEMENTED / AWAITING ACCEPTANCE | `app/static/content-presentation.css` | Inline right pane max-height increased by 1.5x; mobile override unchanged. |
+| Reader height regression test | ADDED / CI IN PROGRESS | `tests/static_academy_smoke.mjs` | Playwright assertion checks computed 1.5x viewport-based max-height. |
+| PR #12 | OPEN / UNMERGED | https://github.com/shubinlabs/ai-mastery-system/pull/12 | Branch `fix/academy-reader-panel-height` → `mvp/bootstrap`; head `0362cbf4d40081bcb8435fc5c251c365e13c655a`. |
+| Application Tests run #242 | IN PROGRESS | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50423773555 | Dependency installation passed; remaining test results not yet confirmed. No merge/deployment. |
