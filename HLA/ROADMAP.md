@@ -768,5 +768,5 @@ No P-07 gate closed. Stage 3 remains In Progress; physical audit remains NOT PAS
 - Latest Package 2 GitHub Actions run 50424476793 on exact head 5f61863d4a424877173cfde83493d3272ddb2924 completed/success; 136/136 new synthetic resolver assertions passed; artifact 17282837342. 20/31 total fields have bounded synthetic test-double coverage; 11/31 remain owner-policy gaps; no production owner adapters verified.
 - Package 5: 821/821 synthetic ACL correctness assertions; no representative performance workload/benchmark. Package 6: 108 domain/location pairs remain UNASSESSED; no source-backed flows or legal/retention decisions.
 - HLA P-07 register 0.6.13; unified package 0.1.9; audit 1.11.11 NOT PASSED; review 1.2.35 NOT PASSED; project state 1.1.82. P07-G10 NOT PASSED; G11 not prepared.
-- Mermaid validation run 50424476659 is currently in progress on the same head; its terminal result will be recorded separately.
+- Mermaid validation run 50424476659 completed/success on the same head; ER view coverage, fenced Mermaid rendering and SVG artifact upload passed.
 - PR #29 remains Open/unmerged. No main merge, external outreach, production DDL/ORM/migrations/provisioning, physical-model acceptance or deployment is authorized.
