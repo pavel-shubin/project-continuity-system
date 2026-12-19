@@ -339,3 +339,164 @@ Current dispositions:
 - AUDIT-03.5 PASS WITH LIMITATIONS; AUDIT-04 PASS WITH OPEN FINDINGS; AUDIT-05 PASS WITH LIMITATIONS; AUDIT-06 PASS WITH LIMITATIONS.
 - GAP-031–039 closed at Stage 01 architecture scope; implementation/operational follow-ups remain explicit.
 - AC-01 PASS; AC-02–AC-12 PASS WITH LIMITATIONS; AC-13 PENDING explicit user acceptance. Stage 01 remains IN_PROGRESS / NOT COMPLETE; Stage 02 remains BLOCKED.
+
+## 2026-12-19 — Handoff: AI Academy Pages publication verified
+
+- PR #9 merged to `mvp/bootstrap`: merge commit `e28598489f49b5d9665f83877a0e2834a80878da`. PR: https://github.com/shubinlabs/ai-mastery-system/pull/9.
+- Resolved post-merge workflow issues: canonicalized Pages deployment in `.github/workflows/static.yml`, removed duplicate `.github/workflows/deploy-pages.yml`, installed Python requirements before unit tests, and fixed exporter import path.
+- Latest `mvp/bootstrap` head: `6f8aeb062eb46ea10bd7296333232266a337c314`. `main` deliberately remains at `cef7bc88a04bc3042fb410619ddadc9a2b5677f6`; do not synchronize unless separately requested.
+- Full Application tests run `50417136063` SUCCESS on latest head: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50417136063. Passed Python unit tests, JS syntax, Compose, Playwright install, Docker build/start, health, API/curriculum smoke, browser smoke and static Academy Playwright smoke.
+- Pages deployment run `50417135964` SUCCESS on same head: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50417135964. Published URL: https://shubinlabs.github.io/ai-mastery-system/.
+- Static browser smoke verified five courses, A2 Stack A/B and AB mode, lesson reader, bilingual switch, image assets and local progress persistence. Direct live-site fetch from this execution environment was blocked by DNS/network access; state this limitation if asked whether a human browser visit was performed.
+- Static site stores progress in browser localStorage; no cross-device sync. Prompt Lab is local-only; local Docker remains API-backed.
+- Task completion does not change overall Stage 01: it remains IN_PROGRESS / NOT COMPLETE pending explicit final user acceptance. Stage 02 remains BLOCKED.
+
+
+## 2026-12-19 — Handoff after explicit AMS Stage 01 acceptance
+
+- Stage 01 — Architecture 1.0.0: COMPLETE at architecture scope, with documented limitations/provenance caveats/deferred implementation gates retained.
+- AC-13: ACCEPTED by explicit user decision; canonical decision record and audit/status/package updates were committed to AMS `main` at `3d81778b9cceea4418a14b6bedf9546020ab11e0` and read back.
+- PCS state records updated and must be read back before claiming full continuity synchronization.
+- Stage 02 remains BLOCKED until separate explicit user authorization. Do not start it automatically.
+- No deferred implementation/operational gate is waived. Keep local-first/single-user/localhost-only restrictions; no external/LAN/cloud exposure, multi-user onboarding or agent execution.
+- Branches: AMS `main` = `3d81778b9cceea4418a14b6bedf9546020ab11e0`; `mvp/bootstrap` = `6f8aeb062eb46ea10bd7296333232266a337c314`. Do not fast-forward/synchronize these as part of this handoff because the working branch contains the separate PR #9 integration.
+- PR #9 is already MERGED into `mvp/bootstrap` (merge `e28598489f49b5d9665f83877a0e2834a80878da`) per GitHub state at acceptance time; no merge action was performed in this acceptance task.
+
+
+## 2026-12-19 — Final acceptance read-back checkpoint
+
+- AMS canonical `main` final acceptance documentation and read-back checkpoint: `37816da4577cab8b39ec7151e255f8719d962db2`.
+- AC-13 ACCEPTED; Stage 01 COMPLETE at architecture scope; Stage 02 BLOCKED pending separate authorization.
+- All six PCS acceptance records were written and individually read back. Deferred implementation/operational gates remain mandatory and unwaived.
+- AMS `mvp/bootstrap` remains `6f8aeb062eb46ea10bd7296333232266a337c314`; branch not synchronized into `main`. PR #9 was already merged into `mvp/bootstrap` before this acceptance task; no merge was performed by this task.
+
+
+## 2026-12-19 — Canonical acceptance package final consistency pass
+
+- AMS `main` acceptance documentation is finalized and read back at `d967056bb1f4fe0952b4240fae0f04634e1b43be`.
+- Historical pending-status statements in the acceptance package were explicitly marked superseded; current state is AC-13 ACCEPTED and Stage 01 COMPLETE at architecture scope.
+- All limitations, provenance caveats and deferred implementation/operational gates remain. Stage 02 remains BLOCKED pending separate authorization.
+
+
+## 2026-12-19 — Dashboard status final reconciliation
+
+- AMS `main` Stage 01 dashboard and acceptance package final commit: `36c2cf18201d699352afeeda48ca8c7389c4ba60`.
+- Dashboard header and AC-13 row now consistently show COMPLETE / ACCEPTED; no active pending-acceptance state remains.
+- Stage 01 is COMPLETE at architecture scope; Stage 02 remains BLOCKED pending separate explicit authorization. Deferred gates remain mandatory and unwaived.
+
+## 2026-12-19 — Handoff: Continue learning scroll behavior
+
+- PR #10: https://github.com/shubinlabs/ai-mastery-system/pull/10 — open, not merged; base `mvp/bootstrap`.
+- Clicking `Continue learning` now scrolls smoothly to the course module content after it has been populated. Existing behavior of opening the first incomplete lesson is preserved. Background refreshes call `openCourse(..., false)` to avoid unwanted scroll jumps.
+- Playwright static Academy smoke now asserts that the module content is brought into the viewport.
+- Branch `fix/academy-continue-learning-scroll`, head `e461d73c5a66089622a4a996923300a1ff791b1e`.
+- CI run `50418037524` was in progress at handoff. No merge or deployment without user approval.
+
+
+## 2026-12-19 — Handoff after PR #10 merge
+
+- PR #10 is MERGED into `mvp/bootstrap`: https://github.com/shubinlabs/ai-mastery-system/pull/10. Merge commit `bdbb85d90fc96b5222e834e18a7a96bf58ad53fd`.
+- Pre-merge Application CI run `50418037524` is SUCCESS on PR head `e461d73c5a66089622a4a996923300a1ff791b1e`, including the Playwright assertion that `Continue learning` brings course module content into the viewport.
+- Post-merge Application CI run `50418684459` and Pages deployment run `50418684472` are IN_PROGRESS on the merge commit at this handoff. Poll both before claiming final completion.
+- After deployment succeeds, verify the Pages URL `https://shubinlabs.github.io/ai-mastery-system/` and the Continue learning behavior. If direct live-site inspection is blocked, report the limitation and rely only on the exact merge-commit artifact Playwright result plus deployment status.
+- `main` is not to be synchronized as part of this task. Stage 01 remains COMPLETE at architecture scope; Stage 02 remains BLOCKED pending separate authorization.
+
+
+## 2026-12-19 — Handoff after PR #10 Pages deployment
+
+- PR #10 merged into `mvp/bootstrap` at `bdbb85d90fc96b5222e834e18a7a96bf58ad53fd`.
+- Pages deployment run `50418684472` completed SUCCESS; both build and deploy jobs passed. Published URL: https://shubinlabs.github.io/ai-mastery-system/.
+- Direct live-site fetch was not available from this environment, so no direct human-browser inspection is claimed.
+- Pre-merge Application CI run `50418037524` passed, including the static Academy Playwright assertion for Continue learning scroll-to-module on the exact content tree later merged.
+- Post-merge Application CI run `50418684459` was still IN_PROGRESS at the last poll. Python tests, JS syntax, Compose validation and browser installation passed; Docker build/start and later smoke tests were still pending/in progress. Poll to completion before claiming full post-merge CI.
+- PCS four-file read-back was completed after recording merge/deployment evidence. `main` remains unchanged. Stage 01 remains COMPLETE at architecture scope; Stage 02 BLOCKED pending separate authorization.
+
+
+## 2026-12-19 — Handoff: Academy reader progress, typography and next-lesson controls
+
+- PR #11: https://github.com/shubinlabs/ai-mastery-system/pull/11, open and unmerged; target `mvp/bootstrap`.
+- Branch `fix/academy-reader-progress-navigation`, head `8841bec25fb74fa94ed07df4fd7de11127d61e2f`; base `mvp/bootstrap` at `bdbb85d90fc96b5222e834e18a7a96bf58ad53fd`.
+- Changes: reading progress indicator now occupies normal flow, no overlay; page and fullscreen scroll progress are calculated separately and saved independently. Article font is 18.5px desktop / 17px mobile. Next lesson buttons are at top and bottom in both reader modes, localized EN/RU, disabled at course end; previous navigation remains in fullscreen.
+- Static Academy Playwright smoke extended to verify progress bar separation, typography, and next-lesson navigation in embedded and fullscreen reader.
+- Application CI run `50419458911` was IN_PROGRESS at handoff. Poll to completion before reporting verification.
+- No merge or deployment without explicit approval. `main` unchanged; Stage 01 COMPLETE at architecture scope; Stage 02 BLOCKED pending separate authorization.
+
+
+## 2026-12-19 — PR #11 reader fixes and CI correction
+
+- PR #11 remains open/unmerged: https://github.com/shubinlabs/ai-mastery-system/pull/11. Branch `fix/academy-reader-progress-navigation`; latest head `6052135a977dfeff263269c5d52c5c7fc5a984e6`; base `mvp/bootstrap` at `bdbb85d90fc96b5222e834e18a7a96bf58ad53fd`.
+- Root cause was shared CSS `.lesson-reading-progress{position:sticky;...z-index:10}`. It is now a 4px normal-flow indicator, outside the article text. Reading progress follows the actual scroll container (desktop side panel/fullscreen modal) and page scrolling on mobile; storage is separated by mode.
+- Article body typography: 18.5px desktop, 17px mobile, increased line spacing. Top and bottom Next lesson controls exist in embedded and fullscreen modes; disabled at course end; fullscreen previous navigation retained.
+- Regression tests cover CSS no-overlay behavior, typography and lesson navigation.
+- Earlier workflow attempts failed due stale unit-test assertions and were corrected. Latest-head Application CI run `50419743972` is IN PROGRESS at this handoff; run `50419705066` still ran on the preceding head and is not final evidence.
+- Await successful latest-head CI before considering PR ready. No merge/deployment without explicit approval; `main` unchanged; Stage 02 remains BLOCKED.
+
+
+## 2026-12-19 — Handoff: PR #11 corrected browser smoke labels
+
+- PR #11 remains OPEN / UNMERGED: https://github.com/shubinlabs/ai-mastery-system/pull/11; target `mvp/bootstrap`.
+- Latest branch head: `c928c22d4a5a657b5befb8b464c9e62605dd0f19`. Updated `tests/browser_smoke.mjs` to look for `Next lesson` / `Previous lesson`, matching the current reader UI.
+- Run `50419743972` on prior head `6052135a...` failed because the browser test still expected `Next article`; Python, JS syntax, Compose, Playwright installation, Docker health and API smoke had passed. Static Pages browser steps were skipped.
+- Corrected-head Application CI run `50420126536` is IN PROGRESS. Python unit tests, JS syntax, Compose validation and Playwright install have passed; Docker build/start is currently running. Poll to final result; only merge if the entire run succeeds.
+- User has explicitly authorized merge into `mvp/bootstrap` after successful CI. No merge or deployment has yet occurred. If CI succeeds, merge with expected head SHA, then verify post-merge application CI and Pages deployment, and browser-check the deployed artifact. If direct live URL access is unavailable, report that limitation.
+- `main` unchanged; Stage 01 COMPLETE at architecture scope; Stage 02 BLOCKED pending separate authorization.
+
+
+## 2026-12-19 — PR #11 follow-up browser selector fix
+
+- Run `50420126536` failed at browser interaction smoke: after correcting the label, Playwright strict mode found four `Next lesson` buttons (embedded + fullscreen, top + bottom). All preceding CI steps passed, including API smoke; static Pages tests were skipped.
+- Scoped Next/Previous lesson interactions to `#lesson-modal`, selecting the first visible modal control. Latest head `59b0a9d99fef879e0a5eddf391705d1b305c2955`.
+- New Application CI run `50420320035` is QUEUED. Wait for the full run to succeed before merging PR #11. User authorized merge into `mvp/bootstrap` only after successful CI.
+- PR #11 remains OPEN / UNMERGED; no Pages deployment yet. `main` unchanged; Stage 01 COMPLETE at architecture scope; Stage 02 BLOCKED.
+
+
+## 2026-12-19 — Chat handoff: PR #11 merged
+
+- Work scope remains AI Academy / AMS fixes only. Stage 01 is COMPLETE; do not re-open its audits or acceptance and do not plan later stages unless asked.
+- PR #11 merged into mvp/bootstrap: https://github.com/shubinlabs/ai-mastery-system/pull/11. Merge commit b23f7c4ca5e0e2caf781198fa10cf44b9facb6c5; merge confirmed by GitHub.
+- Pre-merge PR-head CI run #240 succeeded on head 59b0a9d99fef879e0a5eddf391705d1b305c2955.
+- Post-merge Application CI run #241 is still in progress at checkpoint; Python, JS syntax and Compose checks passed, Playwright installation in progress. Continue polling until final conclusion; inspect all later Docker/API/browser/static Academy smoke steps.
+- Pages workflow #7 build job succeeded and uploaded artifact; deploy job was queued at checkpoint. Verify final deploy job and workflow conclusion before calling it published.
+- Live URL https://shubinlabs.github.io/ai-mastery-system/ could not be fetched from this environment; distinguish successful GitHub deployment from direct browser verification.
+
+
+## 2026-12-19 — Handoff update: Pages deployed
+
+- Pages workflow #7 completed SUCCESS; both build and deploy jobs succeeded on merge commit b23f7c4ca5e0e2caf781198fa10cf44b9facb6c5. Site: https://shubinlabs.github.io/ai-mastery-system/.
+- Application CI #241 is still running. Python, JS syntax, Compose and Playwright setup passed; Docker build/start is in progress. Continue through health, API, browser and static Academy browser smoke.
+- Direct live browser check remains unavailable from this environment; do not claim manual reader verification.
+
+
+## 2026-12-19 — Handoff: reader browser checks passed
+
+- Post-merge run #241 on merge commit completed all substantive application checks successfully: Python tests, JS syntax, Compose, Docker/app health, API/curriculum smoke, browser interaction smoke and static Academy Playwright smoke against a locally served Pages artifact. Cleanup succeeded; GitHub still showed post-job cleanup steps in progress at the last poll, so await final workflow conclusion before recording overall run SUCCESS.
+- Pages deployment run #7 is fully SUCCESS (build + deploy).
+- Reader has automated browser verification in the static Pages preview. Direct live URL fetch remains unavailable; no manual live-site verification claimed.
+
+
+## 2026-12-19 — Handoff final status
+
+- Post-merge Application CI run #241 is now fully completed SUCCESS: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50421103218. All app/API/browser/static Academy smoke steps and cleanup passed.
+- Pages workflow #7 also completed SUCCESS for build and deploy: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50421103267.
+- PR #11 is merged into mvp/bootstrap at b23f7c4ca5e0e2caf781198fa10cf44b9facb6c5. Automated static reader browser verification passed. Direct live-site browser check remains unavailable from this environment.
+
+
+## 2026-12-19 — Handoff: AI Academy reader panel height PR #12
+
+- Current scoped change: increase the inline right-hand lesson reader panel max-height by 50%; mobile layout override remains unchanged.
+- CSS: `app/static/content-presentation.css`, rule `.lesson-panel-reader` now calculates `max-height: calc((100vh - 230px) * 1.5)`.
+- Added browser regression assertion to `tests/static_academy_smoke.mjs` for the exact 1.5x viewport-based max-height.
+- PR #12: https://github.com/shubinlabs/ai-mastery-system/pull/12; branch `fix/academy-reader-panel-height`; base `mvp/bootstrap`; head `0362cbf4d40081bcb8435fc5c251c365e13c655a`. PR remains OPEN / UNMERGED.
+- Application Tests run #242: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50423773555 — IN PROGRESS at last check; dependency installation completed, subsequent checks not yet evidenced.
+- Do not merge or deploy without explicit user acceptance. `main` unchanged; Stage 01 remains COMPLETE. Keep work limited to requested AI Academy UI fix.
+
+
+## 2026-12-19 — PR #12 merge and Pages deployment
+
+- User explicitly authorized merge after successful CI. PR #12 was merged into `mvp/bootstrap`: https://github.com/shubinlabs/ai-mastery-system/pull/12.
+- Merge commit `f32947f0e1c9bc93a5ca0f79971f06f4d526fce7`; GitHub confirms merged=true.
+- PR-head Application Tests run #242 completed SUCCESS, including the static Academy Playwright smoke with the new 1.5x reader height assertion: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50423773555.
+- Pages deployment workflow #8 completed SUCCESS (build + deploy): https://github.com/shubinlabs/ai-mastery-system/actions/runs/50424156532. Site: https://shubinlabs.github.io/ai-mastery-system/.
+- Post-merge Application Tests run #243 was still IN PROGRESS at last check; unit tests, JS syntax, Compose and Playwright installation passed, Docker build/start was underway: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50424156574. Check final conclusion if continuing.
+- Live external site fetch/browser check unavailable from current environment. Automated reader behavior is verified by PR-head CI #242 against the generated static Pages artifact; don't claim manual live-site browser verification.
+- Keep scope to requested AI Academy UI fixes. Stage 01 remains COMPLETE; no roadmap/stage activity; `main` unchanged.

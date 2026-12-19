@@ -293,3 +293,34 @@ These are architecture-scope closures only. Delivery/operational follow-ups rema
 - AUDIT-03.5 PASS WITH LIMITATIONS; AUDIT-04 PASS WITH OPEN FINDINGS; AUDIT-05 PASS WITH LIMITATIONS; AUDIT-06 PASS WITH LIMITATIONS.
 - GAP-031–039 closed at Stage 01 architecture scope; implementation/operational follow-ups remain explicit.
 - AC-01 PASS; AC-02–AC-12 PASS WITH LIMITATIONS; AC-13 PENDING explicit user acceptance. Stage 01 remains IN_PROGRESS / NOT COMPLETE; Stage 02 remains BLOCKED.
+
+
+## 2026-12-19 — Stage 01 acceptance gate closed
+
+- AC-13 is ACCEPTED; separate final user acceptance recorded in AMS canonical decision record.
+- Stage 01 is COMPLETE at architecture scope. No Stage 01 acceptance blocker remains.
+- Deferred implementation/operational work remains mandatory before enabling the associated capabilities: per-operation OpenAPI/auth/compatibility CI; target Academy schema and reversible user/tenant migration; storage adapter and integrity/recovery tests; queue/worker and fault tests; agent sandbox/workload identity; managed secrets and rotation/revocation/redaction drills; measured resource limits and backup/restore/RTO/RPO; UI/content locale separation, reload/restore, full corpus and WCAG 2.2 AA.
+- Stage 02 remains BLOCKED pending separate explicit authorization. No runtime gates are waived by Stage 01 acceptance.
+- PR #9 state is MERGED on `mvp/bootstrap` before this acceptance task; this task did not merge it. Do not conflate PR #9 publication work with Stage 01 acceptance.
+
+
+## 2026-12-19 — Final acceptance read-back checkpoint
+
+- AMS canonical `main` final acceptance documentation and read-back checkpoint: `37816da4577cab8b39ec7151e255f8719d962db2`.
+- AC-13 ACCEPTED; Stage 01 COMPLETE at architecture scope; Stage 02 BLOCKED pending separate authorization.
+- All six PCS acceptance records were written and individually read back. Deferred implementation/operational gates remain mandatory and unwaived.
+- AMS `mvp/bootstrap` remains `6f8aeb062eb46ea10bd7296333232266a337c314`; branch not synchronized into `main`. PR #9 was already merged into `mvp/bootstrap` before this acceptance task; no merge was performed by this task.
+
+
+## 2026-12-19 — Canonical acceptance package final consistency pass
+
+- AMS `main` acceptance documentation is finalized and read back at `d967056bb1f4fe0952b4240fae0f04634e1b43be`.
+- Historical pending-status statements in the acceptance package were explicitly marked superseded; current state is AC-13 ACCEPTED and Stage 01 COMPLETE at architecture scope.
+- All limitations, provenance caveats and deferred implementation/operational gates remain. Stage 02 remains BLOCKED pending separate authorization.
+
+
+## 2026-12-19 — Dashboard status final reconciliation
+
+- AMS `main` Stage 01 dashboard and acceptance package final commit: `36c2cf18201d699352afeeda48ca8c7389c4ba60`.
+- Dashboard header and AC-13 row now consistently show COMPLETE / ACCEPTED; no active pending-acceptance state remains.
+- Stage 01 is COMPLETE at architecture scope; Stage 02 remains BLOCKED pending separate explicit authorization. Deferred gates remain mandatory and unwaived.

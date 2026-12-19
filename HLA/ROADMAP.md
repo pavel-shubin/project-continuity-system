@@ -705,8 +705,6 @@ No P-07 gate closed. Stage 3 remains In Progress; physical audit remains NOT PAS
 - Merged PR #34 using a merge commit. GitHub returned merged=true; PR read-back is closed/merged. Merge commit and new HLA main SHA: `d2430be797f45b726b2e79fa1d25bab49400650f`.
 - Added `docs/data-model/P07_OWNER_LEGAL_INPUTS_THREE_STREAMS.md` v1.0.0 to HLA main. The document separates Package 2 module-owner contracts (23 fields), Package 5 product/architecture workload approval, and Package 6 data-owner facts plus separate qualified legal counsel review. It is a consultation package; no external requests were sent and no owner/legal decisions are implied.
 - PR #29 remains untouched and Open/unmerged. Stage 3 remains In Progress; physical audit NOT PASSED; no P-07 gate closed; no production DDL/ORM/migrations/provisioning authorized. PR #34 merge does not complete Packages 2/5/6 or Stage 3.
-
-
 ## 2026-12-19 — HLA internal audit: simplify Stage 3 around an MVP-first outcome
 
 **User direction:** The owner selected an internal audit (no external outreach or spending) and stated the primary objective is to develop the HLA platform, not to expand coordination/documentation overhead. The owner supplied a contact email for possible project correspondence; keep the address out of public repositories and artifacts unless separately requested for a specific public purpose.
@@ -742,3 +740,22 @@ No P-07 gate closed. Stage 3 remains In Progress; physical audit remains NOT PAS
 - Exact-head Mermaid workflow run `50418101202`: completed/success. ER view coverage validation, rendering every fenced Mermaid block and SVG artifact upload all succeeded.
 - GitHub check-runs read-back on the exact head shows both checks completed/success (push and pull_request event instances).
 - This completes automated validation for the current PR head. It does not constitute browser/visual acceptance. Owner's Mac/local worktree was not accessed; the user must review the prototype in a browser. PR #35 remains unmerged and no publication/deployment occurred.
+
+
+## 2026-12-19 — Owner direction supersedes MVP-first deferral: integrated Stage 3 closure
+
+**Latest owner instruction:** Combine Package 2, Package 5 and Package 6 into one coordinated execution stream; execute all independent work in parallel, close all evidence possible, and complete the integrated P-07 physical audit. The earlier MVP-first recommendation to defer Package 5 performance work and Package 6 legal/data-flow work is now superseded as the active execution direction. Historical rationale remains above for traceability.
+
+**HLA integrated PR:** https://github.com/shubinlabs/human-life-architecture/pull/42 — draft, Open, unmerged, mergeable=true. Branch: stage-03/p07-integrated-closure-2026-12-19-v2. Current head: e35a1963c9bb20bc54c8c3ca3ad014b023b22fc1. Compared with current main: 27 commits ahead / 0 behind. PR contains one coordinated plan, Package 2 resolver probe, synchronized evidence register, physical audit/review, and project state. Main is not changed by PR #42. HLA main's latest homepage hero update is preserved in the integrated branch through a merge commit.
+
+**Executed evidence:**
+- Package 2: 31/31 registry fields inventoried; bounded synthetic test-double evidence now covers 20/31 fields (historical 8/31 plus 12 new resolver-evidence-only fields). New run HLA-PKG02-RESOLVER-EVIDENCE-002 passed 136/136 assertions, 0 failures in GitHub Actions run 50424142254 on exact head e35a1963c9bb20bc54c8c3ca3ad014b023b22fc1. Artifact 17282498782. Eleven rows classified Both remain blocked pending exact owner-policy clarification; production owner adapters verified: 0.
+- Package 5: PR #25 merged; 821/821 synthetic ACL Cartesian correctness assertions passed. This is not a performance benchmark. Approved representative workload, DB/search EXPLAIN, p50/p95/p99 and SLO remain absent.
+- Package 6: PR #26 merged; 12 domains × 9 candidate processing locations = 108 rows, all UNASSESSED. No source-backed data-flow mappings, accountable data-owner confirmations, qualified legal opinion or owner-approved retention/erasure policy.
+- Mermaid validation on the same HLA PR head: run 50424144848 completed/success; ER view coverage, fenced Mermaid rendering and SVG artifact upload passed.
+
+**Current canonical HLA status:** Stage 3 In Progress; logical model 0.3.0 Accepted; physical model 0.18.9 Draft; P-07 evidence register 0.6.12; unified execution package 0.1.9; physical audit 1.11.10 NOT PASSED; review report 1.2.34 NOT PASSED. P07-G10 remains NOT PASSED; P07-G11 acceptance is not prepared. P07-G08 remains Passed only at bounded documentation/render scope. EVT-OPEN-001..008 and Package 4/full-schema validation remain dependencies. PR #29 remains Open/unmerged under the existing owner instruction.
+
+**Remaining external/owner blockers:** 11 Package 2 owner-policy clarifications; approved Package 5 workload and operational parameters; Package 6 data-owner assignments and source-backed facts; qualified legal review; event/DB gate decisions. These facts and decisions will not be fabricated. No external requests have been sent. No production SQL/DDL/ORM/migrations/provisioning, physical-model acceptance, main merge or public deployment is authorized.
+
+**Next:** Continue the unified stream against the decision-ready input pack; collect missing owner/legal evidence as it becomes available; rerun the integrated audit only when dependencies are evidenced. Do not mark Stage 3 complete while gates remain open.

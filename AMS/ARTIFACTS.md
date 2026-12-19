@@ -167,3 +167,176 @@ Canonical AMS synchronization checkpoint: main = mvp/bootstrap = cef7bc88a04bc30
 - AUDIT-03.5 PASS WITH LIMITATIONS; AUDIT-04 PASS WITH OPEN FINDINGS; AUDIT-05 PASS WITH LIMITATIONS; AUDIT-06 PASS WITH LIMITATIONS.
 - GAP-031–039 closed at Stage 01 architecture scope; implementation/operational follow-ups remain explicit.
 - AC-01 PASS; AC-02–AC-12 PASS WITH LIMITATIONS; AC-13 PENDING explicit user acceptance. Stage 01 remains IN_PROGRESS / NOT COMPLETE; Stage 02 remains BLOCKED.
+
+## 2026-12-19 — AI Academy Pages publication: final evidence
+
+| Artifact | Version | Status | Canonical location | Notes |
+|---|---|---|---|---|
+| Static Academy exporter | 0.1.1 | MERGED; CI VERIFIED | ai-mastery-system:mvp/bootstrap/scripts/export_academy_static.py | Exports canonical seeded course/lesson data; repository root added to Python import path. |
+| Static Pages deployment workflow | 0.1.1 | SUCCESS | ai-mastery-system:mvp/bootstrap/.github/workflows/static.yml | Canonical workflow installs requirements, exports academy-data.json, uploads Pages artifact and deploys. Duplicate deploy-pages.yml removed. |
+| Application CI workflow | 0.1.1 | SUCCESS | ai-mastery-system:mvp/bootstrap/.github/workflows/application-tests.yml | Installs requirements before Python tests; full application and static Academy browser smoke passed. |
+| Static Academy export test | 0.1.0 | SUCCESS | ai-mastery-system:mvp/bootstrap/tests/test_static_academy_export.py | Five courses, 44 foundation lessons, EN/RU and A2 deep track verified. |
+| Static Academy browser smoke | 0.1.0 | SUCCESS | ai-mastery-system:mvp/bootstrap/tests/static_academy_smoke.mjs | Homepage navigation, five courses, A/B/AB paths, lesson reader, assets, bilingual switch and local progress verified. |
+| GitHub Pages publication | run 50417135964 | SUCCESS | https://shubinlabs.github.io/ai-mastery-system/ | Build/export, artifact upload and deployment succeeded on commit 6f8aeb0. |
+| Application tests | run 50417136063 | SUCCESS | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50417136063 | Full configured suite passed on commit 6f8aeb0, including Docker/API/browser and static Academy Playwright smoke. |
+
+AMS PR #9: https://github.com/shubinlabs/ai-mastery-system/pull/9 — MERGED at `e28598489f49b5d9665f83877a0e2834a80878da`.
+Latest `mvp/bootstrap` head: `6f8aeb062eb46ea10bd7296333232266a337c314`. `main` remains at `cef7bc88a04bc3042fb410619ddadc9a2b5677f6` by design.
+
+
+## 2026-12-19 — AMS Stage 01 final acceptance artifacts
+
+| Artifact | Status | Canonical location / evidence |
+|---|---|---|
+| Explicit Stage 01 user acceptance | RECORDED / READ BACK | ai-mastery-system:main/docs/architecture/STAGE_01_USER_DECISION_2026-12-19.md |
+| AC-13 | ACCEPTED | ai-mastery-system:main/docs/architecture/AUDIT_05_ACCEPTANCE_CRITERIA.md |
+| Stage 01 dashboard | COMPLETE — architecture scope | ai-mastery-system:main/docs/architecture/STAGE_01_STATUS.md |
+| Acceptance package | ACCEPTED with limitations | ai-mastery-system:main/docs/architecture/STAGE_01_ACCEPTANCE_PACKAGE.md |
+| AMS acceptance commit | VERIFIED | `3d81778b9cceea4418a14b6bedf9546020ab11e0` |
+
+All four AMS acceptance files were read back after writes. Deferred implementation/operational gates remain mandatory; Stage 02 remains BLOCKED pending separate authorization.
+
+
+## 2026-12-19 — Final acceptance read-back checkpoint
+
+- AMS canonical `main` final acceptance documentation and read-back checkpoint: `37816da4577cab8b39ec7151e255f8719d962db2`.
+- AC-13 ACCEPTED; Stage 01 COMPLETE at architecture scope; Stage 02 BLOCKED pending separate authorization.
+- All six PCS acceptance records were written and individually read back. Deferred implementation/operational gates remain mandatory and unwaived.
+- AMS `mvp/bootstrap` remains `6f8aeb062eb46ea10bd7296333232266a337c314`; branch not synchronized into `main`. PR #9 was already merged into `mvp/bootstrap` before this acceptance task; no merge was performed by this task.
+
+
+## 2026-12-19 — Canonical acceptance package final consistency pass
+
+- AMS `main` acceptance documentation is finalized and read back at `d967056bb1f4fe0952b4240fae0f04634e1b43be`.
+- Historical pending-status statements in the acceptance package were explicitly marked superseded; current state is AC-13 ACCEPTED and Stage 01 COMPLETE at architecture scope.
+- All limitations, provenance caveats and deferred implementation/operational gates remain. Stage 02 remains BLOCKED pending separate authorization.
+
+
+## 2026-12-19 — Dashboard status final reconciliation
+
+- AMS `main` Stage 01 dashboard and acceptance package final commit: `36c2cf18201d699352afeeda48ca8c7389c4ba60`.
+- Dashboard header and AC-13 row now consistently show COMPLETE / ACCEPTED; no active pending-acceptance state remains.
+- Stage 01 is COMPLETE at architecture scope; Stage 02 remains BLOCKED pending separate explicit authorization. Deferred gates remain mandatory and unwaived.
+
+## 2026-12-19 — Continue learning scroll change
+
+| Artifact | Status | Location | Notes |
+|---|---|---|---|
+| Continue learning scroll behavior | PR OPEN | ai-mastery-system:app/static/index.html | Smoothly scrolls to the course module content after rendering; does not auto-scroll on background refresh. |
+| Navigation regression test | CI PENDING | ai-mastery-system:tests/static_academy_smoke.mjs | Playwright verifies module content is in the viewport after Continue learning. |
+
+PR #10: https://github.com/shubinlabs/ai-mastery-system/pull/10. Branch head `e461d73c5a66089622a4a996923300a1ff791b1e`; base `mvp/bootstrap`. Application CI run: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50418037524. Await user acceptance; not merged/deployed.
+
+
+## 2026-12-19 — Continue learning navigation merged
+
+| Artifact | Status | Location | Notes |
+|---|---|---|---|
+| Continue learning scroll behavior | MERGED | ai-mastery-system:mvp/bootstrap/app/static/index.html | Smooth scroll to course module content after render; preserves lesson selection; no background-refresh scroll. |
+| Navigation regression test | PRE-MERGE CI SUCCESS | ai-mastery-system:mvp/bootstrap/tests/static_academy_smoke.mjs | Playwright asserts module content enters viewport after Continue learning. |
+| PR #10 merge | MERGED | https://github.com/shubinlabs/ai-mastery-system/pull/10 | Merge commit `bdbb85d90fc96b5222e834e18a7a96bf58ad53fd`. |
+| Post-merge Application CI | IN PROGRESS | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50418684459 | Runs on exact merge commit. |
+| GitHub Pages deployment | IN PROGRESS | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50418684472 | Runs on exact merge commit. |
+
+Pre-merge Application CI run `50418037524` completed SUCCESS on PR head `e461d73c5a66089622a4a996923300a1ff791b1e`.
+
+
+## 2026-12-19 — PR #10 deployment evidence update
+
+| Artifact | Status | Location | Notes |
+|---|---|---|---|
+| Continue learning scroll behavior | MERGED + PUBLISHED | ai-mastery-system:mvp/bootstrap/app/static/index.html | Smooth scroll to module content after render; lesson selection preserved; background refresh does not scroll. |
+| Static Academy Playwright regression | PRE-MERGE CI SUCCESS | ai-mastery-system:mvp/bootstrap/tests/static_academy_smoke.mjs | Run `50418037524` on exact content tree merged by PR #10; verifies module content enters viewport. |
+| GitHub Pages deployment | SUCCESS | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50418684472 | Build and deploy jobs succeeded on merge commit `bdbb85d90fc96b5222e834e18a7a96bf58ad53fd`. |
+| Published Academy | DEPLOYED; DIRECT LIVE CHECK UNAVAILABLE | https://shubinlabs.github.io/ai-mastery-system/ | External fetch from this environment returned inaccessible; do not claim direct browser verification. |
+| Post-merge Application CI | IN PROGRESS | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50418684459 | Python/JS/Compose and Playwright install passed; Docker and later smoke gates not yet completed at checkpoint. |
+
+
+## 2026-12-19 — Article reader improvement artifacts (PR #11)
+
+| Artifact | Status | Location | Notes |
+|---|---|---|---|
+| Reader progress layout | IMPLEMENTED IN PR | ai-mastery-system:app/static/index.html | Normal-flow progress bar; no text overlay; page/modal scroll tracking separated. |
+| Article typography | IMPLEMENTED IN PR | ai-mastery-system:app/static/index.html | 18.5px desktop / 17px mobile, increased line-height. |
+| Next-lesson navigation | IMPLEMENTED IN PR | ai-mastery-system:app/static/index.html | Top and bottom buttons in embedded and fullscreen reader; localized EN/RU; disabled on final lesson. |
+| Static Academy regression coverage | CI PENDING | ai-mastery-system:tests/static_academy_smoke.mjs | Verifies progress/article non-overlap, typography and next-lesson navigation. |
+| PR #11 | OPEN / UNMERGED | https://github.com/shubinlabs/ai-mastery-system/pull/11 | Branch `fix/academy-reader-progress-navigation`, head `8841bec25fb74fa94ed07df4fd7de11127d61e2f`; base `mvp/bootstrap`. |
+| Application CI | IN PROGRESS | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50419458911 | Do not mark verified until final success. |
+
+
+## 2026-12-19 — PR #11 reader correction evidence
+
+| Artifact | Status | Location | Notes |
+|---|---|---|---|
+| Progress overlay fix | IMPLEMENTED IN PR | ai-mastery-system:app/static/content-presentation.css | Removed sticky/z-index overlay; progress bar is 4px normal-flow track. |
+| Scroll progress tracking | IMPLEMENTED IN PR | ai-mastery-system:app/static/index.html | Uses actual panel/modal scroll container; mobile page-scroll fallback; mode-specific saved positions. |
+| Article typography | IMPLEMENTED IN PR | ai-mastery-system:app/static/content-presentation.css | 18.5px desktop / 17px mobile, generous line height. |
+| Next lesson navigation | IMPLEMENTED IN PR | ai-mastery-system:app/static/index.html | Buttons above and below article in both reader modes; disabled at final lesson. |
+| Regression tests | UPDATED | ai-mastery-system:tests/static_academy_smoke.mjs; tests/test_content_presentation.py | Checks non-overlap, typography, navigation and non-sticky progress CSS. |
+| PR #11 | OPEN / UNMERGED | https://github.com/shubinlabs/ai-mastery-system/pull/11 | Latest head `6052135a977dfeff263269c5d52c5c7fc5a984e6`; base `mvp/bootstrap`. |
+| Latest-head Application CI | IN PROGRESS | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50419743972 | Older attempts failed on obsolete test expectations; corrections included in latest head. |
+
+
+## 2026-12-19 — PR #11 corrected browser regression test
+
+| Artifact | Status | Location | Notes |
+|---|---|---|---|
+| Browser reader navigation regression | UPDATED | ai-mastery-system:tests/browser_smoke.mjs | Uses `Next lesson` / `Previous lesson` accessible labels matching the current reader UI. |
+| Test correction commit | COMMITTED | `c928c22d4a5a657b5befb8b464c9e62605dd0f19` | Branch `fix/academy-reader-progress-navigation`. |
+| Previous Application CI | FAILED | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50419743972 | Browser smoke expected obsolete `Next article`; earlier checks and API smoke passed; static Pages browser steps skipped. |
+| Corrected-head Application CI | IN PROGRESS | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50420126536 | Python, JS syntax, Compose and Playwright install passed; Docker build/start in progress. Await full success before merge. |
+| PR #11 | OPEN / UNMERGED | https://github.com/shubinlabs/ai-mastery-system/pull/11 | User authorized merge into `mvp/bootstrap` only after successful CI. No deployment yet. |
+
+
+## 2026-12-19 — PR #11 browser selector scope correction
+
+| Artifact | Status | Location | Notes |
+|---|---|---|---|
+| Fullscreen reader browser selector | UPDATED | ai-mastery-system:tests/browser_smoke.mjs | Next/Previous lesson controls are scoped to `#lesson-modal` to avoid duplicate embedded/fullscreen controls. |
+| Selector correction commit | COMMITTED | `59b0a9d99fef879e0a5eddf391705d1b305c2955` | Current PR #11 head. |
+| Application CI run #239 | FAILED | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50420126536 | Strict-mode violation: global Next lesson selector matched four controls; all earlier checks and API smoke passed. |
+| Application CI run #240 | QUEUED | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50420320035 | Await complete application + static Pages browser smoke. |
+| PR #11 | OPEN / UNMERGED | https://github.com/shubinlabs/ai-mastery-system/pull/11 | Merge authorized only after successful CI. |
+
+
+## 2026-12-19 — Reader PR #11 merge evidence
+
+| Artifact | Status | Canonical location / evidence |
+|---|---|---|
+| Reader progress layout and scroll persistence | MERGED | ai-mastery-system:mvp/bootstrap/app/static/content-presentation.css; app/static/index.html |
+| Reader typography | MERGED | 18.5px desktop / 17px mobile; app/static/content-presentation.css |
+| Next-lesson navigation | MERGED | Embedded and fullscreen reader, top and bottom, EN/RU; app/static/index.html |
+| Regression coverage | MERGED | tests/static_academy_smoke.mjs; tests/test_content_presentation.py; tests/browser_smoke.mjs |
+| PR #11 | MERGED | https://github.com/shubinlabs/ai-mastery-system/pull/11; merge commit b23f7c4ca5e0e2caf781198fa10cf44b9facb6c5 |
+| Pre-merge Application CI | SUCCESS | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50420320035 (run #240, exact PR head) |
+| Post-merge Application CI | IN PROGRESS at checkpoint | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50421103218 (run #241) |
+| Pages build/artifact | SUCCESS | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50421103267 (run #7 build job) |
+| Pages deployment job | QUEUED at checkpoint | Same run #7; do not claim deploy success until final job conclusion |
+| Live reader check | NOT VERIFIED | https://shubinlabs.github.io/ai-mastery-system/ inaccessible from current environment |
+
+
+| GitHub Pages deployment | SUCCESS | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50421103267 | Both build and deploy jobs succeeded on merge commit b23f7c4ca5e0e2caf781198fa10cf44b9facb6c5. Published URL: https://shubinlabs.github.io/ai-mastery-system/ |
+| Post-merge Application CI | IN PROGRESS | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50421103218 | Python, JS syntax, Compose and Playwright setup passed; Docker build/start in progress. Health/API/browser/static Academy smoke not yet confirmed. |
+| Direct live reader verification | NOT VERIFIED | https://shubinlabs.github.io/ai-mastery-system/ | Live URL fetch inaccessible from current environment; deployment workflow success is confirmed separately. |
+
+
+| Application CI / reader browser verification | ALL SUBSTANTIVE STEPS SUCCESS; WORKFLOW CLEANUP IN PROGRESS AT LAST POLL | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50421103218 | Python/JS/Compose, Docker health, API/curriculum, app browser smoke and static Academy browser smoke all passed on merge commit. Await final GitHub workflow conclusion. |
+| GitHub Pages deployment | SUCCESS | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50421103267 | Build and deploy jobs both succeeded. |
+| Reader verification | AUTOMATED BROWSER SMOKE SUCCESS | tests/static_academy_smoke.mjs in local Pages preview within CI; live external browser check unavailable from this environment. |
+
+
+| Post-merge Application CI | SUCCESS | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50421103218 | Full configured suite passed on merge commit, including Docker/API and app + static Academy Playwright browser smoke. |
+| GitHub Pages deployment | SUCCESS | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50421103267 | Build and deploy jobs succeeded on the same merge commit. |
+| PR #11 delivery | DONE | https://github.com/shubinlabs/ai-mastery-system/pull/11 | Merged into mvp/bootstrap at b23f7c4ca5e0e2caf781198fa10cf44b9facb6c5. |
+| Direct live-site reader check | NOT VERIFIED | https://shubinlabs.github.io/ai-mastery-system/ | External live URL fetch unavailable; automated local Pages-preview browser smoke passed. |
+
+| AI Academy lesson reader height | IMPLEMENTED / AWAITING ACCEPTANCE | `app/static/content-presentation.css` | Inline right pane max-height increased by 1.5x; mobile override unchanged. |
+| Reader height regression test | ADDED / CI IN PROGRESS | `tests/static_academy_smoke.mjs` | Playwright assertion checks computed 1.5x viewport-based max-height. |
+| PR #12 | OPEN / UNMERGED | https://github.com/shubinlabs/ai-mastery-system/pull/12 | Branch `fix/academy-reader-panel-height` → `mvp/bootstrap`; head `0362cbf4d40081bcb8435fc5c251c365e13c655a`. |
+| Application Tests run #242 | IN PROGRESS | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50423773555 | Dependency installation passed; remaining test results not yet confirmed. No merge/deployment. |
+
+| PR #12 | MERGED | https://github.com/shubinlabs/ai-mastery-system/pull/12 | Merged into `mvp/bootstrap`; merge commit `f32947f0e1c9bc93a5ca0f79971f06f4d526fce7`. |
+| PR #12 CI / reader regression | SUCCESS | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50423773555 | Full PR-head suite passed, including Playwright assertion for 1.5x reader panel max-height. |
+| PR #12 GitHub Pages deployment | SUCCESS | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50424156532 | Build and deploy jobs succeeded; published URL https://shubinlabs.github.io/ai-mastery-system/. |
+| Post-merge Application Tests #243 | IN PROGRESS at last check | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50424156574 | Unit tests, JS syntax, Compose and Playwright setup passed; Docker build/start underway. |
+| Live-site reader browser check | NOT VERIFIED | https://shubinlabs.github.io/ai-mastery-system/ | External live URL fetch unavailable. Automated static Pages-artifact Playwright smoke passed in PR-head CI #242. |
