@@ -250,3 +250,15 @@ Pre-merge Application CI run `50418037524` completed SUCCESS on PR head `e461d73
 | GitHub Pages deployment | SUCCESS | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50418684472 | Build and deploy jobs succeeded on merge commit `bdbb85d90fc96b5222e834e18a7a96bf58ad53fd`. |
 | Published Academy | DEPLOYED; DIRECT LIVE CHECK UNAVAILABLE | https://shubinlabs.github.io/ai-mastery-system/ | External fetch from this environment returned inaccessible; do not claim direct browser verification. |
 | Post-merge Application CI | IN PROGRESS | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50418684459 | Python/JS/Compose and Playwright install passed; Docker and later smoke gates not yet completed at checkpoint. |
+
+
+## 2026-12-19 — Article reader improvement artifacts (PR #11)
+
+| Artifact | Status | Location | Notes |
+|---|---|---|---|
+| Reader progress layout | IMPLEMENTED IN PR | ai-mastery-system:app/static/index.html | Normal-flow progress bar; no text overlay; page/modal scroll tracking separated. |
+| Article typography | IMPLEMENTED IN PR | ai-mastery-system:app/static/index.html | 18.5px desktop / 17px mobile, increased line-height. |
+| Next-lesson navigation | IMPLEMENTED IN PR | ai-mastery-system:app/static/index.html | Top and bottom buttons in embedded and fullscreen reader; localized EN/RU; disabled on final lesson. |
+| Static Academy regression coverage | CI PENDING | ai-mastery-system:tests/static_academy_smoke.mjs | Verifies progress/article non-overlap, typography and next-lesson navigation. |
+| PR #11 | OPEN / UNMERGED | https://github.com/shubinlabs/ai-mastery-system/pull/11 | Branch `fix/academy-reader-progress-navigation`, head `8841bec25fb74fa94ed07df4fd7de11127d61e2f`; base `mvp/bootstrap`. |
+| Application CI | IN PROGRESS | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50419458911 | Do not mark verified until final success. |
