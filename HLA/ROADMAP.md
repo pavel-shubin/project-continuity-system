@@ -697,3 +697,11 @@ No P-07 gate closed. Stage 3 remains In Progress; physical audit remains NOT PAS
 ### CI terminal result — HLA PR #34 exact head
 - Mermaid workflow run `50415640306` completed with conclusion `success` on exact PR head `42a9bad096a1bb0ebee52b32758f6f38535ea85a`: https://github.com/shubinlabs/human-life-architecture/actions/runs/50415640306.
 - Check run `Render repository Mermaid diagrams` is `completed/success`; job steps including ER view coverage validation, rendering all fenced Mermaid blocks and SVG artifact upload all succeeded. This supersedes the prior in-progress checkpoint.
+
+
+## 2026-12-19 — HLA PR #34 merged: owner/legal inputs three-stream package
+- Owner explicitly authorized merge. Immediately before merge, PR #34 was re-read as Open/unmerged, head `42a9bad096a1bb0ebee52b32758f6f38535ea85a`, base `main` at `02b5ec5e7eec3d5231ba33a06ba27498a45602fa`; current main branch independently read back at the same SHA. GitHub compare: ahead 1 / behind 0; mergeable=true.
+- Exact-head CI: Mermaid workflow run `50415640306` completed/success; check run `Render repository Mermaid diagrams` completed/success. This is Mermaid/ER coverage validation and rendering evidence, not a broader application test suite.
+- Merged PR #34 using a merge commit. GitHub returned merged=true; PR read-back is closed/merged. Merge commit and new HLA main SHA: `d2430be797f45b726b2e79fa1d25bab49400650f`.
+- Added `docs/data-model/P07_OWNER_LEGAL_INPUTS_THREE_STREAMS.md` v1.0.0 to HLA main. The document separates Package 2 module-owner contracts (23 fields), Package 5 product/architecture workload approval, and Package 6 data-owner facts plus separate qualified legal counsel review. It is a consultation package; no external requests were sent and no owner/legal decisions are implied.
+- PR #29 remains untouched and Open/unmerged. Stage 3 remains In Progress; physical audit NOT PASSED; no P-07 gate closed; no production DDL/ORM/migrations/provisioning authorized. PR #34 merge does not complete Packages 2/5/6 or Stage 3.
