@@ -957,3 +957,10 @@ The branch updates current audit/report references and summary counts only. Bran
 
 ### Next step
 - Start Package P07-A (benchmark integrity) by reconciling both successful revision-007 executions as independent samples, validating protocol-specific connection readiness semantics, and documenting environment/variance limitations. Then define the representative integrated workload and ACL/consistency test design before running new measurements.
+
+
+### P07-A — initial cross-run consistency review
+- Compared successful revision-007 runs 50519257528 and 50520131702. Workload parameters match, but aggregate metrics vary materially: cold p50 -33%/-40%, warm p50 -34%/-26%, sustained throughput +52%/+28%, burst throughput +60%/+33% (PostgreSQL/OpenSearch respectively).
+- Both engines moved in the same direction, suggesting shared runner/cache/load variation; the available evidence cannot isolate cause. Host page cache is not purged, and current artifacts do not establish enough controlled runner metadata for causal attribution.
+- Five cold repeats and 500 warm requests are within-run samples, not independent runner-level replications. Do not average the two aggregate runs or claim stable absolute latency.
+- **P07-A preliminary finding:** profile integrity and artifact provenance are verified; cross-run reproducibility remains uncharacterized. Next P07-A deliverable: define required environment manifest and run-level comparison/reporting method without changing the approved workload profile.
