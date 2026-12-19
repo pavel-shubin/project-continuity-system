@@ -430,3 +430,13 @@ Current dispositions:
 - Regression tests cover CSS no-overlay behavior, typography and lesson navigation.
 - Earlier workflow attempts failed due stale unit-test assertions and were corrected. Latest-head Application CI run `50419743972` is IN PROGRESS at this handoff; run `50419705066` still ran on the preceding head and is not final evidence.
 - Await successful latest-head CI before considering PR ready. No merge/deployment without explicit approval; `main` unchanged; Stage 02 remains BLOCKED.
+
+
+## 2026-12-19 — Handoff: PR #11 corrected browser smoke labels
+
+- PR #11 remains OPEN / UNMERGED: https://github.com/shubinlabs/ai-mastery-system/pull/11; target `mvp/bootstrap`.
+- Latest branch head: `c928c22d4a5a657b5befb8b464c9e62605dd0f19`. Updated `tests/browser_smoke.mjs` to look for `Next lesson` / `Previous lesson`, matching the current reader UI.
+- Run `50419743972` on prior head `6052135a...` failed because the browser test still expected `Next article`; Python, JS syntax, Compose, Playwright installation, Docker health and API smoke had passed. Static Pages browser steps were skipped.
+- Corrected-head Application CI run `50420126536` is IN PROGRESS. Python unit tests, JS syntax, Compose validation and Playwright install have passed; Docker build/start is currently running. Poll to final result; only merge if the entire run succeeds.
+- User has explicitly authorized merge into `mvp/bootstrap` after successful CI. No merge or deployment has yet occurred. If CI succeeds, merge with expected head SHA, then verify post-merge application CI and Pages deployment, and browser-check the deployed artifact. If direct live URL access is unavailable, report that limitation.
+- `main` unchanged; Stage 01 COMPLETE at architecture scope; Stage 02 BLOCKED pending separate authorization.
