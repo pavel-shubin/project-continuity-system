@@ -348,3 +348,12 @@
 - Pre-merge Application CI run `50418037524` SUCCESS, including the static Academy Playwright scroll-to-module regression assertion.
 - Post-merge Application CI `50418684459` and GitHub Pages deployment `50418684472` started on the merge commit and were still IN_PROGRESS at this checkpoint; final outcomes to be appended after verification.
 - The change preserves first-incomplete-lesson selection and suppresses unsolicited scroll on background course refresh.
+
+
+## 2026-12-19 — Continue learning scroll-to-module published
+
+- GitHub Pages deployment run `50418684472` SUCCESS on merge commit `bdbb85d90fc96b5222e834e18a7a96bf58ad53fd`; build and deploy jobs passed.
+- Published URL: https://shubinlabs.github.io/ai-mastery-system/.
+- Direct live-site fetch was inaccessible from this environment; no direct human-browser inspection is claimed.
+- Pre-merge Application CI run `50418037524` passed the static Academy Playwright test on the exact content tree merged by PR #10; it asserts module content enters the viewport after Continue learning.
+- Post-merge Application CI run `50418684459` remained IN_PROGRESS at this checkpoint; full API/browser/static artifact gates not yet confirmed.
