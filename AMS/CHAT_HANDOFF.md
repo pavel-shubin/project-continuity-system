@@ -339,3 +339,14 @@ Current dispositions:
 - AUDIT-03.5 PASS WITH LIMITATIONS; AUDIT-04 PASS WITH OPEN FINDINGS; AUDIT-05 PASS WITH LIMITATIONS; AUDIT-06 PASS WITH LIMITATIONS.
 - GAP-031–039 closed at Stage 01 architecture scope; implementation/operational follow-ups remain explicit.
 - AC-01 PASS; AC-02–AC-12 PASS WITH LIMITATIONS; AC-13 PENDING explicit user acceptance. Stage 01 remains IN_PROGRESS / NOT COMPLETE; Stage 02 remains BLOCKED.
+
+## 2026-12-19 — Handoff: AI Academy Pages publication verified
+
+- PR #9 merged to `mvp/bootstrap`: merge commit `e28598489f49b5d9665f83877a0e2834a80878da`. PR: https://github.com/shubinlabs/ai-mastery-system/pull/9.
+- Resolved post-merge workflow issues: canonicalized Pages deployment in `.github/workflows/static.yml`, removed duplicate `.github/workflows/deploy-pages.yml`, installed Python requirements before unit tests, and fixed exporter import path.
+- Latest `mvp/bootstrap` head: `6f8aeb062eb46ea10bd7296333232266a337c314`. `main` deliberately remains at `cef7bc88a04bc3042fb410619ddadc9a2b5677f6`; do not synchronize unless separately requested.
+- Full Application tests run `50417136063` SUCCESS on latest head: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50417136063. Passed Python unit tests, JS syntax, Compose, Playwright install, Docker build/start, health, API/curriculum smoke, browser smoke and static Academy Playwright smoke.
+- Pages deployment run `50417135964` SUCCESS on same head: https://github.com/shubinlabs/ai-mastery-system/actions/runs/50417135964. Published URL: https://shubinlabs.github.io/ai-mastery-system/.
+- Static browser smoke verified five courses, A2 Stack A/B and AB mode, lesson reader, bilingual switch, image assets and local progress persistence. Direct live-site fetch from this execution environment was blocked by DNS/network access; state this limitation if asked whether a human browser visit was performed.
+- Static site stores progress in browser localStorage; no cross-device sync. Prompt Lab is local-only; local Docker remains API-backed.
+- Task completion does not change overall Stage 01: it remains IN_PROGRESS / NOT COMPLETE pending explicit final user acceptance. Stage 02 remains BLOCKED.
