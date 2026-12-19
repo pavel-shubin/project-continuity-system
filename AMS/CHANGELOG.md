@@ -377,3 +377,11 @@
 - Top and bottom next-lesson buttons are present in embedded and fullscreen readers; disabled at the final lesson. Fullscreen previous-lesson navigation remains.
 - Updated unit and Playwright regression tests. Earlier CI attempts exposed stale unit-test assumptions; corrected on latest branch head `6052135a977dfeff263269c5d52c5c7fc5a984e6`.
 - PR #11 remains OPEN / UNMERGED. Latest-head Application CI run `50419743972` is IN PROGRESS at checkpoint; no deployment triggered.
+
+
+## 2026-12-19 — PR #11 browser smoke test label correction
+
+- Corrected `tests/browser_smoke.mjs` on `fix/academy-reader-progress-navigation` to expect `Next lesson` / `Previous lesson`, matching the reader UI. Commit: `c928c22d4a5a657b5befb8b464c9e62605dd0f19`.
+- Prior run `50419743972` failed at browser interaction smoke due to the stale `Next article` selector; earlier workflow steps including Python tests, JS syntax, Compose validation, Playwright installation, Docker health and API smoke passed.
+- New Application CI run `50420126536` on corrected head is IN PROGRESS; merge remains gated on complete SUCCESS, including application browser smoke and static Pages browser smoke.
+- PR #11 remains open/unmerged; user authorized merge into `mvp/bootstrap` only after successful CI. No deployment triggered yet.
