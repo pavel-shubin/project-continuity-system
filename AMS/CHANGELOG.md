@@ -502,4 +502,4 @@
 - Clarified prompt injection and RAG trust boundaries, added OWASP/NIST/Google/Transformer references, qualified product examples as time-sensitive, and documented the course-specific A2 pass threshold.
 - Added `docs/academy/CONTENT_QUALITY_REVIEW.md` as a lesson-by-lesson audit register.
 - PR #16 merged to `mvp/bootstrap` at `fc3e00eefde753cb1fd5670e3253b444ad701fbd`.
-- PR CI #253: SUCCESS. Post-merge Application Tests #256: IN PROGRESS at this update. Pages deployment #11: SUCCESS.
+- PR CI #253: SUCCESS. Post-merge Application Tests #256: SUCCESS. Pages deployment #11: SUCCESS.
