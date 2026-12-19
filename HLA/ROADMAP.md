@@ -779,3 +779,11 @@ No P-07 gate closed. Stage 3 remains In Progress; physical audit remains NOT PAS
 - PR #42 head: `26d316c8bbac9d901ee323283473820c4add3e2e`; open draft, unmerged. File read-back verified. No CI runs were returned for this docs-only head; earlier CI remains evidence for the earlier exact head only.
 - Current disposition unchanged: Stage 3 In Progress; physical audit NOT PASSED; no physical-model acceptance or production DDL/SQL/migrations; no main merge/deployment. PR #29 stays open/unmerged.
 - Immediate owner decision pending: approve or amend proposed synthetic workload profile; module owners must still provide the 11 Package 2 contracts, and Package 6 remains blocked pending data-owner facts and qualified legal review.
+
+
+### HLA decision batch 002 — final branch read-back (2026-12-19)
+
+- HLA PR #42 final head: `d0f9c4eaf5296a121d446d1795c88983f1f08d97`; draft/Open/unmerged. Decision batch, evidence gate register and PROJECT_STATE updates all read back successfully.
+- No workflow runs were returned for this docs-only head. Earlier exact-head Package 2 and Mermaid successes remain tied to their prior commit and are not overstated.
+- Owner-selected scale: growing public platform. Legal questions remain explicit blockers while independent technical work continues. Package 5's numeric profile is proposed only and awaits owner approval; Package 2 owner contracts and Package 6 source/legal inputs remain outstanding.
+- Stage 3 In Progress; P07-G10 NOT PASSED; no G11 acceptance, DDL, main merge or deployment.
