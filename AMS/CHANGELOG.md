@@ -332,3 +332,10 @@
 - AMS `main` Stage 01 dashboard and acceptance package final commit: `36c2cf18201d699352afeeda48ca8c7389c4ba60`.
 - Dashboard header and AC-13 row now consistently show COMPLETE / ACCEPTED; no active pending-acceptance state remains.
 - Stage 01 is COMPLETE at architecture scope; Stage 02 remains BLOCKED pending separate explicit authorization. Deferred gates remain mandatory and unwaived.
+
+## 2026-12-19 — Continue learning scroll-to-module change proposed
+
+- Added smooth scroll to `#academy-detail` when a user clicks `Continue learning` in AI Academy. Existing lesson selection and reader behavior remain intact; background course refreshes do not scroll.
+- Added static Academy Playwright assertion for viewport positioning.
+- PR #10 opened against `mvp/bootstrap`: https://github.com/shubinlabs/ai-mastery-system/pull/10. Branch head `e461d73c5a66089622a4a996923300a1ff791b1e`.
+- CI run `50418037524` was pending/in progress at checkpoint; change not yet merged or deployed.
