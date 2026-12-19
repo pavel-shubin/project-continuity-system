@@ -440,3 +440,11 @@ Current dispositions:
 - Corrected-head Application CI run `50420126536` is IN PROGRESS. Python unit tests, JS syntax, Compose validation and Playwright install have passed; Docker build/start is currently running. Poll to final result; only merge if the entire run succeeds.
 - User has explicitly authorized merge into `mvp/bootstrap` after successful CI. No merge or deployment has yet occurred. If CI succeeds, merge with expected head SHA, then verify post-merge application CI and Pages deployment, and browser-check the deployed artifact. If direct live URL access is unavailable, report that limitation.
 - `main` unchanged; Stage 01 COMPLETE at architecture scope; Stage 02 BLOCKED pending separate authorization.
+
+
+## 2026-12-19 — PR #11 follow-up browser selector fix
+
+- Run `50420126536` failed at browser interaction smoke: after correcting the label, Playwright strict mode found four `Next lesson` buttons (embedded + fullscreen, top + bottom). All preceding CI steps passed, including API smoke; static Pages tests were skipped.
+- Scoped Next/Previous lesson interactions to `#lesson-modal`, selecting the first visible modal control. Latest head `59b0a9d99fef879e0a5eddf391705d1b305c2955`.
+- New Application CI run `50420320035` is QUEUED. Wait for the full run to succeed before merging PR #11. User authorized merge into `mvp/bootstrap` only after successful CI.
+- PR #11 remains OPEN / UNMERGED; no Pages deployment yet. `main` unchanged; Stage 01 COMPLETE at architecture scope; Stage 02 BLOCKED.
