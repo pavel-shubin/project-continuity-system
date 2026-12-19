@@ -262,3 +262,16 @@ Pre-merge Application CI run `50418037524` completed SUCCESS on PR head `e461d73
 | Static Academy regression coverage | CI PENDING | ai-mastery-system:tests/static_academy_smoke.mjs | Verifies progress/article non-overlap, typography and next-lesson navigation. |
 | PR #11 | OPEN / UNMERGED | https://github.com/shubinlabs/ai-mastery-system/pull/11 | Branch `fix/academy-reader-progress-navigation`, head `8841bec25fb74fa94ed07df4fd7de11127d61e2f`; base `mvp/bootstrap`. |
 | Application CI | IN PROGRESS | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50419458911 | Do not mark verified until final success. |
+
+
+## 2026-12-19 — PR #11 reader correction evidence
+
+| Artifact | Status | Location | Notes |
+|---|---|---|---|
+| Progress overlay fix | IMPLEMENTED IN PR | ai-mastery-system:app/static/content-presentation.css | Removed sticky/z-index overlay; progress bar is 4px normal-flow track. |
+| Scroll progress tracking | IMPLEMENTED IN PR | ai-mastery-system:app/static/index.html | Uses actual panel/modal scroll container; mobile page-scroll fallback; mode-specific saved positions. |
+| Article typography | IMPLEMENTED IN PR | ai-mastery-system:app/static/content-presentation.css | 18.5px desktop / 17px mobile, generous line height. |
+| Next lesson navigation | IMPLEMENTED IN PR | ai-mastery-system:app/static/index.html | Buttons above and below article in both reader modes; disabled at final lesson. |
+| Regression tests | UPDATED | ai-mastery-system:tests/static_academy_smoke.mjs; tests/test_content_presentation.py | Checks non-overlap, typography, navigation and non-sticky progress CSS. |
+| PR #11 | OPEN / UNMERGED | https://github.com/shubinlabs/ai-mastery-system/pull/11 | Latest head `6052135a977dfeff263269c5d52c5c7fc5a984e6`; base `mvp/bootstrap`. |
+| Latest-head Application CI | QUEUED | https://github.com/shubinlabs/ai-mastery-system/actions/runs/50419743972 | Older attempts failed on obsolete test expectations; corrections included in latest head. |
