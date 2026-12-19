@@ -552,3 +552,16 @@ Stage 01 remains IN_PROGRESS / NOT COMPLETE; Stage 02 remains BLOCKED until all 
 - Application CI run `50419458911` started for PR #11 and was IN_PROGRESS at this checkpoint. Do not claim tests passed until the run concludes successfully.
 - PR #11 is OPEN and unmerged; no Pages deployment has been triggered by this PR. Do not merge or publish without explicit user approval.
 - AMS `main` remains unchanged. `mvp/bootstrap` remains the target. Stage 01 acceptance remains COMPLETE at architecture scope; Stage 02 remains BLOCKED pending separate authorization.
+
+
+## 2026-12-19 — AI Academy reader PR #11 corrective checkpoint
+
+- PR #11 remains OPEN / unmerged: https://github.com/shubinlabs/ai-mastery-system/pull/11. Target `mvp/bootstrap`; branch `fix/academy-reader-progress-navigation`.
+- Latest branch head: `6052135a977dfeff263269c5d52c5c7fc5a984e6` (base `mvp/bootstrap` = `bdbb85d90fc96b5222e834e18a7a96bf58ad53fd`).
+- Root cause of the progress overlay was identified in the shared stylesheet `app/static/content-presentation.css`: `.lesson-reading-progress` was `position:sticky` with elevated z-index. It is now a 4px normal-flow progress track; no sticky/fixed positioning, so it no longer sits over scrolling article text.
+- Reader progress now tracks the actual scroll container: the desktop side panel and fullscreen modal scroll their own containers; mobile side panel uses page scrolling because its overflow is visible. Embedded and fullscreen reading positions are saved separately.
+- Article body font is 18.5px desktop and 17px mobile in both embedded and fullscreen readers, with line-height 1.95 / 1.9 respectively.
+- Localized next-lesson controls appear above and below the article in both reader modes; final-lesson controls are disabled. Fullscreen previous-lesson navigation remains.
+- Regression coverage updated in `tests/static_academy_smoke.mjs` and `tests/test_content_presentation.py` for non-overlap, typography, navigation and non-sticky CSS.
+- Earlier CI attempts failed on stale unit-test expectations (old navigation signature / sticky progress contract and a generated-class assertion); those test expectations were corrected on latest head. Application CI run `50419743972` was QUEUED for latest head at this checkpoint. A separate run `50419705066` was still running on previous head `148e55fcc2a28105b105582b287fd6e158b3411b`; do not use it as final verification.
+- No merge or deployment without explicit user approval. AMS `main` unchanged; Stage 01 remains COMPLETE at architecture scope; Stage 02 remains BLOCKED pending separate authorization.
